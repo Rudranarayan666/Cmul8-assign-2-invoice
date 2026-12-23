@@ -278,7 +278,7 @@ def cmd_freeze(
             {
                 "role": "candidate_ranker",
                 "name": mmeta.get("kind", "sklearn_ranker"),
-                "path": str(model_path.relative_to(PROJECT_ROOT).as_posix()),
+                "path": str(model_path.resolve().relative_to(PROJECT_ROOT.resolve()).as_posix()),
                 "sha256": sha256_file(model_path),
                 "license": "BSD-3-Clause (scikit-learn)",
                 "parameter_count": mmeta.get("parameter_count", "tabular"),
