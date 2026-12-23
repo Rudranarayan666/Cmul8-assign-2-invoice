@@ -1,0 +1,54 @@
+{
+  "frozen_at_utc": "2026-12-23T06:35:22.630320+00:00",
+  "git_commit": "c3890cf0f3c341b751c019d9ae118100ce003377",
+  "git_dirty": false,
+  "split_manifest_csv": "data/splits/frozen_split_manifest.csv",
+  "split_manifest_sha256": "18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "uv_lock_sha256": "5b3351ec55f42881d2bfdab4452907ffa6ec1f2c4f0e504e751c88ce4904a004",
+  "fields": [
+    "invoice_number",
+    "purchase_order_number",
+    "invoice_date",
+    "due_date",
+    "amount_due",
+    "total_amount",
+    "total_tax"
+  ],
+  "render_dpi": 200,
+  "ocr_engine": "tesseract",
+  "ocr_version": "tesseract v5.4.0.20240606",
+  "ocr_lang": "eng",
+  "ocr_psm": 3,
+  "ocr_oem": 3,
+  "preprocessing": {
+    "mode": "original"
+  },
+  "final_system": "spatial_rows",
+  "rules_version": "spatial_e3c_rows_cols_pobox_v3",
+  "models": [
+    {
+      "role": "candidate_ranker",
+      "name": "hgb",
+      "path": "artifacts/configs/ranker_hgb.pkl",
+      "sha256": "2fd9a9f8e87637c9aab74bb399f9e7323ec6239031d3bc58ff217ce684186886",
+      "license": "BSD-3-Clause (scikit-learn)",
+      "parameter_count": "hgb_160_trees_depth4"
+    }
+  ],
+  "cross_encoder_decision": "EXCLUDED (cross-encoder/ms-marco-MiniLM-L6-v2 rev 233902d25c440f23af6f7d6e94d2946bac0bee0a: +0.0008 val macro F1, -0.0039 joint macro F1 vs E4-v3-HGB 0.6339/0.4235; fails predeclared +0.020 threshold)",
+  "confidence_thresholds": {
+    "invoice_number": 0.48,
+    "purchase_order_number": 0.52,
+    "invoice_date": 0.48,
+    "due_date": 0.56,
+    "amount_due": 0.5,
+    "total_amount": 0.46,
+    "total_tax": 0.54
+  },
+  "normalization_version": "norm_v1",
+  "scoring_version": "scorer_v1",
+  "notes": [
+    "Pre-test freeze. Dev E4-v3-HGB OOF: 0.6339 val macro F1, 0.5297 strict macro F1, 0.4235 joint macro F1 vs E1 baseline 0.1797/0.1642/0.1410. Preprocessing transforms excluded after 40-doc screening (original best raw OCR recall 0.7832). Neural table detector E7 skipped by compute/value decision. Label Studio 1.23.2 server running offline on :8080; automated browser UI clicks blocked by unavailable Chrome DevToolsActivePort (no fake review logs created)."
+  ]
+}
