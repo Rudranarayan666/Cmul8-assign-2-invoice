@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "assignment_requirement": "Select at least five of the seven INV-CDIP invoice fields.",
+  "selection_decision": "All seven canonical fields selected.",
+  "source_repo": "https://github.com/salesforce/inv-cdip",
+  "source_commit": "80a7c2cfb6838f4a02d04257444b528837d6fda9",
+  "fields": [
+    {
+      "canonical_name": "invoice_number",
+      "raw_source_label": "Invoice_number",
+      "annotated_occurrences_total_350": 337,
+      "type": "identifier_string",
+      "rationale": "Primary invoice identifier; highest utility for AP deduplication and matching; preserve leading zeros and punctuation."
+    },
+    {
+      "canonical_name": "purchase_order_number",
+      "raw_source_label": "Purchase_order",
+      "annotated_occurrences_total_350": 85,
+      "type": "identifier_string",
+      "rationale": "Core PO reconciliation field; frequently confused with invoice_number or vendor reference numbers; included despite sparsity."
+    },
+    {
+      "canonical_name": "invoice_date",
+      "raw_source_label": "Invoice_date",
+      "annotated_occurrences_total_350": 343,
+      "type": "date_string",
+      "rationale": "Most frequently annotated field (1 document contains 2 occurrences); anchors aging and distinguishes payment dates."
+    },
+    {
+      "canonical_name": "due_date",
+      "raw_source_label": "due_date",
+      "annotated_occurrences_total_350": 55,
+      "type": "date_string",
+      "rationale": "Sparsest field (55/350); tests abstention and date-role disambiguation against invoice_date; included for completeness."
+    },
+    {
+      "canonical_name": "amount_due",
+      "raw_source_label": "amount_due",
+      "annotated_occurrences_total_350": 147,
+      "type": "monetary_decimal_string",
+      "rationale": "Payment-critical monetary field; often shares value with total_amount, testing repeated-amount disambiguation."
+    },
+    {
+      "canonical_name": "total_amount",
+      "raw_source_label": "total_amount",
+      "annotated_occurrences_total_350": 223,
+      "type": "monetary_decimal_string",
+      "rationale": "Core invoice total; distinguishes grand total from subtotal, line totals, tax, and previous balance."
+    },
+    {
+      "canonical_name": "total_tax",
+      "raw_source_label": "total_tax_amount",
+      "annotated_occurrences_total_350": 73,
+      "type": "monetary_decimal_string",
+      "rationale": "Tax reporting field; note raw label differs from canonical name (total_tax_amount -> total_tax); sparser field testing precision."
+    }
+  ],
+  "notes": [
+    "Occurrence counts come solely from structural schema audit (raw label frequencies across 350 JSONs) with no inspection of tag values.",
+    "One document contains two Invoice_date entries; lossless parser retains all occurrences.",
+    "No document in INV-CDIP has all 7 fields annotated (observed range: 1 to 6 entries per document).",
+    "Absence of a field key in INV-CDIP JSON does not distinguish truly absent on page 1 from unannotated or present on later pages."
+  ]
+}

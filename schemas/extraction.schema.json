@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-lab.local/schemas/extraction.schema.json",
+  "title": "Invoice Extraction Record",
+  "description": "One JSONL record per PDF document with all seven canonical fields as string or null.",
+  "type": "object",
+  "required": ["id", "filename", "fileurl", "fields"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "filename": { "type": "string", "pattern": "\\.pdf$" },
+    "fileurl": { "type": "string", "format": "uri" },
+    "fields": {
+      "type": "object",
+      "required": [
+        "invoice_number",
+        "purchase_order_number",
+        "invoice_date",
+        "due_date",
+        "amount_due",
+        "total_amount",
+        "total_tax"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "invoice_number": { "type": ["string", "null"] },
+        "purchase_order_number": { "type": ["string", "null"] },
+        "invoice_date": { "type": ["string", "null"] },
+        "due_date": { "type": ["string", "null"] },
+        "amount_due": { "type": ["string", "null"] },
+        "total_amount": { "type": ["string", "null"] },
+        "total_tax": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

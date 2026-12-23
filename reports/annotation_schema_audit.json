@@ -1,0 +1,103 @@
+{
+  "generated_at_utc": "2026-12-23T05:56:39.665511+00:00",
+  "tag_values_inspected": false,
+  "expected_id_count": 350,
+  "expected_unique_id_count": 350,
+  "annotation_file_count": 350,
+  "ids_match_exactly": true,
+  "missing_annotation_ids": [],
+  "extra_annotation_ids": [],
+  "total_field_occurrences": 1263,
+  "empty_fields_doc_count": 0,
+  "non_list_fields_docs": [],
+  "bad_image_dims_docs": [],
+  "top_level_key_sets": {
+    "Fields,image_dims": 350
+  },
+  "entry_key_sets": {
+    "key,value": 1263
+  },
+  "value_key_sets": {
+    "bbox,label,tag": 1263
+  },
+  "key_key_sets": {
+    "bbox,tag": 1223,
+    "tag": 40
+  },
+  "raw_label_counts": {
+    "Invoice_number": 337,
+    "Invoice_date": 343,
+    "Purchase_order": 85,
+    "amount_due": 147,
+    "total_amount": 223,
+    "total_tax_amount": 73,
+    "due_date": 55
+  },
+  "canonical_label_counts": {
+    "invoice_number": 337,
+    "invoice_date": 343,
+    "purchase_order_number": 85,
+    "amount_due": 147,
+    "total_amount": 223,
+    "total_tax": 73,
+    "due_date": 55
+  },
+  "unknown_labels": [],
+  "raw_to_canonical_mapping": {
+    "Invoice_number": "invoice_number",
+    "Purchase_order": "purchase_order_number",
+    "Invoice_date": "invoice_date",
+    "due_date": "due_date",
+    "amount_due": "amount_due",
+    "total_amount": "total_amount",
+    "total_tax_amount": "total_tax"
+  },
+  "fields_per_document_histogram": {
+    "1": 1,
+    "2": 13,
+    "3": 156,
+    "4": 141,
+    "5": 30,
+    "6": 9
+  },
+  "documents_with_all_7_fields": 0,
+  "documents_with_duplicate_labels": [
+    {
+      "document_id": "hmfk0009",
+      "duplicate_raw_labels": {
+        "Invoice_date": 2
+      }
+    }
+  ],
+  "image_dims_format": "Python list string '[height, width, channels]' (verified: 0 OOB as HxW vs >0 OOB if swapped)",
+  "image_dims_channels": {
+    "1": 350
+  },
+  "image_height_min_max": [
+    1592,
+    3311
+  ],
+  "image_width_min_max": [
+    1154,
+    3293
+  ],
+  "value_tag_null_count": 0,
+  "value_tag_empty_count": 0,
+  "value_bbox_null_count": 0,
+  "value_bbox_invalid_count": 0,
+  "value_bbox_oob_count": 0,
+  "key_tag_null_count": 40,
+  "key_tag_empty_count": 0,
+  "key_bbox_null_count": 40,
+  "key_bbox_invalid_count": 0,
+  "key_bbox_oob_count": 0,
+  "bbox_coordinate_types": [
+    "int"
+  ],
+  "page_field_present": false,
+  "notes": [
+    "INV-CDIP JSON contains no 'page' field; annotations represent page 1 only (matching upstream download_data.py last_page=1).",
+    "Upstream download_data.py::read_annotation overwrites duplicate labels; our lossless parser keeps all occurrences.",
+    "Absent field keys in INV-CDIP do not distinguish truly absent fields from unannotated fields or fields on pages >= 2."
+  ]
+}

@@ -1,0 +1,7422 @@
+{
+  "generated_at_utc": "2026-12-23T05:56:42.680906+00:00",
+  "expected_id_count": 350,
+  "present_pdf_count": 350,
+  "missing_pdf_ids": [],
+  "corrupt_pdf_docs": [],
+  "total_pages_across_corpus": 541,
+  "page_count_histogram": {
+    "1": 276,
+    "2": 35,
+    "3": 13,
+    "4": 10,
+    "5": 8,
+    "6": 1,
+    "7": 2,
+    "8": 1,
+    "9": 1,
+    "13": 3
+  },
+  "multi_page_document_count": 74,
+  "multi_page_documents": [
+    {
+      "document_id": "pnnp0115",
+      "page_count": 2
+    },
+    {
+      "document_id": "fzng0129",
+      "page_count": 3
+    },
+    {
+      "document_id": "hjfp0094",
+      "page_count": 2
+    },
+    {
+      "document_id": "fybn0018",
+      "page_count": 9
+    },
+    {
+      "document_id": "kthk0189",
+      "page_count": 5
+    },
+    {
+      "document_id": "rgyg0129",
+      "page_count": 2
+    },
+    {
+      "document_id": "fqxk0189",
+      "page_count": 5
+    },
+    {
+      "document_id": "syng0129",
+      "page_count": 4
+    },
+    {
+      "document_id": "mjgy0047",
+      "page_count": 4
+    },
+    {
+      "document_id": "rpmp0137",
+      "page_count": 2
+    },
+    {
+      "document_id": "pmgh0144",
+      "page_count": 2
+    },
+    {
+      "document_id": "kfkh0042",
+      "page_count": 2
+    },
+    {
+      "document_id": "njvl0044",
+      "page_count": 6
+    },
+    {
+      "document_id": "fsyl0189",
+      "page_count": 2
+    },
+    {
+      "document_id": "hhcl0146",
+      "page_count": 2
+    },
+    {
+      "document_id": "npnk0035",
+      "page_count": 2
+    },
+    {
+      "document_id": "pfnm0085",
+      "page_count": 3
+    },
+    {
+      "document_id": "fflb0108",
+      "page_count": 4
+    },
+    {
+      "document_id": "jnbn0018",
+      "page_count": 3
+    },
+    {
+      "document_id": "fjmp0115",
+      "page_count": 7
+    },
+    {
+      "document_id": "pyfm0189",
+      "page_count": 2
+    },
+    {
+      "document_id": "tkkk0010",
+      "page_count": 2
+    },
+    {
+      "document_id": "hnjb0108",
+      "page_count": 5
+    },
+    {
+      "document_id": "snmp0115",
+      "page_count": 2
+    },
+    {
+      "document_id": "sfjb0138",
+      "page_count": 3
+    },
+    {
+      "document_id": "xmjb0108",
+      "page_count": 5
+    },
+    {
+      "document_id": "zpgl0036",
+      "page_count": 13
+    },
+    {
+      "document_id": "sshp0088",
+      "page_count": 2
+    },
+    {
+      "document_id": "fmjb0108",
+      "page_count": 5
+    },
+    {
+      "document_id": "fflw0037",
+      "page_count": 4
+    },
+    {
+      "document_id": "qgng0129",
+      "page_count": 2
+    },
+    {
+      "document_id": "gxbd0006",
+      "page_count": 3
+    },
+    {
+      "document_id": "lsnk0189",
+      "page_count": 4
+    },
+    {
+      "document_id": "jhnk0189",
+      "page_count": 4
+    },
+    {
+      "document_id": "hgkk0189",
+      "page_count": 3
+    },
+    {
+      "document_id": "thvd0030",
+      "page_count": 2
+    },
+    {
+      "document_id": "nzwj0042",
+      "page_count": 2
+    },
+    {
+      "document_id": "nsgn0151",
+      "page_count": 2
+    },
+    {
+      "document_id": "ymlb0132",
+      "page_count": 4
+    },
+    {
+      "document_id": "xlwv0042",
+      "page_count": 2
+    },
+    {
+      "document_id": "pyhj0042",
+      "page_count": 2
+    },
+    {
+      "document_id": "xxbc0146",
+      "page_count": 5
+    },
+    {
+      "document_id": "hkcx0047",
+      "page_count": 2
+    },
+    {
+      "document_id": "hqpg0039",
+      "page_count": 5
+    },
+    {
+      "document_id": "mfvh0129",
+      "page_count": 3
+    },
+    {
+      "document_id": "skhf0034",
+      "page_count": 2
+    },
+    {
+      "document_id": "qqgm0078",
+      "page_count": 2
+    },
+    {
+      "document_id": "pgwj0091",
+      "page_count": 2
+    },
+    {
+      "document_id": "tphh0144",
+      "page_count": 8
+    },
+    {
+      "document_id": "fklk0189",
+      "page_count": 2
+    },
+    {
+      "document_id": "xkfp0094",
+      "page_count": 4
+    },
+    {
+      "document_id": "mjpy0094",
+      "page_count": 2
+    },
+    {
+      "document_id": "mnvc0030",
+      "page_count": 3
+    },
+    {
+      "document_id": "gtmk0035",
+      "page_count": 3
+    },
+    {
+      "document_id": "gqgl0036",
+      "page_count": 13
+    },
+    {
+      "document_id": "mjjk0042",
+      "page_count": 2
+    },
+    {
+      "document_id": "jhlk0189",
+      "page_count": 2
+    },
+    {
+      "document_id": "gmdy0036",
+      "page_count": 2
+    },
+    {
+      "document_id": "tzgv0061",
+      "page_count": 2
+    },
+    {
+      "document_id": "lhxp0073",
+      "page_count": 3
+    },
+    {
+      "document_id": "tfnh0039",
+      "page_count": 7
+    },
+    {
+      "document_id": "thgp0041",
+      "page_count": 4
+    },
+    {
+      "document_id": "fspb0030",
+      "page_count": 4
+    },
+    {
+      "document_id": "qgkw0037",
+      "page_count": 2
+    },
+    {
+      "document_id": "gspv0105",
+      "page_count": 3
+    },
+    {
+      "document_id": "fhkc0141",
+      "page_count": 2
+    },
+    {
+      "document_id": "rqkh0042",
+      "page_count": 2
+    },
+    {
+      "document_id": "tnfm0044",
+      "page_count": 2
+    },
+    {
+      "document_id": "hzgk0189",
+      "page_count": 5
+    },
+    {
+      "document_id": "zzfh0144",
+      "page_count": 2
+    },
+    {
+      "document_id": "grxp0028",
+      "page_count": 13
+    },
+    {
+      "document_id": "jjlh0144",
+      "page_count": 2
+    },
+    {
+      "document_id": "ffcy0002",
+      "page_count": 3
+    },
+    {
+      "document_id": "lrfb0105",
+      "page_count": 3
+    }
+  ],
+  "docs_with_searchable_text_layer": 350,
+  "docs_without_searchable_text_layer": 0,
+  "page_rotations_histogram": {
+    "0": 541
+  },
+  "documents": [
+    {
+      "document_id": "lkxd0060",
+      "bytes": 25500,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 645,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "kllh0042",
+      "bytes": 62779,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1502,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 905.04,
+          "height_pt": 1166.4,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "smmk0117",
+      "bytes": 38385,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 701,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 802.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "jjly0035",
+      "bytes": 99752,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 563,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "pnnp0115",
+      "bytes": 111904,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1413,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 791.0,
+          "height_pt": 614.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 794.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fzng0129",
+      "bytes": 86598,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2444,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 809.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 806.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "tgmf0040",
+      "bytes": 42276,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 969,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.24,
+          "height_pt": 1158.12,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hjfp0094",
+      "bytes": 38011,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1528,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rpbd0105",
+      "bytes": 35572,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 762,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fybn0018",
+      "bytes": 249421,
+      "page_count": 9,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 12618,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 6,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 7,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 8,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 9,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "llbh0038",
+      "bytes": 28240,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 718,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 602.64,
+          "height_pt": 776.16,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "kthk0189",
+      "bytes": 433463,
+      "page_count": 5,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 20827,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 598.86,
+          "height_pt": 844.2,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 600.12,
+          "height_pt": 845.1,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 842.58,
+          "height_pt": 596.52,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 598.5,
+          "height_pt": 844.02,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 842.04,
+          "height_pt": 595.62,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rgyg0129",
+      "bytes": 54655,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1592,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 804.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 802.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "zlfd0006",
+      "bytes": 27781,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 839,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "lnmx0042",
+      "bytes": 48105,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 844,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 1159.56,
+          "height_pt": 896.04,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "jlld0035",
+      "bytes": 37745,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1213,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 919.08,
+          "height_pt": 1187.64,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "qnvf0025",
+      "bytes": 19691,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 627,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "tjxp0031",
+      "bytes": 41680,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1070,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 895.32,
+          "height_pt": 1158.84,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "yjhd0006",
+      "bytes": 22239,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 608,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "gjfj0071",
+      "bytes": 28752,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1060,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 841.0,
+          "height_pt": 634.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "qpjd0006",
+      "bytes": 31098,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 836,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fqxk0189",
+      "bytes": 444635,
+      "page_count": 5,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 21339,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 598.5,
+          "height_pt": 844.02,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 600.84,
+          "height_pt": 845.46,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 844.02,
+          "height_pt": 598.68,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 599.4,
+          "height_pt": 844.74,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 842.22,
+          "height_pt": 596.16,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "jjxv0061",
+      "bytes": 23836,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 864,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "zfvx0047",
+      "bytes": 27241,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 685,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "xlhd0051",
+      "bytes": 48442,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 723,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 901.44,
+          "height_pt": 1163.52,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hqvf0145",
+      "bytes": 32601,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 759,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 777.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "syng0129",
+      "bytes": 121727,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2641,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 807.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 802.0,
+          "height_pt": 614.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 810.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 614.0,
+          "height_pt": 804.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "pplj0110",
+      "bytes": 31513,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 705,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 798.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "zhvg0007",
+      "bytes": 19242,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 629,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "fhhh0144",
+      "bytes": 17798,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 701,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ntwm0045",
+      "bytes": 33306,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 640,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 902.52,
+          "height_pt": 1164.6,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hpfh0022",
+      "bytes": 28210,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 813,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "rzfp0026",
+      "bytes": 34901,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1046,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 616.56,
+          "height_pt": 785.28,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "lzph0118",
+      "bytes": 83507,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 838,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 782.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ffpm0094",
+      "bytes": 26368,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1029,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "sgbx0063",
+      "bytes": 35876,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 926,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "mzkd0148",
+      "bytes": 106609,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1258,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 775.44,
+          "height_pt": 601.68,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mjgy0047",
+      "bytes": 114161,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2894,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 1185.48,
+          "height_pt": 918.72,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 1199.52,
+          "height_pt": 936.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 1197.0,
+          "height_pt": 932.76,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 1196.64,
+          "height_pt": 932.4,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rpmp0137",
+      "bytes": 40289,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1524,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "myjj0062",
+      "bytes": 27473,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1544,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "pmgh0144",
+      "bytes": 27706,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1074,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ppfj0064",
+      "bytes": 33268,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1150,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "gmlv0002",
+      "bytes": 14815,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 444,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "qxgm0044",
+      "bytes": 39445,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1040,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 606.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "snjp0107",
+      "bytes": 45042,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1108,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 790.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "kfkh0042",
+      "bytes": 113524,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3027,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 905.04,
+          "height_pt": 1166.4,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 899.64,
+          "height_pt": 1162.44,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ffyb0108",
+      "bytes": 72830,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 857,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "klcm0044",
+      "bytes": 33239,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 952,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "mydf0071",
+      "bytes": 23753,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 756,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 841.0,
+          "height_pt": 634.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "njvl0044",
+      "bytes": 346751,
+      "page_count": 6,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 5209,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 606.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 606.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 606.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 606.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 606.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        },
+        {
+          "page": 6,
+          "width_pt": 606.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "msnp0115",
+      "bytes": 67763,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 936,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 799.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fzdw0051",
+      "bytes": 37955,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1046,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.96,
+          "height_pt": 1158.84,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fsyl0189",
+      "bytes": 122447,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3884,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 601.38,
+          "height_pt": 846.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.62,
+          "height_pt": 842.04,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "lfdl0024",
+      "bytes": 15253,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 520,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "pjvh0129",
+      "bytes": 25301,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 676,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 794.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "grxj0110",
+      "bytes": 116786,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 119,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "nqll0044",
+      "bytes": 28481,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 539,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 771.0,
+          "height_pt": 595.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "xqpv0126",
+      "bytes": 48018,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1229,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 791.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "tfyx0118",
+      "bytes": 24683,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 530,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 790.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "grlf0045",
+      "bytes": 64169,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1017,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 1161.36,
+          "height_pt": 898.2,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nqhd0060",
+      "bytes": 27485,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1044,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "yxhv0031",
+      "bytes": 20590,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 642,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "qhpy0036",
+      "bytes": 36122,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 699,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 599.0,
+          "height_pt": 774.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "hhcl0146",
+      "bytes": 47713,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1533,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 791.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 610.0,
+          "height_pt": 791.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mfmj0110",
+      "bytes": 39707,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1500,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "npnk0035",
+      "bytes": 198661,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 8594,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 786.96,
+          "height_pt": 607.44,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 789.84,
+          "height_pt": 611.04,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "gqpk0010",
+      "bytes": 23818,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 682,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "symf0145",
+      "bytes": 41592,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1118,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 779.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "pfnm0085",
+      "bytes": 154020,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 4547,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "qrmj0107",
+      "bytes": 43415,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 677,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fflb0108",
+      "bytes": 214089,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2855,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rzwf0071",
+      "bytes": 28539,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 781,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "pqmf0145",
+      "bytes": 40250,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 861,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 780.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "tngn0205",
+      "bytes": 27723,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 745,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 810.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "CaptureSDK ENGine V12.5 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine V12.5 http://www.scansoft.com"
+    },
+    {
+      "document_id": "grdb0022",
+      "bytes": 24996,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 979,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "jnbn0018",
+      "bytes": 61912,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3005,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "plpm0019",
+      "bytes": 24545,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 764,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "xnnj0030",
+      "bytes": 17794,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 437,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "hppv0002",
+      "bytes": 17629,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 531,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "qzmg0129",
+      "bytes": 35637,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 838,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 780.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "rjjp0115",
+      "bytes": 46720,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1475,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 788.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fxnb0017",
+      "bytes": 17547,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 525,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "tnvf0145",
+      "bytes": 34955,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 683,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 777.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "gnfk0009",
+      "bytes": 18450,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 329,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "sfwb0046",
+      "bytes": 52094,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1645,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 607.2,
+          "height_pt": 786.72,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mmxh0029",
+      "bytes": 45702,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1037,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 918.36,
+          "height_pt": 1185.48,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mjfm0044",
+      "bytes": 25902,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 935,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "gxgm0045",
+      "bytes": 43889,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1135,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.6,
+          "height_pt": 1158.48,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nkfy0004",
+      "bytes": 19415,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 534,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "rndb0044",
+      "bytes": 18157,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 639,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "nrpv0117",
+      "bytes": 57364,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 704,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 779.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "nfyb0108",
+      "bytes": 33359,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 643,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "qljn0026",
+      "bytes": 41318,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1111,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.24,
+          "height_pt": 1158.12,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fjmp0115",
+      "bytes": 332613,
+      "page_count": 7,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 7811,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        },
+        {
+          "page": 6,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        },
+        {
+          "page": 7,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "qlnb0036",
+      "bytes": 50489,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 629,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "lhvm0029",
+      "bytes": 43922,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1075,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 901.08,
+          "height_pt": 1163.52,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "npdw0051",
+      "bytes": 41604,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 961,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 901.44,
+          "height_pt": 1163.88,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "kjkv0031",
+      "bytes": 23290,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 763,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "qrnc0051",
+      "bytes": 43076,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 994,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 910.08,
+          "height_pt": 1170.36,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rxbh0038",
+      "bytes": 26217,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 646,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 612.48,
+          "height_pt": 783.84,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "pyfm0189",
+      "bytes": 290017,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 18349,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 596.52,
+          "height_pt": 842.58,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.8,
+          "height_pt": 842.04,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "kggw0051",
+      "bytes": 35574,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 801,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 895.68,
+          "height_pt": 1159.2,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "zmxf0112",
+      "bytes": 31609,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 950,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 791.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "nkxd0060",
+      "bytes": 22777,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 564,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fpym0047",
+      "bytes": 64022,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1318,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 903.24,
+          "height_pt": 1163.88,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "sypy0060",
+      "bytes": 35563,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 706,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "jykj0071",
+      "bytes": 18091,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 444,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "rnfb0105",
+      "bytes": 44550,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 981,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "lknk0038",
+      "bytes": 28304,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 857,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "rpxv0061",
+      "bytes": 29861,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1318,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "pjpk0014",
+      "bytes": 23320,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 684,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "tkkk0010",
+      "bytes": 94646,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1734,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "pjxf0107",
+      "bytes": 40011,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 921,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "qzwy0047",
+      "bytes": 43906,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1553,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 910.8,
+          "height_pt": 1179.72,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "xtmh0034",
+      "bytes": 28916,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 668,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 906.12,
+          "height_pt": 1181.16,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hsxf0026",
+      "bytes": 39700,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1388,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "mlbd0006",
+      "bytes": 26528,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 686,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "hzdg0147",
+      "bytes": 32244,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 819,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ghyx0215",
+      "bytes": 35018,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1087,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fsyx0071",
+      "bytes": 55022,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1144,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "tjcv0027",
+      "bytes": 40274,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1232,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 905.4,
+          "height_pt": 1180.8,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "sfbx0063",
+      "bytes": 30120,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 744,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fhfy0085",
+      "bytes": 22272,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 846,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "mhvm0091",
+      "bytes": 18636,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1002,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 841.0,
+          "height_pt": 634.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "xkbf0026",
+      "bytes": 26184,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 893,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "mlfm0033",
+      "bytes": 21093,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 662,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "gnjh0042",
+      "bytes": 55421,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1525,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 901.08,
+          "height_pt": 1163.16,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "phfm0045",
+      "bytes": 49307,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1092,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 896.76,
+          "height_pt": 1160.28,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "tflj0110",
+      "bytes": 32270,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 903,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "hnjb0108",
+      "bytes": 240756,
+      "page_count": 5,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2715,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "sfyx0118",
+      "bytes": 24168,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 532,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 790.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ntdm0045",
+      "bytes": 31716,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 599,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 898.92,
+          "height_pt": 1161.72,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "trlw0028",
+      "bytes": 38768,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 855,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "krbj0062",
+      "bytes": 25016,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1146,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "snmp0115",
+      "bytes": 227224,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1816,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "htkp0045",
+      "bytes": 46699,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 609,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 615.84,
+          "height_pt": 793.44,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ljbf0145",
+      "bytes": 34672,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 732,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 776.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "frkk0024",
+      "bytes": 16622,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 553,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "sfjb0138",
+      "bytes": 58592,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1596,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "pkbf0145",
+      "bytes": 45515,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1232,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 776.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "zfvb0105",
+      "bytes": 29161,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 718,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 766.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "htvh0025",
+      "bytes": 27692,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1251,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "xfpy0009",
+      "bytes": 19961,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 493,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "ppwh0080",
+      "bytes": 25906,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 773,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 841.0,
+          "height_pt": 634.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "xmjb0108",
+      "bytes": 162357,
+      "page_count": 5,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3538,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "zpgl0036",
+      "bytes": 448801,
+      "page_count": 13,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 18546,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 6,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 7,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 8,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 9,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 10,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 11,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 12,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 13,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nsjj0087",
+      "bytes": 31952,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 822,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 776.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "zxbh0038",
+      "bytes": 25822,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 541,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 612.48,
+          "height_pt": 783.84,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "qggm0045",
+      "bytes": 31106,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 683,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 905.4,
+          "height_pt": 1166.76,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "zfvn0094",
+      "bytes": 40092,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1357,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "pkjv0131",
+      "bytes": 70213,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 537,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 791.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "xfcv0206",
+      "bytes": 28972,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 764,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 810.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "CaptureSDK ENGine V12.5 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine V12.5 http://www.scansoft.com"
+    },
+    {
+      "document_id": "sshp0088",
+      "bytes": 196678,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1878,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 841.0,
+          "height_pt": 634.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fydc0210",
+      "bytes": 41665,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 863,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 812.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "CaptureSDK ENGine V12.5 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine V12.5 http://www.scansoft.com"
+    },
+    {
+      "document_id": "fmjb0108",
+      "bytes": 150403,
+      "page_count": 5,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3531,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 794.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rkfg0101",
+      "bytes": 24163,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 787,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "tydw0051",
+      "bytes": 39674,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 984,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 901.08,
+          "height_pt": 1163.52,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "pkvh0048",
+      "bytes": 38041,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 797,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 918.72,
+          "height_pt": 1190.52,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hlff0097",
+      "bytes": 32269,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 880,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "mshn0038",
+      "bytes": 24817,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 870,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "jygm0045",
+      "bytes": 45011,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1046,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 893.52,
+          "height_pt": 1157.4,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fflw0037",
+      "bytes": 243391,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 7914,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.96,
+          "height_pt": 1158.48,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 894.96,
+          "height_pt": 1158.48,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 895.32,
+          "height_pt": 1158.84,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 896.04,
+          "height_pt": 1159.56,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ppbj0022",
+      "bytes": 28686,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 894,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "fmcw0012",
+      "bytes": 21735,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 647,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "ntxf0107",
+      "bytes": 32108,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1130,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "glfm0045",
+      "bytes": 30704,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 736,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 901.44,
+          "height_pt": 1163.52,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nmhm0045",
+      "bytes": 51946,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1248,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 896.04,
+          "height_pt": 1159.56,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mhbp0055",
+      "bytes": 23953,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 731,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "qgng0129",
+      "bytes": 65682,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1534,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 779.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rypm0019",
+      "bytes": 18949,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 768,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "fgwd0023",
+      "bytes": 75313,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 511,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 776.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "gxbd0006",
+      "bytes": 53624,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2606,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "lsnk0189",
+      "bytes": 346137,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 19834,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 597.96,
+          "height_pt": 843.66,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 597.96,
+          "height_pt": 843.66,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 854.28,
+          "height_pt": 612.54,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 853.92,
+          "height_pt": 612.18,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hjbl0010",
+      "bytes": 27006,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 620,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "pjld0148",
+      "bytes": 39106,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 929,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 615.36,
+          "height_pt": 786.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "jhnk0189",
+      "bytes": 353185,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 20636,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 597.06,
+          "height_pt": 842.94,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 597.78,
+          "height_pt": 843.48,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 851.4,
+          "height_pt": 608.76,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 595.62,
+          "height_pt": 842.04,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hgkk0189",
+      "bytes": 350722,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 19523,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.98,
+          "height_pt": 842.22,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 596.34,
+          "height_pt": 842.4,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 595.26,
+          "height_pt": 841.68,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "thvd0030",
+      "bytes": 77219,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1313,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 899.28,
+          "height_pt": 1162.08,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 901.08,
+          "height_pt": 1163.16,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mqnk0010",
+      "bytes": 32382,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 891,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 415.2,
+          "height_pt": 573.12,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.1.7 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "xpnd0216",
+      "bytes": 29335,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 743,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "nzwj0042",
+      "bytes": 213458,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 7333,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 896.4,
+          "height_pt": 1159.56,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 893.52,
+          "height_pt": 1157.4,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nsgn0151",
+      "bytes": 276402,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2762,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 613.26,
+          "height_pt": 792.9,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ymlb0132",
+      "bytes": 65474,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2080,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 595.0,
+          "height_pt": 842.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rtnb0108",
+      "bytes": 40732,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1479,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "rfmj0110",
+      "bytes": 38893,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1379,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 798.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "trvf0145",
+      "bytes": 33348,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 674,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fmly0054",
+      "bytes": 36394,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1115,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "xlwv0042",
+      "bytes": 79653,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2677,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ysvb0105",
+      "bytes": 45743,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 867,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "gywm0045",
+      "bytes": 29926,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 616,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 896.4,
+          "height_pt": 1159.92,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ptkv0039",
+      "bytes": 31403,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1113,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "nqpl0094",
+      "bytes": 38086,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1986,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "pyhj0042",
+      "bytes": 108590,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3877,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 926.64,
+          "height_pt": 1182.6,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 943.56,
+          "height_pt": 1194.84,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "smnp0031",
+      "bytes": 34780,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 769,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.6,
+          "height_pt": 1158.48,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mzpy0060",
+      "bytes": 21115,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 622,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "xxbc0146",
+      "bytes": 120014,
+      "page_count": 5,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3816,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "gnfb0105",
+      "bytes": 70504,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1114,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 773.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "knfk0009",
+      "bytes": 17000,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 301,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "qhpb0025",
+      "bytes": 22034,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 641,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "hkcx0047",
+      "bytes": 71945,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2990,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "pkwn0016",
+      "bytes": 26082,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 802,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 794.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "CaptureSDK ENGine V12.5 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine V12.5 http://www.scansoft.com"
+    },
+    {
+      "document_id": "lqbv0206",
+      "bytes": 31504,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 758,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 810.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "CaptureSDK ENGine V12.5 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine V12.5 http://www.scansoft.com"
+    },
+    {
+      "document_id": "mtvb0105",
+      "bytes": 38608,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 696,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 795.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "nlyx0146",
+      "bytes": 22062,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 629,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 637.0,
+          "height_pt": 828.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "slmb0108",
+      "bytes": 30232,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 698,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "xpnx0025",
+      "bytes": 27365,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 745,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 792.0,
+          "height_pt": 634.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "nzjh0042",
+      "bytes": 49173,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1102,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 905.04,
+          "height_pt": 1166.4,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "lzch0064",
+      "bytes": 33513,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1442,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "mhpg0129",
+      "bytes": 33081,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 714,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 804.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "hqpg0039",
+      "bytes": 184615,
+      "page_count": 5,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 5299,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "yrvf0145",
+      "bytes": 36087,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 688,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 777.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "gfnk0010",
+      "bytes": 38959,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 707,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "mfvh0129",
+      "bytes": 94714,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2522,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 801.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 805.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 801.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "pymp0031",
+      "bytes": 30835,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 730,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 1160.64,
+          "height_pt": 897.48,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "pmvc0030",
+      "bytes": 33899,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 845,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 928.44,
+          "height_pt": 1183.68,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "kgpj0035",
+      "bytes": 37463,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1077,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 611.28,
+          "height_pt": 789.6,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "npvf0145",
+      "bytes": 30402,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 647,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 774.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "hngg0037",
+      "bytes": 33169,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 995,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 893.88,
+          "height_pt": 1157.76,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fqcm0034",
+      "bytes": 35496,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 756,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 897.84,
+          "height_pt": 1161.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ggmb0036",
+      "bytes": 54320,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 995,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "srfw0051",
+      "bytes": 41288,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1092,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 902.16,
+          "height_pt": 1164.24,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "gxlh0027",
+      "bytes": 41068,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1111,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 913.32,
+          "height_pt": 1183.32,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "kghh0144",
+      "bytes": 17144,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 677,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "zfnp0115",
+      "bytes": 72621,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 487,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 798.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "qlhn0009",
+      "bytes": 17744,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 538,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "skpv0105",
+      "bytes": 35652,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 578,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "lqlh0050",
+      "bytes": 37963,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1272,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.6,
+          "height_pt": 1158.48,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "jkkv0031",
+      "bytes": 18805,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 631,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "pjbl0010",
+      "bytes": 32992,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 662,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fxxp0137",
+      "bytes": 17405,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 536,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "njkv0007",
+      "bytes": 30314,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 761,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "rhyb0108",
+      "bytes": 38600,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1175,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ppvx0047",
+      "bytes": 34224,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1065,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "mjbw0129",
+      "bytes": 56183,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1286,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 780.0,
+          "height_pt": 614.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "skxd0060",
+      "bytes": 19847,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 511,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "mmvy0082",
+      "bytes": 29388,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 746,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "hmfk0009",
+      "bytes": 16898,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 344,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "hryb0108",
+      "bytes": 28307,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 646,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 794.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ntdn0001",
+      "bytes": 20653,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 808,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "fzkj0025",
+      "bytes": 22417,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 883,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "jhpj0035",
+      "bytes": 48947,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1981,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 617.28,
+          "height_pt": 794.16,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ppnx0147",
+      "bytes": 67705,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 632,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 599.04,
+          "height_pt": 773.52,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nznk0010",
+      "bytes": 55639,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 699,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "nsjj0110",
+      "bytes": 28125,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 643,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "mpfm0044",
+      "bytes": 27587,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 640,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "mydg0033",
+      "bytes": 17231,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 490,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "skhf0034",
+      "bytes": 38210,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1170,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 898.2,
+          "height_pt": 1161.36,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 892.8,
+          "height_pt": 1157.04,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "qqgm0078",
+      "bytes": 117227,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3915,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "jfyb0108",
+      "bytes": 32779,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 652,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 796.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "hzpn0004",
+      "bytes": 17757,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 536,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "pgwj0091",
+      "bytes": 85907,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1728,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 841.0,
+          "height_pt": 634.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nhnd0145",
+      "bytes": 39665,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 890,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 779.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "zfgy0035",
+      "bytes": 54740,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1016,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 607.92,
+          "height_pt": 787.44,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "tphh0144",
+      "bytes": 128836,
+      "page_count": 8,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 5441,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 6,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 7,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 8,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "zsdc0141",
+      "bytes": 16411,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 593,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fklk0189",
+      "bytes": 314211,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 18350,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 603.18,
+          "height_pt": 847.26,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 600.12,
+          "height_pt": 845.1,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "xkfp0094",
+      "bytes": 87212,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 4313,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "qmjp0115",
+      "bytes": 30858,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 587,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 788.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "tjwn0019",
+      "bytes": 40059,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1399,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 792.0,
+          "height_pt": 634.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "mkjb0045",
+      "bytes": 47013,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1363,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 910.08,
+          "height_pt": 1179.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "tkff0071",
+      "bytes": 34229,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1209,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "rhld0148",
+      "bytes": 32690,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 879,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 605.76,
+          "height_pt": 778.56,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rpwp0009",
+      "bytes": 24436,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 589,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "mjpy0094",
+      "bytes": 34438,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1374,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 841.0,
+          "height_pt": 634.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mnvc0030",
+      "bytes": 103412,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2486,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.96,
+          "height_pt": 1158.84,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 905.04,
+          "height_pt": 1166.4,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 918.72,
+          "height_pt": 1176.84,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hmxd0060",
+      "bytes": 17540,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 520,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "pyhg0105",
+      "bytes": 52235,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 405,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 801.0,
+          "height_pt": 614.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ghwm0010",
+      "bytes": 20005,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 859,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "gtmk0035",
+      "bytes": 112084,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2025,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 608.16,
+          "height_pt": 787.68,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 607.92,
+          "height_pt": 787.44,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 609.84,
+          "height_pt": 788.88,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mykk0143",
+      "bytes": 56942,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 703,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 777.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "hzpx0071",
+      "bytes": 62659,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1339,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "hpnj0035",
+      "bytes": 35446,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 744,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 617.52,
+          "height_pt": 794.16,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ktdb0046",
+      "bytes": 38150,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1050,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 608.4,
+          "height_pt": 787.68,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "gqgl0036",
+      "bytes": 465445,
+      "page_count": 13,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 19624,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 6,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 7,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 8,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 9,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 10,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 11,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 12,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        },
+        {
+          "page": 13,
+          "width_pt": 595.0,
+          "height_pt": 778.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "kykj0062",
+      "bytes": 18415,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 839,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "nggg0027",
+      "bytes": 42555,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 862,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 618.96,
+          "height_pt": 795.36,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "zfkj0110",
+      "bytes": 25782,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 689,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "lzfw0051",
+      "bytes": 39013,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1015,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.6,
+          "height_pt": 1158.48,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mkhn0043",
+      "bytes": 18732,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 931,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "mjbf0145",
+      "bytes": 31814,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 665,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 776.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "mjjk0042",
+      "bytes": 101085,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3811,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.6,
+          "height_pt": 1158.12,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 893.52,
+          "height_pt": 1157.4,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "lybl0010",
+      "bytes": 34846,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1377,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ftkk0067",
+      "bytes": 21467,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 839,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "gmfh0118",
+      "bytes": 45843,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1206,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 729.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "frvp0060",
+      "bytes": 35673,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 830,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "lswj0034",
+      "bytes": 47204,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 898,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 899.28,
+          "height_pt": 1162.08,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "jhlk0189",
+      "bytes": 310087,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 18395,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 599.94,
+          "height_pt": 844.92,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.8,
+          "height_pt": 842.04,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nspc0030",
+      "bytes": 29487,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 572,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 908.28,
+          "height_pt": 1168.92,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hqnv0040",
+      "bytes": 40037,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1224,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 905.04,
+          "height_pt": 1166.4,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ggyv0040",
+      "bytes": 62376,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 900,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 939.24,
+          "height_pt": 1191.96,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fxpy0060",
+      "bytes": 30803,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 649,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "gmdy0036",
+      "bytes": 31926,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 911,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 599.0,
+          "height_pt": 774.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 599.0,
+          "height_pt": 774.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "jpkf0130",
+      "bytes": 25766,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 583,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 762.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "qqbl0010",
+      "bytes": 28791,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 877,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "tzgv0061",
+      "bytes": 78483,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2239,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nljd0152",
+      "bytes": 64821,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1263,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 599.4,
+          "height_pt": 845.1,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.1.7 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nfvl0010",
+      "bytes": 30047,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1344,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "szkp0031",
+      "bytes": 38055,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 770,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 1157.04,
+          "height_pt": 892.8,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "lhxp0073",
+      "bytes": 63726,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2062,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fqwm0045",
+      "bytes": 30812,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 655,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 898.2,
+          "height_pt": 1161.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "tfnh0039",
+      "bytes": 349548,
+      "page_count": 7,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 19653,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 771.0,
+          "height_pt": 595.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 771.0,
+          "height_pt": 595.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 771.0,
+          "height_pt": 595.0,
+          "rotation": 0
+        },
+        {
+          "page": 6,
+          "width_pt": 771.0,
+          "height_pt": 595.0,
+          "rotation": 0
+        },
+        {
+          "page": 7,
+          "width_pt": 771.0,
+          "height_pt": 595.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "thgp0041",
+      "bytes": 531637,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 4462,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "qxcw0148",
+      "bytes": 27158,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 498,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 620.64,
+          "height_pt": 797.04,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fspb0030",
+      "bytes": 125086,
+      "page_count": 4,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3022,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 900.0,
+          "height_pt": 1162.44,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 903.96,
+          "height_pt": 1165.68,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 898.56,
+          "height_pt": 1161.36,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 901.08,
+          "height_pt": 1163.16,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "nfwb0046",
+      "bytes": 38360,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1136,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 606.72,
+          "height_pt": 786.48,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hjpv0105",
+      "bytes": 46873,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 451,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fjvp0060",
+      "bytes": 31687,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 614,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ksgh0004",
+      "bytes": 17123,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 610,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "qgkw0037",
+      "bytes": 122507,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3719,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 893.52,
+          "height_pt": 1157.4,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 893.88,
+          "height_pt": 1157.76,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "gspv0105",
+      "bytes": 97395,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2157,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 765.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 765.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 766.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ylfh0144",
+      "bytes": 17965,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 682,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "jlbh0038",
+      "bytes": 25632,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 614,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 601.44,
+          "height_pt": 775.44,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rskw0073",
+      "bytes": 31718,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 860,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "nlbw0181",
+      "bytes": 41118,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 937,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 598.5,
+          "height_pt": 844.38,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.1.7 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fhkc0141",
+      "bytes": 55187,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2847,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fmnp0115",
+      "bytes": 35348,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 818,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "tyvk0067",
+      "bytes": 24850,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 864,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "lpkh0169",
+      "bytes": 57827,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1140,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 600.66,
+          "height_pt": 845.82,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.1.7 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "fsgb0114",
+      "bytes": 29313,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 896,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 791.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "npkk0143",
+      "bytes": 50214,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 641,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 779.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "pkhg0049",
+      "bytes": 17784,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 555,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "hgcf0145",
+      "bytes": 31777,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 654,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 777.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "mqfm0045",
+      "bytes": 31238,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 649,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 930.96,
+          "height_pt": 1185.84,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "qpgm0045",
+      "bytes": 26008,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 619,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 894.96,
+          "height_pt": 1158.84,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "rxhv0031",
+      "bytes": 19088,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 619,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "ntjl0033",
+      "bytes": 21230,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 665,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 760.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "qgmh0008",
+      "bytes": 30509,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1120,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "rxbw0181",
+      "bytes": 46022,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 940,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 599.4,
+          "height_pt": 845.1,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.1.7 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hfhv0061",
+      "bytes": 43177,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1348,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "fkwb0046",
+      "bytes": 39513,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1103,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.36,
+          "height_pt": 788.4,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "ghfk0010",
+      "bytes": 21001,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 547,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "rqkh0042",
+      "bytes": 127810,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3756,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 907.56,
+          "height_pt": 1168.2,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 906.84,
+          "height_pt": 1167.84,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "jnkn0094",
+      "bytes": 22983,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 647,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "tnfm0044",
+      "bytes": 42011,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 558,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "qkmp0115",
+      "bytes": 77543,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 710,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 797.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "ggbh0038",
+      "bytes": 28238,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 566,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 605.28,
+          "height_pt": 778.32,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "hzgk0189",
+      "bytes": 442808,
+      "page_count": 5,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 21464,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 601.92,
+          "height_pt": 846.36,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 601.2,
+          "height_pt": 845.82,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 844.38,
+          "height_pt": 599.04,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 601.74,
+          "height_pt": 846.18,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 596.16,
+          "height_pt": 842.22,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 2.0.7 (by lowagie.com)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "zzfh0144",
+      "bytes": 33514,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1373,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mpmb0100",
+      "bytes": 55433,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1705,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 773.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "htwk0010",
+      "bytes": 22405,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 631,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "grxp0028",
+      "bytes": 731486,
+      "page_count": 13,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 30275,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 4,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 5,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 6,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 7,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 8,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 9,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 10,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 11,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 12,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        },
+        {
+          "page": 13,
+          "width_pt": 606.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "yxwd0056",
+      "bytes": 19390,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 453,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 609.0,
+          "height_pt": 808.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "qymd0216",
+      "bytes": 35814,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 876,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 610.0,
+          "height_pt": 792.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    },
+    {
+      "document_id": "jjlh0144",
+      "bytes": 51167,
+      "page_count": 2,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2602,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "pjvc0030",
+      "bytes": 33225,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 861,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 893.88,
+          "height_pt": 1157.76,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "lhvx0047",
+      "bytes": 30520,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 730,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 595.0,
+          "height_pt": 771.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Omnipage CaptureSDK V12.7 http://www.scansoft.com; modified using iText 4.2.0 by 1T3XT",
+      "pdf_creator": "Omnipage CaptureSDK V12.7 http://www.scansoft.com"
+    },
+    {
+      "document_id": "ffcy0002",
+      "bytes": 70380,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 3266,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 576.0,
+          "height_pt": 756.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "lrfb0105",
+      "bytes": 175498,
+      "page_count": 3,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 2975,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 772.0,
+          "rotation": 0
+        },
+        {
+          "page": 2,
+          "width_pt": 614.0,
+          "height_pt": 772.0,
+          "rotation": 0
+        },
+        {
+          "page": 3,
+          "width_pt": 614.0,
+          "height_pt": 772.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText by lowagie.com (r1.02b;p128)",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "mqxp0045",
+      "bytes": 46114,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 1273,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 611.28,
+          "height_pt": 790.08,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "iText 4.2.0 by 1T3XT",
+      "pdf_creator": null
+    },
+    {
+      "document_id": "glyg0129",
+      "bytes": 27326,
+      "page_count": 1,
+      "has_searchable_text_layer": true,
+      "searchable_text_chars": 702,
+      "page_dims_pt": [
+        {
+          "page": 1,
+          "width_pt": 614.0,
+          "height_pt": 810.0,
+          "rotation": 0
+        }
+      ],
+      "pdf_producer": "Scansoft Capture Development System V12.0; modified using iText 2.1.7 by 1T3XT",
+      "pdf_creator": "CaptureSDK ENGine - www.scansoft.com"
+    }
+  ]
+}

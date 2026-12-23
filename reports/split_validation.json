@@ -1,0 +1,22 @@
+{
+  "validated_at_utc": "2026-12-23T05:56:45.100021+00:00",
+  "valid": true,
+  "errors": [],
+  "manifest_csv": "frozen_split_manifest.csv",
+  "manifest_csv_sha256": "18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730",
+  "manifest_json_sha256": "e1426aee864308bc697b6c1e8e94f3a9fd60ed7e295f457fd56463001f415c8e",
+  "json_matches_csv": true,
+  "total_records": 350,
+  "unique_ids": 350,
+  "dev_count": 200,
+  "test_count": 150,
+  "overlap_count": 0,
+  "duplicate_group_count": 339,
+  "cross_boundary_groups": [],
+  "cross_boundary_pdf_sha256": [],
+  "missing_expected_ids": [],
+  "extra_unexpected_ids": [],
+  "selection_seeds": [
+    20261223
+  ]
+}

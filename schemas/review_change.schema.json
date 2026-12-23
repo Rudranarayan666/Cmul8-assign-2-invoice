@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-lab.local/schemas/review_change.schema.json",
+  "title": "Human Review Change Record",
+  "description": "Immutable audit record of a human reviewer action against an original proposal.",
+  "type": "object",
+  "required": [
+    "change_id",
+    "reviewer",
+    "task_id",
+    "document_id",
+    "proposal_id",
+    "page",
+    "field",
+    "action",
+    "before_value",
+    "after_value",
+    "before_bbox",
+    "after_bbox",
+    "timestamp_utc",
+    "notes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "change_id": { "type": "string", "minLength": 1 },
+    "reviewer": { "type": "string", "minLength": 1 },
+    "task_id": { "type": ["string", "integer"] },
+    "document_id": { "type": "string", "minLength": 1 },
+    "proposal_id": { "type": ["string", "null"] },
+    "page": { "type": "integer", "minimum": 1 },
+    "field": {
+      "type": "string",
+      "enum": [
+        "invoice_number",
+        "purchase_order_number",
+        "invoice_date",
+        "due_date",
+        "amount_due",
+        "total_amount",
+        "total_tax"
+      ]
+    },
+    "action": {
+      "type": "string",
+      "enum": ["accepted", "rejected", "corrected_value", "corrected_box", "added_missing_field"]
+    },
+    "before_value": { "type": ["string", "null"] },
+    "after_value": { "type": ["string", "null"] },
+    "before_bbox": {
+      "type": ["array", "null"],
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "type": "number" }
+    },
+    "after_bbox": {
+      "type": ["array", "null"],
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "type": "number" }
+    },
+    "coordinate_system": { "const": "page_image_pixels" },
+    "timestamp_utc": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-lab.local/schemas/run_config.schema.json",
+  "title": "Pipeline Run Configuration",
+  "type": "object",
+  "required": [
+    "git_commit",
+    "split_manifest_sha256",
+    "python_version",
+    "timestamp_utc",
+    "fields",
+    "render_dpi",
+    "ocr_engine",
+    "ocr_version",
+    "rules_version",
+    "normalization_version",
+    "scoring_version"
+  ],
+  "properties": {
+    "git_commit": { "type": "string" },
+    "split_manifest_sha256": { "type": "string" },
+    "python_version": { "type": "string" },
+    "uv_lock_sha256": { "type": ["string", "null"] },
+    "timestamp_utc": { "type": "string" },
+    "fields": { "type": "array", "items": { "type": "string" } },
+    "render_dpi": { "type": "integer", "minimum": 72 },
+    "ocr_engine": { "type": "string" },
+    "ocr_version": { "type": "string" },
+    "preprocessing": { "type": "object" },
+    "models": { "type": "array", "items": { "type": "object" } },
+    "rules_version": { "type": "string" },
+    "cross_encoder_decision": { "type": "string" },
+    "confidence_thresholds": { "type": "object" },
+    "normalization_version": { "type": "string" },
+    "scoring_version": { "type": "string" }
+  }
+}

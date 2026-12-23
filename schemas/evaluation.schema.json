@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-lab.local/schemas/evaluation.schema.json",
+  "title": "Evaluation Report",
+  "description": "Machine-readable evaluation output covering value-only, localization, joint IoU>=0.50, and runtime.",
+  "type": "object",
+  "required": [
+    "split",
+    "system",
+    "generated_at_utc",
+    "git_commit",
+    "split_manifest_sha256",
+    "document_counts",
+    "value_metrics",
+    "joint_metrics",
+    "runtime"
+  ],
+  "properties": {
+    "split": { "type": "string", "enum": ["dev", "test"] },
+    "system": { "type": "string" },
+    "generated_at_utc": { "type": "string" },
+    "git_commit": { "type": "string" },
+    "split_manifest_sha256": { "type": "string" },
+    "document_counts": {
+      "type": "object",
+      "required": ["attempted", "completed", "failed", "scored"],
+      "properties": {
+        "attempted": { "type": "integer", "minimum": 0 },
+        "completed": { "type": "integer", "minimum": 0 },
+        "failed": { "type": "integer", "minimum": 0 },
+        "scored": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "value_metrics": { "type": "object" },
+    "localization_metrics": { "type": "object" },
+    "joint_metrics": { "type": "object" },
+    "candidate_recall": { "type": "object" },
+    "breakdowns": { "type": "object" },
+    "runtime": { "type": "object" },
+    "notes": { "type": "array", "items": { "type": "string" } }
+  }
+}

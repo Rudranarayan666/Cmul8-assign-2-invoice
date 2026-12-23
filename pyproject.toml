@@ -1,0 +1,70 @@
+[project]
+name = "invoice-lab"
+version = "0.1.0"
+description = "CMUL8 Invoice Understanding, Extraction, Grounded Proposals, Label Studio Review, and Rigorous Evaluation on INV-CDIP"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+dependencies = [
+    "pymupdf>=1.24.0,<2.0.0",
+    "pillow>=10.4.0,<13.0.0",
+    "pytesseract>=0.3.13,<0.4.0",
+    "numpy>=1.26.0,<3.0.0",
+    "pandas>=2.2.0,<3.0.0",
+    "pydantic>=2.7.0,<3.0.0",
+    "jsonschema>=4.22.0,<5.0.0",
+    "scikit-learn>=1.5.0,<2.0.0",
+    "scipy>=1.13.0,<2.0.0",
+    "rapidfuzz>=3.9.0,<4.0.0",
+    "typer>=0.12.0,<1.0.0",
+    "tqdm>=4.66.0,<5.0.0",
+    "psutil>=6.0.0,<8.0.0",
+    "jupytext>=1.16.0,<2.0.0",
+]
+
+[project.optional-dependencies]
+vision = [
+    "opencv-python-headless>=4.10.0,<5.0.0",
+]
+rerank = [
+    "torch>=2.3.0,<3.0.0",
+    "transformers>=4.42.0,<5.0.0",
+    "sentence-transformers>=3.0.0,<6.0.0",
+]
+ocr-alt = [
+    "rapidocr-onnxruntime>=1.3.24,<2.0.0",
+    "onnxruntime>=1.18.0,<2.0.0",
+]
+labelstudio = [
+    "label-studio-sdk>=1.0.0,<2.0.0",
+]
+dev = [
+    "pytest>=8.2.0,<9.0.0",
+    "ruff>=0.5.0,<1.0.0",
+]
+
+[project.scripts]
+invoice-lab = "invoice_lab.cli:app"
+
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/invoice_lab"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore:cannot collect test class 'TestSetLeakageError':pytest.PytestCollectionWarning",
+]

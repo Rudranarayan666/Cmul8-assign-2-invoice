@@ -1,0 +1,11 @@
+{
+  "valid_for_split_creation": true,
+  "annotation_files": 350,
+  "pdf_files": 350,
+  "corrupt_pdfs": 0,
+  "total_pages": 541,
+  "multi_page_docs": 74,
+  "searchable_text_docs": 350,
+  "duplicate_label_docs": 1,
+  "tesseract_available": true
+}

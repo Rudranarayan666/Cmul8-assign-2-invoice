@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-lab.local/schemas/label_studio_task.schema.json",
+  "title": "Label Studio Import Task with Predictions",
+  "description": "One page image per task, with percentage-based rectanglelabels predictions.",
+  "type": "object",
+  "required": ["data"],
+  "properties": {
+    "id": { "type": ["integer", "string"] },
+    "data": {
+      "type": "object",
+      "required": ["image", "document_id", "page", "page_width", "page_height", "split"],
+      "properties": {
+        "image": { "type": "string", "minLength": 1 },
+        "document_id": { "type": "string", "minLength": 1 },
+        "page": { "type": "integer", "minimum": 1 },
+        "page_count": { "type": "integer", "minimum": 1 },
+        "page_width": { "type": "integer", "minimum": 1 },
+        "page_height": { "type": "integer", "minimum": 1 },
+        "split": { "type": "string", "enum": ["dev"] },
+        "source_url": { "type": "string" }
+      }
+    },
+    "predictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["model_version", "result"],
+        "properties": {
+          "model_version": { "type": "string" },
+          "score": { "type": "number" },
+          "result": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "from_name", "to_name", "type", "original_width", "original_height", "value"],
+              "properties": {
+                "id": { "type": "string" },
+                "from_name": { "type": "string" },
+                "to_name": { "type": "string" },
+                "type": { "type": "string", "enum": ["rectanglelabels", "textarea"] },
+                "original_width": { "type": "integer", "minimum": 1 },
+                "original_height": { "type": "integer", "minimum": 1 },
+                "image_rotation": { "type": "number" },
+                "score": { "type": "number" },
+                "value": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

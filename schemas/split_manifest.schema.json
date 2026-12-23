@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-lab.local/schemas/split_manifest.schema.json",
+  "title": "Frozen Split Manifest",
+  "description": "Deterministic 200 dev / 150 test split manifest. Contains zero annotation values.",
+  "type": "array",
+  "minItems": 350,
+  "maxItems": 350,
+  "items": {
+    "type": "object",
+    "required": [
+      "document_id",
+      "split",
+      "duplicate_group_id",
+      "pdf_sha256",
+      "source_file",
+      "source_url",
+      "page_count",
+      "vendor_group",
+      "layout_group",
+      "scan_quality_group",
+      "selection_seed",
+      "selection_reason"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "document_id": { "type": "string", "minLength": 4 },
+      "split": { "type": "string", "enum": ["dev", "test"] },
+      "duplicate_group_id": { "type": "string", "minLength": 1 },
+      "pdf_sha256": { "type": ["string", "null"] },
+      "source_file": { "type": "string" },
+      "source_url": { "type": "string", "format": "uri" },
+      "page_count": { "type": ["integer", "null"], "minimum": 0 },
+      "vendor_group": { "type": "string" },
+      "layout_group": { "type": "string" },
+      "scan_quality_group": { "type": "string" },
+      "selection_seed": { "type": "integer" },
+      "selection_reason": { "type": "string" }
+    }
+  }
+}

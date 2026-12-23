@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-lab.local/schemas/source_annotation.schema.json",
+  "title": "INV-CDIP Raw Source Annotation",
+  "description": "Verified schema of raw annotation JSON files from salesforce/inv-cdip@80a7c2cfb6838f4a02d04257444b528837d6fda9.",
+  "type": "object",
+  "required": ["Fields", "image_dims"],
+  "additionalProperties": false,
+  "properties": {
+    "image_dims": {
+      "type": "string",
+      "pattern": "^\\[[0-9]+,\\s*[0-9]+,\\s*[0-9]+\\]$",
+      "description": "Python-formatted list string '[height, width, channels]' for rendered page 1."
+    },
+    "Fields": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["key", "value"],
+        "additionalProperties": false,
+        "properties": {
+          "value": {
+            "type": "object",
+            "required": ["label", "tag", "bbox"],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "enum": [
+                  "Invoice_number",
+                  "Purchase_order",
+                  "Invoice_date",
+                  "due_date",
+                  "amount_due",
+                  "total_amount",
+                  "total_tax_amount"
+                ]
+              },
+              "tag": {
+                "type": "string",
+                "minLength": 1
+              },
+              "bbox": { "$ref": "#/$defs/bbox" }
+            }
+          },
+          "key": {
+            "type": "object",
+            "required": ["tag"],
+            "additionalProperties": false,
+            "properties": {
+              "tag": { "type": ["string", "null"] },
+              "bbox": { "$ref": "#/$defs/bbox" }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "bbox": {
+      "type": "object",
+      "required": ["xmin", "ymin", "xmax", "ymax"],
+      "additionalProperties": false,
+      "properties": {
+        "xmin": { "type": "integer", "minimum": 0 },
+        "ymin": { "type": "integer", "minimum": 0 },
+        "xmax": { "type": "integer", "minimum": 0 },
+        "ymax": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

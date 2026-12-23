@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-lab.local/schemas/candidate.schema.json",
+  "title": "Field Extraction Candidate",
+  "description": "Candidate field occurrence with geometry, source token IDs, and explainable feature contributions.",
+  "type": "object",
+  "required": [
+    "candidate_id",
+    "document_id",
+    "page",
+    "field",
+    "raw_value",
+    "normalized_value",
+    "bbox",
+    "coordinate_system",
+    "page_width",
+    "page_height",
+    "source_token_ids",
+    "evidence_text",
+    "matched_key_text",
+    "matched_key_bbox",
+    "features",
+    "score",
+    "score_type",
+    "status",
+    "rule_or_model_version"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "candidate_id": { "type": "string" },
+    "document_id": { "type": "string" },
+    "page": { "type": "integer", "minimum": 1 },
+    "field": {
+      "type": "string",
+      "enum": [
+        "invoice_number",
+        "purchase_order_number",
+        "invoice_date",
+        "due_date",
+        "amount_due",
+        "total_amount",
+        "total_tax"
+      ]
+    },
+    "raw_value": { "type": "string" },
+    "normalized_value": { "type": ["string", "null"] },
+    "bbox": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "type": "number" }
+    },
+    "coordinate_system": { "const": "page_image_pixels" },
+    "page_width": { "type": "integer", "minimum": 1 },
+    "page_height": { "type": "integer", "minimum": 1 },
+    "source_token_ids": { "type": "array", "items": { "type": "string" } },
+    "evidence_text": { "type": "string" },
+    "matched_key_text": { "type": ["string", "null"] },
+    "matched_key_bbox": {
+      "type": ["array", "null"],
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "type": "number" }
+    },
+    "features": { "type": "object", "additionalProperties": { "type": "number" } },
+    "score": { "type": "number" },
+    "score_type": { "type": "string", "enum": ["heuristic", "ml_oof_uncalibrated", "ml_calibrated", "cross_encoder_raw"] },
+    "status": {
+      "type": "string",
+      "enum": ["accepted_auto", "low_confidence", "conflicting_candidate", "invalid_value", "rejected_by_rule"]
+    },
+    "rule_or_model_version": { "type": "string" }
+  }
+}

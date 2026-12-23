@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-lab.local/schemas/reviewed_export.schema.json",
+  "title": "Label Studio Reviewed Export Array",
+  "description": "JSON array exported from Label Studio after human review.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "data", "annotations"],
+    "properties": {
+      "id": { "type": ["integer", "string"] },
+      "data": { "type": "object" },
+      "annotations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["result"],
+          "properties": {
+            "id": { "type": ["integer", "string"] },
+            "result": { "type": "array" },
+            "was_cancelled": { "type": "boolean" },
+            "created_at": { "type": "string" },
+            "updated_at": { "type": "string" }
+          }
+        }
+      },
+      "predictions": { "type": "array" }
+    }
+  }
+}

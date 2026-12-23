@@ -1,0 +1,32 @@
+{
+  "generated_at_utc": "2026-12-23T05:56:39.392486+00:00",
+  "os": "Windows-10-10.0.26300-SP0",
+  "os_system": "Windows",
+  "os_release": "10",
+  "architecture": "AMD64",
+  "cpu_logical_cores": 16,
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "python_executable": "D:\\Myproject\\CUL8ASSIGNMENT 2 INVOICE\\.venv\\Scripts\\python.exe",
+  "ram_total_gb": 15.82,
+  "ram_available_gb": 1.78,
+  "disk_total_gb": 223.69,
+  "disk_free_gb": 147.79,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB, 566.07",
+  "cuda_driver_max_version": "12.7",
+  "tesseract_binary": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+  "tesseract_version": null,
+  "tesseract_langs": [],
+  "binaries": {
+    "python": "D:\\Myproject\\CUL8ASSIGNMENT 2 INVOICE\\.venv\\Scripts\\python.EXE",
+    "uv": "<USER_HOME>\\AppData\\Local\\Microsoft\\WinGet\\Links\\uv.EXE",
+    "git": "C:\\Program Files\\Git\\cmd\\git.EXE",
+    "tesseract": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "pdftoppm": null,
+    "pdfinfo": null,
+    "gs": null,
+    "nvidia-smi": "C:\\WINDOWS\\system32\\nvidia-smi.EXE",
+    "label-studio": null
+  },
+  "uv_version": "uv 0.14.0 (5fa93ac02 2026-12-17 x86_64-pc-windows-msvc)",
+  "git_version": "git version 2.49.0.windows.1"
+}
