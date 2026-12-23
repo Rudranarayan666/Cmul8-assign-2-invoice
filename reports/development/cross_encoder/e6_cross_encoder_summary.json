@@ -1,0 +1,110 @@
+{
+  "generated_at_utc": "2026-12-23T06:25:48.085285+00:00",
+  "git_commit": "a84fe63ba8ae247890d7d9dffecd33a659a1bce3",
+  "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "model_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "license": "Apache-2.0",
+  "parameter_count": 22713601,
+  "within_4b_constraint": true,
+  "device": "cpu",
+  "batch_size": 32,
+  "num_candidate_pairs": 5008,
+  "model_load_seconds": 76.844,
+  "inference_seconds": 45.548,
+  "avg_ms_per_pair": 9.095,
+  "peak_gpu_memory_mb": null,
+  "baseline_e4_hgb_val_macro_f1": 0.6182,
+  "inclusion_threshold_abs_gain": 0.02,
+  "zeroshot_ce": {
+    "value_macro": {
+      "precision": 0.5394,
+      "recall": 0.446,
+      "f1": 0.4862
+    },
+    "joint_macro": {
+      "precision": 0.3517,
+      "recall": 0.2863,
+      "f1": 0.3142
+    },
+    "per_field_f1": {
+      "invoice_number": 0.377,
+      "purchase_order_number": 0.1687,
+      "invoice_date": 0.6667,
+      "due_date": 0.6667,
+      "amount_due": 0.5814,
+      "total_amount": 0.6393,
+      "total_tax": 0.3038
+    }
+  },
+  "hgb_plus_ce_oof": {
+    "value_macro": {
+      "precision": 0.7081,
+      "recall": 0.58,
+      "f1": 0.6347
+    },
+    "joint_macro": {
+      "precision": 0.4714,
+      "recall": 0.3814,
+      "f1": 0.4196
+    },
+    "per_field_f1": {
+      "invoice_number": 0.6021,
+      "purchase_order_number": 0.3855,
+      "invoice_date": 0.7236,
+      "due_date": 0.7451,
+      "amount_due": 0.7326,
+      "total_amount": 0.6967,
+      "total_tax": 0.557
+    },
+    "cv": {
+      "kind": "hgb",
+      "n_splits": 5,
+      "seed": 20261223,
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 2364,
+          "val_rows": 591,
+          "val_pos": 109,
+          "val_groups": 35
+        },
+        {
+          "fold": 2,
+          "train_rows": 2364,
+          "val_rows": 591,
+          "val_pos": 117,
+          "val_groups": 37
+        },
+        {
+          "fold": 3,
+          "train_rows": 2364,
+          "val_rows": 591,
+          "val_pos": 138,
+          "val_groups": 39
+        },
+        {
+          "fold": 4,
+          "train_rows": 2364,
+          "val_rows": 591,
+          "val_pos": 125,
+          "val_groups": 39
+        },
+        {
+          "fold": 5,
+          "train_rows": 2364,
+          "val_rows": 591,
+          "val_pos": 120,
+          "val_groups": 39
+        }
+      ]
+    }
+  },
+  "best_delta_vs_e4_hgb": 0.0165,
+  "decision": "EXCLUDE",
+  "decision_reason": "Apples-to-apples delta +0.0008 val macro F1 and -0.0039 joint macro F1 fails predeclared +0.020 threshold while adding 22.7M params + PyTorch + 45.5s CPU inference.",
+  "apples_to_apples_note": "ce_venv installed editable src/ after PO Box guard (5008 E3c pairs, 2955 labeled pairs, 189 groups). Fair baseline is E4-v3-HGB (0.6339 val F1, 0.4235 joint F1), not stale arg 0.6182 (pre-PO-Box E4-v2-HGB).",
+  "apples_to_apples_e4_v3_hgb_val_macro_f1": 0.6339,
+  "apples_to_apples_e4_v3_hgb_joint_macro_f1": 0.4235,
+  "apples_to_apples_delta_val_macro_f1": 0.0008,
+  "apples_to_apples_delta_joint_macro_f1": -0.0039
+}

@@ -1,0 +1,61 @@
+{
+  "ocr_dir": "artifacts\\ocr_alt\\embedded_pdf\\dev",
+  "docs": 200,
+  "total_pages": 312,
+  "empty_pages": 0,
+  "mean_words_per_page": 251.23,
+  "median_words_per_page": 145.5,
+  "mean_word_conf": null,
+  "median_word_conf": null,
+  "page1_gt_substring_recall_upper_bound": {
+    "invoice_number": {
+      "refs": 194,
+      "exact_hits": 151,
+      "alnum_hits": 162,
+      "exact_rate": 0.7784,
+      "alnum_rate": 0.8351
+    },
+    "purchase_order_number": {
+      "refs": 48,
+      "exact_hits": 22,
+      "alnum_hits": 28,
+      "exact_rate": 0.4583,
+      "alnum_rate": 0.5833
+    },
+    "invoice_date": {
+      "refs": 199,
+      "exact_hits": 120,
+      "alnum_hits": 149,
+      "exact_rate": 0.603,
+      "alnum_rate": 0.7487
+    },
+    "due_date": {
+      "refs": 29,
+      "exact_hits": 24,
+      "alnum_hits": 24,
+      "exact_rate": 0.8276,
+      "alnum_rate": 0.8276
+    },
+    "amount_due": {
+      "refs": 89,
+      "exact_hits": 42,
+      "alnum_hits": 73,
+      "exact_rate": 0.4719,
+      "alnum_rate": 0.8202
+    },
+    "total_amount": {
+      "refs": 126,
+      "exact_hits": 55,
+      "alnum_hits": 109,
+      "exact_rate": 0.4365,
+      "alnum_rate": 0.8651
+    },
+    "total_tax": {
+      "refs": 48,
+      "exact_hits": 31,
+      "alnum_hits": 44,
+      "exact_rate": 0.6458,
+      "alnum_rate": 0.9167
+    }
+  }
+}

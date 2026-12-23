@@ -40,6 +40,7 @@ FEATURE_NAMES: tuple[str, ...] = (
     "region_prior",
     "in_footer_zone",
     "has_currency",
+    "is_zero_amount",
     "neg_context_penalty",
     "gap_penalty",
     "is_ambiguous_date",

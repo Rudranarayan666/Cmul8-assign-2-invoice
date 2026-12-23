@@ -27,43 +27,57 @@ from invoice_lab.ocr.tesseract_engine import OCRWord
 RULES_VERSION_BASELINE = "baseline_e1_keyword_regex_v1"
 RULES_VERSION_SPATIAL_LINES = "spatial_e2_lines_v1"
 RULES_VERSION_SPATIAL_ROWS = "spatial_e3_rows_cols_v1"
+RULES_VERSION_SPATIAL_ROWS_V2 = "spatial_e3b_rows_cols_v2"
+RULES_VERSION_SPATIAL_ROWS_V3 = "spatial_e3c_rows_cols_pobox_v3"
 
 FIELD_KEYWORDS: dict[str, tuple[tuple[str, float], ...]] = {
     "invoice_number": (
         ("invoice number", 1.0),
+        ("invoice no.", 1.0),
         ("invoice no", 1.0),
         ("invoice #", 1.0),
         ("inv number", 0.95),
+        ("inv no.", 0.95),
         ("inv no", 0.95),
         ("inv #", 0.95),
+        ("inv.", 0.85),
         ("invoice id", 0.92),
         ("bill no", 0.80),
         ("bill number", 0.80),
         ("document no", 0.72),
         ("doc no", 0.70),
         ("invoice", 0.60),
+        ("number", 0.50),
     ),
     "purchase_order_number": (
         ("purchase order number", 1.0),
         ("purchase order no", 1.0),
         ("purchase order #", 1.0),
         ("purchase order", 0.96),
+        ("customer order no", 0.94),
+        ("your order number", 0.94),
+        ("your order no", 0.92),
+        ("agency p.o.", 0.96),
+        ("customer p.o.", 0.96),
         ("p.o. number", 1.0),
         ("p.o. no", 1.0),
         ("p.o. #", 1.0),
+        ("p.o.#", 0.98),
         ("po number", 1.0),
         ("po no", 0.98),
         ("po #", 0.98),
+        ("po#", 0.98),
         ("order number", 0.86),
         ("order no", 0.84),
         ("customer po", 0.95),
         ("your order", 0.80),
-        ("p.o.", 0.75),
+        ("p.o.", 0.78),
         ("po", 0.62),
     ),
     "invoice_date": (
         ("invoice date", 1.0),
         ("date of invoice", 1.0),
+        ("date of inv", 0.96),
         ("inv date", 0.95),
         ("inv. date", 0.95),
         ("bill date", 0.85),
@@ -71,7 +85,7 @@ FIELD_KEYWORDS: dict[str, tuple[tuple[str, float], ...]] = {
         ("date issued", 0.88),
         ("issue date", 0.88),
         ("issued", 0.68),
-        ("date", 0.60),
+        ("date", 0.62),
     ),
     "due_date": (
         ("payment due date", 1.0),
@@ -84,10 +98,11 @@ FIELD_KEYWORDS: dict[str, tuple[tuple[str, float], ...]] = {
         ("payable by", 0.85),
     ),
     "amount_due": (
+        ("total amount due upon receipt", 1.0),
         ("total amount due", 1.0),
         ("amount due", 1.0),
         ("balance due", 0.98),
-        ("total due", 0.95),
+        ("total due", 0.96),
         ("net payable", 0.92),
         ("amount payable", 0.92),
         ("please pay", 0.88),
@@ -99,19 +114,24 @@ FIELD_KEYWORDS: dict[str, tuple[tuple[str, float], ...]] = {
     "total_amount": (
         ("grand total", 1.0),
         ("invoice total", 1.0),
-        ("total amount", 0.98),
         ("total invoice", 0.96),
+        ("invoice amount", 0.96),
+        ("total amount", 0.98),
+        ("pay this amount", 0.92),
         ("total charges", 0.90),
         ("total usd", 0.92),
         ("total", 0.72),
     ),
     "total_tax": (
         ("total tax amount", 1.0),
+        ("total taxes", 0.98),
         ("total tax", 1.0),
+        ("tax total", 0.96),
         ("sales tax", 0.96),
         ("tax amount", 0.96),
         ("state tax", 0.88),
         ("local tax", 0.85),
+        ("taxes", 0.88),
         ("vat", 0.88),
         ("gst", 0.88),
         ("hst", 0.85),
@@ -121,31 +141,36 @@ FIELD_KEYWORDS: dict[str, tuple[tuple[str, float], ...]] = {
 
 # Conflicting neighboring keywords that strongly indicate a DIFFERENT field.
 NEGATIVE_KEYWORDS: dict[str, tuple[str, ...]] = {
-    "invoice_number": ("order", "p.o", "po ", "date", "phone", "fax", "account", "page", "zip", "tax id", "fed id", "vendor"),
-    "purchase_order_number": ("invoice", "inv ", "date", "phone", "fax", "account", "page", "check"),
-    "invoice_date": ("due", "ship", "order", "received", "printed", "period", "from", "thru", "through", "paid"),
+    "invoice_number": ("order", "p.o", "po ", "date", "phone", "fax", "account", "page", "zip", "tax id", "fed id", "vendor", "discard"),
+    "purchase_order_number": ("invoice", "inv ", "date", "phone", "fax", "account", "page", "check", "p.o. box", "po box", "box "),
+    "invoice_date": ("due", "ship", "order date", "received", "printed", "period", "thru", "through", "paid"),
     "due_date": ("invoice date", "inv date", "ship", "order date", "period"),
-    "amount_due": ("subtotal", "sub-total", "sub total", "tax", "vat", "gst", "discount", "freight", "shipping", "paid", "credit", "previous"),
-    "total_amount": ("subtotal", "sub-total", "sub total", "tax", "vat", "gst", "discount", "freight", "shipping", "quantity", "qty", "unit price", "rate"),
-    "total_tax": ("subtotal", "sub-total", "sub total", "grand total", "invoice total", "balance due", "amount due", "tax id", "tax exempt", "rate", "%"),
+    "amount_due": ("subtotal", "sub-total", "sub total", "tax", "vat", "gst", "discount", "freight", "shipping", "paid", "credit", "previous", "gross", "weight", "kg"),
+    "total_amount": ("subtotal", "sub-total", "sub total", "tax", "vat", "gst", "discount", "freight", "shipping", "quantity", "qty", "unit price", "rate", "gross", "weight", "kg", "lbs", "total for "),
+    "total_tax": ("subtotal", "sub-total", "sub total", "grand total", "invoice total", "balance due", "amount due", "tax id", "tax exempt", "taxable", "rate", "%"),
 }
 
 _DATE_SPAN_RE = re.compile(
     r"(?:\b\d{4}[-/.]\d{1,2}[-/.]\d{1,2}\b"
     r"|\b\d{1,2}\s*[-/.]\s*\d{1,2}\s*[-/.]\s*(?:\d{4}|\d{2})\b"
-    r"|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?[,\s]+(?:\d{4}|\d{2})\b"
+    r"|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s*\d{1,2}(?:st|nd|rd|th)?[,\s]+(?:\d{4}|\d{2})\b"
+    r"|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s*\d{1,2}\s*[-/.]\s*(?:\d{4}|\d{2})\b"
     r"|\b\d{1,2}(?:st|nd|rd|th)?[\s\-/]+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?[\s\-/,]+(?:\d{4}|\d{2})\b)",
     re.IGNORECASE,
 )
 
+# Capture full digits before decimal (fixes truncation bug like '41769 .00' -> '417') and leading-dot '.00'.
 _AMOUNT_SPAN_RE = re.compile(
-    r"(?:[\$€£]\s*\(?-?\d{1,3}(?:[,\.\s]\d{3})*(?:[.,]\d{2})?\)?"
-    r"|\(?-?\d{1,3}(?:,\d{3})+\.\d{2}\)?"
-    r"|\(?-?\d+\.\d{2}\)?"
-    r"|\(?-?\d{1,3}(?:\.\d{3})+,\d{2}\)?)",
+    r"(?<![\d.])"
+    r"(?:\(?-?[\$€£]?\s*(?:\d{1,3}(?:,\d{3})+|\d+)\s?\.\d{2}\)?"
+    r"|\(?-?[\$€£]\s*(?:\d{1,3}(?:,\d{3})+|\d+)\)?"
+    r"|\(?-?[\$€£]?\s*\.\d{2}\)?"
+    r"|\(?-?\d{1,3}(?:\.\d{3})+,\d{2}\)?)"
+    r"(?!\d)",
 )
 
 _ID_SPAN_RE = re.compile(r"\b[A-Z0-9][A-Z0-9\-/_#]{1,28}\b", re.IGNORECASE)
+_ID_SPACED_HYPHEN_RE = re.compile(r"\b([A-Z]{1,5})\s+-\s+(\d{1,12})\b", re.IGNORECASE)
 
 
 @dataclass
@@ -232,14 +257,24 @@ def _match_key_phrases(line: TextLine, field: str) -> list[tuple[str, float, lis
                 prev_tok = low_toks[i - 1] if i > 0 else ""
                 if prev_tok in ("due", "ship", "order", "pay", "received", "print", "birth"):
                     continue
-            # Guard "po" from matching random short words/suffixes.
-            if field == "purchase_order_number" and kw == "po":
-                if toks[i].text.upper() not in ("PO", "P.O.", "P.O", "PO:", "PO#"):
+            # Guard "po" / "p.o." from matching mailing addresses ("PO Box", "P.O. Box", "P. O. Box").
+            if field == "purchase_order_number" and kw in ("po", "p.o.", "p.o.#", "po#", "po no"):
+                next_tok = low_toks[i + klen] if i + klen < len(toks) else ""
+                if next_tok in ("box", "box.", "box,", "b0x", "bx", "drawer"):
+                    continue
+                if kw == "po" and toks[i].text.upper() not in ("PO", "P.O.", "P.O", "PO:", "PO#"):
                     continue
             # Guard "tax" from "tax id" / "federal tax id".
             if field == "total_tax" and kw == "tax":
                 next_tok = low_toks[i + klen] if i + klen < len(toks) else ""
                 if next_tok in ("id", "no", "number", "exempt", "reg", "rate", "#"):
+                    continue
+            # Guard generic "number" keyword so it only matches in header/top half and not after "phone"/"order"/"po".
+            if field == "invoice_number" and kw == "number":
+                prev_tok = low_toks[i - 1] if i > 0 else ""
+                if prev_tok in ("order", "p.o.", "po", "account", "acct", "phone", "tel", "fax", "page", "reference", "ref", "id", "tax", "vendor", "customer", "routing", "check", "contract", "job", "policy", "license"):
+                    continue
+                if toks[i].y1 > 0.45 * toks[i].page_height:
                     continue
             kb = union_bboxes([[w.x1, w.y1, w.x2, w.y2] for w in toks[i : i + klen]])
             ktxt = " ".join(w.text for w in toks[i : i + klen])
@@ -275,6 +310,22 @@ def _extract_value_spans_from_words(
         pat = _ID_SPAN_RE
 
     seen_tok_sets: set[tuple[str, ...]] = set()
+    # Spaced-hyphen identifier spans like "CO - 06" -> "CO-06" (evaluated first so they win over "06").
+    if field in ("invoice_number", "purchase_order_number"):
+        for m in _ID_SPACED_HYPHEN_RE.finditer(joined):
+            s, e = m.start(), m.end()
+            matched_words = [words[widx] for (cs, ce, widx) in char_ranges if ce > s and cs < e]
+            if not matched_words:
+                continue
+            tids = tuple(w.token_id for w in matched_words)
+            if tids in seen_tok_sets:
+                continue
+            raw_txt = f"{m.group(1)}-{m.group(2)}"
+            is_ok, _norm, _reason = validate_candidate_value(field, raw_txt)
+            if is_ok:
+                seen_tok_sets.add(tids)
+                spans.append((raw_txt, matched_words))
+
     for m in pat.finditer(joined):
         s, e = m.start(), m.end()
         matched_words = [
@@ -286,6 +337,9 @@ def _extract_value_spans_from_words(
         if tids in seen_tok_sets:
             continue
         raw_txt = m.group(0).strip()
+        # Normalize OCR space inside decimal ("41769 .00" -> "41769.00").
+        if field in ("amount_due", "total_amount", "total_tax"):
+            raw_txt = re.sub(r"\s+\.", ".", raw_txt)
         is_ok, _norm, _reason = validate_candidate_value(field, raw_txt)
         if is_ok:
             seen_tok_sets.add(tids)
@@ -413,7 +467,7 @@ def extract_candidates_spatial(
     use_rows_and_cols: bool = True,
 ) -> list[FieldCandidate]:
     """E2 (`use_rows_and_cols=False`) and E3 (`use_rows_and_cols=True`) spatial candidate generator."""
-    version = RULES_VERSION_SPATIAL_ROWS if use_rows_and_cols else RULES_VERSION_SPATIAL_LINES
+    version = RULES_VERSION_SPATIAL_ROWS_V3 if use_rows_and_cols else RULES_VERSION_SPATIAL_LINES
     pw, ph = layout.page_width, layout.page_height
     diag = math.hypot(pw, ph)
     row_by_id = {r.row_id: r for r in layout.rows}
@@ -439,12 +493,26 @@ def extract_candidates_spatial(
                 # Pool B: same visual row across column gap (crucial for right-aligned invoice totals!).
                 if use_rows_and_cols and key_row_id in row_by_id:
                     r_obj = row_by_id[key_row_id]
+                    key_tids = {x.token_id for x in ln.words[k_start:k_end]}
                     right_row_words = [
                         w for w in r_obj.words
-                        if w.x1 >= kb[2] - 4.0 and w.token_id not in {x.token_id for x in ln.words[k_start:k_end]}
+                        if w.x1 >= kb[2] - 4.0 and w.token_id not in key_tids
                     ]
                     if right_row_words:
                         search_pools.append(("same_row", right_row_words, r_obj.text))
+                    # Pool B2: tight y-band slice across the whole page (catches multi-word dates/amounts
+                    # split between adjacent TextLines like "DATE May" | "31, 1990").
+                    band_words = sorted(
+                        [
+                            w for w in layout.words
+                            if abs(0.5 * (w.y1 + w.y2) - kc_y) <= 0.75 * kh
+                            and w.x1 >= kb[2] - 8.0
+                            and w.token_id not in key_tids
+                        ],
+                        key=lambda w: w.x1,
+                    )
+                    if band_words:
+                        search_pools.append(("same_row_band", band_words, " ".join(w.text for w in band_words[:12])))
 
                 # Pool C: lines visually below the key within vertical window & horizontal proximity.
                 for other_ln in layout.lines:
@@ -466,7 +534,7 @@ def extract_candidates_spatial(
 
                 for rel_kind, pool_words, evidence in search_pools:
                     spans = _extract_value_spans_from_words(pool_words, field)
-                    for span_idx, (raw_val, val_words) in enumerate(spans[:3]):
+                    for span_idx, (raw_val, val_words) in enumerate(spans[:5]):
                         tids = tuple(w.token_id for w in val_words)
                         dedup_key = (f"{k_start}:{k_end}:{ln.line_id}", tids)
                         if dedup_key in seen_key_val:
@@ -484,13 +552,22 @@ def extract_candidates_spatial(
                         dir_right = 1.0 if vb[0] >= kb[2] - 6.0 and abs(dy) <= max(kh, 18.0) else 0.0
                         dir_below = 1.0 if vb[1] >= kb[3] - 6.0 and dx >= -0.06 * pw else 0.0
                         same_line = 1.0 if rel_kind == "same_line" else 0.0
-                        same_row = 1.0 if rel_kind in ("same_line", "same_row") else 0.0
+                        same_row = 1.0 if rel_kind in ("same_line", "same_row", "same_row_band") else 0.0
                         same_col = 1.0 if rel_kind == "below_same_col" else 0.0
                         ocr_c = _word_conf_mean(val_words)
                         reg_p = _region_prior(field, vb, pw, ph)
                         neg_pen = _negative_context_penalty(field, evidence, ktxt) if use_rows_and_cols else 0.0
+                        # Zero-amount detection (valid for total_tax, usually wrong for total_amount/amount_due).
+                        is_zero = 0.0
+                        if field in ("amount_due", "total_amount", "total_tax") and norm_val is not None:
+                            try:
+                                from decimal import Decimal
+                                is_zero = 1.0 if Decimal(norm_val) == 0 else 0.0
+                            except Exception:
+                                is_zero = 0.0
+                        zero_pen = 0.35 if (is_zero and field in ("amount_due", "total_amount")) else 0.0
                         # Penalty for intermediate competing tokens between key and value on same row.
-                        gap_penalty = min(1.0, 0.15 * span_idx)
+                        gap_penalty = min(1.0, 0.12 * span_idx)
                         # Check footer zone for monetary fields.
                         v_row_id = layout.word_to_row.get(val_words[0].token_id, -1)
                         in_footer_zone = 1.0 if (use_rows_and_cols and v_row_id in row_by_id and row_by_id[v_row_id].zone == "totals_footer") else 0.0
@@ -517,6 +594,7 @@ def extract_candidates_spatial(
                             "region_prior": reg_p,
                             "in_footer_zone": in_footer_zone,
                             "has_currency": has_currency,
+                            "is_zero_amount": is_zero,
                             "neg_context_penalty": neg_pen,
                             "gap_penalty": gap_penalty,
                             "is_ambiguous_date": is_ambiguous_date,
@@ -542,6 +620,7 @@ def extract_candidates_spatial(
                                 + 0.07 * reg_p
                                 + (0.06 * in_footer_zone + 0.03 * has_currency if field in ("amount_due", "total_amount", "total_tax") else 0.0)
                                 - 0.25 * neg_pen
+                                - zero_pen
                                 - 0.08 * gap_penalty
                             )
                         else:

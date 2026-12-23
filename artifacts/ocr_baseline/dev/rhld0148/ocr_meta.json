@@ -1,0 +1,36 @@
+{
+  "document_id": "rhld0148",
+  "split": "dev",
+  "engine": "tesseract",
+  "engine_version": "tesseract v5.4.0.20240606",
+  "engine_label": "tesseract_original",
+  "lang": "eng",
+  "psm": 3,
+  "oem": 3,
+  "preprocess_mode": "original",
+  "page_count": 1,
+  "elapsed_seconds": 1.5475,
+  "pages": [
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/rhld0148/page_001.tsv",
+      "page_width": 1683,
+      "page_height": 2163,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1683,
+        "orig_height": 2163,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.5317,
+      "error": null,
+      "page": 1
+    }
+  ],
+  "saved_at_utc": "2026-12-23T06:02:15.910108+00:00"
+}

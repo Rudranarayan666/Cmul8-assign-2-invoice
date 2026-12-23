@@ -1,0 +1,36 @@
+{
+  "document_id": "tgmf0040",
+  "split": "dev",
+  "engine": "tesseract",
+  "engine_version": "tesseract v5.4.0.20240606",
+  "engine_label": "tesseract_original",
+  "lang": "eng",
+  "psm": 3,
+  "oem": 3,
+  "preprocess_mode": "original",
+  "page_count": 1,
+  "elapsed_seconds": 1.9334,
+  "pages": [
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/tgmf0040/page_001.tsv",
+      "page_width": 2484,
+      "page_height": 3217,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 2484,
+        "orig_height": 3217,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.9183,
+      "error": null,
+      "page": 1
+    }
+  ],
+  "saved_at_utc": "2026-12-23T06:02:27.569473+00:00"
+}

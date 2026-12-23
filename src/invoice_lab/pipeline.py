@@ -124,7 +124,10 @@ def run_ocr_split(
     rendered_root: pathlib.Path | None = None,
     limit: int | None = None,
     overwrite: bool = False,
+    workers: int = 4,
 ) -> dict[str, Any]:
+    import concurrent.futures
+
     split = assert_split_name(split)
     forbid_test_gt_access(True)
     validate_split_manifest()
@@ -148,24 +151,23 @@ def run_ocr_split(
     pages_failed = 0
     failed_docs = []
 
-    for rec in tqdm(records, desc=f"ocr[{split}:{preprocess_mode}]", unit="doc"):
-        rmeta_p = rdir / rec.document_id / "render_meta.json"
+    def _ocr_one_doc(doc_id: str) -> tuple[str, bool, int, int]:
+        rmeta_p = rdir / doc_id / "render_meta.json"
         if not rmeta_p.exists():
-            failed_docs.append(rec.document_id)
-            continue
+            return doc_id, True, 0, 0
         rmeta = json.loads(rmeta_p.read_text(encoding="utf-8"))
-        doc_out = odir / rec.document_id
+        doc_out = odir / doc_id
         doc_pages = []
         doc_t0 = time.perf_counter()
-        doc_err = False
+        p_ok = 0
+        p_fail = 0
         for pinfo in rmeta.get("pages", []):
             pnum = int(pinfo["page"])
             if pinfo.get("error"):
-                pages_failed += 1
-                doc_err = True
+                p_fail += 1
                 doc_pages.append({"page": pnum, "tsv_path": None, "error": pinfo["error"]})
                 continue
-            img_p = rdir / rec.document_id / pinfo["image_filename"]
+            img_p = rdir / doc_id / pinfo["image_filename"]
             tsv_p = doc_out / f"page_{pnum:03d}.tsv"
             res = run_tesseract_on_image(
                 image_path=img_p,
@@ -182,18 +184,14 @@ def run_ocr_split(
             res["tsv_path"] = rel_tsv
             res["page"] = pnum
             if res.get("error"):
-                pages_failed += 1
-                doc_err = True
-            pages_processed += 1
+                p_fail += 1
+            p_ok += 1
             doc_pages.append(res)
-            peak_rss = max(peak_rss, _rss_mb())
-
-        if doc_err and all(p.get("error") for p in doc_pages):
-            failed_docs.append(rec.document_id)
+        doc_failed = bool(doc_pages and all(p.get("error") for p in doc_pages))
         save_doc_ocr_meta(
             doc_out / "ocr_meta.json",
             {
-                "document_id": rec.document_id,
+                "document_id": doc_id,
                 "split": split,
                 "engine": "tesseract",
                 "engine_version": t_ver,
@@ -207,7 +205,28 @@ def run_ocr_split(
                 "pages": doc_pages,
             },
         )
+        return doc_id, doc_failed, p_ok, p_fail
 
+    if workers <= 1:
+        for rec in tqdm(records, desc=f"ocr[{split}:{preprocess_mode}]", unit="doc"):
+            did, dfail, pok, pfail = _ocr_one_doc(rec.document_id)
+            pages_processed += pok
+            pages_failed += pfail
+            if dfail:
+                failed_docs.append(did)
+            peak_rss = max(peak_rss, _rss_mb())
+    else:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+            futs = [ex.submit(_ocr_one_doc, rec.document_id) for rec in records]
+            for fut in tqdm(concurrent.futures.as_completed(futs), total=len(futs), desc=f"ocr[{split}:{preprocess_mode}]", unit="doc"):
+                did, dfail, pok, pfail = fut.result()
+                pages_processed += pok
+                pages_failed += pfail
+                if dfail:
+                    failed_docs.append(did)
+                peak_rss = max(peak_rss, _rss_mb())
+
+    failed_docs.sort()
     elapsed = round(time.perf_counter() - t0, 2)
     summary = {
         "generated_at_utc": utc_now_iso(),
@@ -218,6 +237,7 @@ def run_ocr_split(
         "psm": psm,
         "oem": oem,
         "preprocess_mode": preprocess_mode,
+        "workers": workers,
         "docs_attempted": len(records),
         "docs_failed": len(failed_docs),
         "failed_document_ids": failed_docs,
@@ -226,9 +246,9 @@ def run_ocr_split(
         "elapsed_seconds": elapsed,
         "avg_seconds_per_doc": round(elapsed / max(len(records), 1), 3),
         "avg_seconds_per_page": round(elapsed / max(pages_processed, 1), 3),
-        "peak_rss_mb": round(peak_rss, 2),
+        "peak_rss_mb_parent_proc": round(peak_rss, 2),
         "gpu_memory_mb": None,
-        "hardware_used": "CPU (Tesseract does not use GPU)",
+        "hardware_used": "CPU (Tesseract subprocesses, OMP_THREAD_LIMIT=1)",
         "git_commit": git_commit_hash(),
         "split_manifest_sha256": sha256_file(SPLIT_MANIFEST_CSV),
     }
@@ -350,7 +370,7 @@ def run_predict_split(
         try:
             ometa = json.loads(ometa_p.read_text(encoding="utf-8"))
             words_by_page = load_ocr_words_from_meta(ometa_p, PROJECT_ROOT)
-            page_dims = {int(p["page"]): (int(p["image_width"]), int(p["image_height"])) for p in ometa.get("pages", []) if not p.get("error")}
+            page_dims = {int(p["page"]): (int(p["page_width"]), int(p["page_height"])) for p in ometa.get("pages", []) if not p.get("error")}
             doc_cands: list[FieldCandidate] = []
             for pnum in sorted(words_by_page.keys()):
                 if pnum not in page_dims:

@@ -1,0 +1,865 @@
+{
+  "split": "dev",
+  "system": "e6_hgb_plus_ce_oof",
+  "scoring_version": "scorer_v1",
+  "iou_threshold": 0.5,
+  "generated_at_utc": "2026-12-23T06:25:48.004619+00:00",
+  "git_commit": "a84fe63ba8ae247890d7d9dffecd33a659a1bce3",
+  "split_manifest_sha256": "18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730",
+  "extraction_jsonl_sha256": "c31f9e9e2243ae7036853f3b9dc81f57cade82c24567a0cd168812b1cc02c0bc",
+  "proposals_jsonl_sha256": "8a6681197d365465fa77973fdb2f077d5465dd918db9d71bca26ede98ca0f495",
+  "document_counts": {
+    "attempted": 200,
+    "completed": 200,
+    "failed": 0,
+    "scored": 200
+  },
+  "value_metrics": {
+    "protocol": "annotated_fields_only (unannotated keys tracked separately, not assumed absent)",
+    "per_field": {
+      "invoice_number": {
+        "tp": 115,
+        "fp": 73,
+        "fn": 79,
+        "precision": 0.6117,
+        "recall": 0.5928,
+        "f1": 0.6021,
+        "annotated_refs": 194,
+        "predictions_non_null": 192,
+        "predictions_null_or_abstained": 8,
+        "unannotated_gt_docs": 6,
+        "predictions_on_unannotated": 4
+      },
+      "purchase_order_number": {
+        "tp": 16,
+        "fp": 19,
+        "fn": 32,
+        "precision": 0.4571,
+        "recall": 0.3333,
+        "f1": 0.3855,
+        "annotated_refs": 48,
+        "predictions_non_null": 76,
+        "predictions_null_or_abstained": 124,
+        "unannotated_gt_docs": 152,
+        "predictions_on_unannotated": 41
+      },
+      "invoice_date": {
+        "tp": 127,
+        "fp": 25,
+        "fn": 72,
+        "precision": 0.8355,
+        "recall": 0.6382,
+        "f1": 0.7236,
+        "annotated_refs": 199,
+        "predictions_non_null": 153,
+        "predictions_null_or_abstained": 47,
+        "unannotated_gt_docs": 1,
+        "predictions_on_unannotated": 1
+      },
+      "due_date": {
+        "tp": 19,
+        "fp": 3,
+        "fn": 10,
+        "precision": 0.8636,
+        "recall": 0.6552,
+        "f1": 0.7451,
+        "annotated_refs": 29,
+        "predictions_non_null": 27,
+        "predictions_null_or_abstained": 173,
+        "unannotated_gt_docs": 171,
+        "predictions_on_unannotated": 5
+      },
+      "amount_due": {
+        "tp": 63,
+        "fp": 20,
+        "fn": 26,
+        "precision": 0.759,
+        "recall": 0.7079,
+        "f1": 0.7326,
+        "annotated_refs": 89,
+        "predictions_non_null": 184,
+        "predictions_null_or_abstained": 16,
+        "unannotated_gt_docs": 111,
+        "predictions_on_unannotated": 101
+      },
+      "total_amount": {
+        "tp": 85,
+        "fp": 33,
+        "fn": 41,
+        "precision": 0.7203,
+        "recall": 0.6746,
+        "f1": 0.6967,
+        "annotated_refs": 126,
+        "predictions_non_null": 185,
+        "predictions_null_or_abstained": 15,
+        "unannotated_gt_docs": 74,
+        "predictions_on_unannotated": 67
+      },
+      "total_tax": {
+        "tp": 22,
+        "fp": 9,
+        "fn": 26,
+        "precision": 0.7097,
+        "recall": 0.4583,
+        "f1": 0.557,
+        "annotated_refs": 48,
+        "predictions_non_null": 49,
+        "predictions_null_or_abstained": 151,
+        "unannotated_gt_docs": 152,
+        "predictions_on_unannotated": 18
+      }
+    },
+    "macro": {
+      "precision": 0.7081,
+      "recall": 0.58,
+      "f1": 0.6347
+    },
+    "micro": {
+      "tp": 447,
+      "fp": 182,
+      "fn": 286,
+      "precision": 0.7107,
+      "recall": 0.6098,
+      "f1": 0.6564
+    }
+  },
+  "value_metrics_closed_world_strict": {
+    "protocol": "predictions_on_unannotated_keys_counted_as_fp",
+    "per_field": {
+      "invoice_number": {
+        "tp": 115,
+        "fp": 77,
+        "fn": 79,
+        "precision": 0.599,
+        "recall": 0.5928,
+        "f1": 0.5959
+      },
+      "purchase_order_number": {
+        "tp": 16,
+        "fp": 60,
+        "fn": 32,
+        "precision": 0.2105,
+        "recall": 0.3333,
+        "f1": 0.2581
+      },
+      "invoice_date": {
+        "tp": 127,
+        "fp": 26,
+        "fn": 72,
+        "precision": 0.8301,
+        "recall": 0.6382,
+        "f1": 0.7216
+      },
+      "due_date": {
+        "tp": 19,
+        "fp": 8,
+        "fn": 10,
+        "precision": 0.7037,
+        "recall": 0.6552,
+        "f1": 0.6786
+      },
+      "amount_due": {
+        "tp": 63,
+        "fp": 121,
+        "fn": 26,
+        "precision": 0.3424,
+        "recall": 0.7079,
+        "f1": 0.4615
+      },
+      "total_amount": {
+        "tp": 85,
+        "fp": 100,
+        "fn": 41,
+        "precision": 0.4595,
+        "recall": 0.6746,
+        "f1": 0.5466
+      },
+      "total_tax": {
+        "tp": 22,
+        "fp": 27,
+        "fn": 26,
+        "precision": 0.449,
+        "recall": 0.4583,
+        "f1": 0.4536
+      }
+    },
+    "macro": {
+      "precision": 0.5135,
+      "recall": 0.58,
+      "f1": 0.5308
+    },
+    "micro": {
+      "tp": 447,
+      "fp": 419,
+      "fn": 286,
+      "precision": 0.5162,
+      "recall": 0.6098,
+      "f1": 0.5591
+    }
+  },
+  "localization_metrics": {
+    "per_field": {
+      "invoice_number": {
+        "tp": 97,
+        "fp": 91,
+        "fn": 97,
+        "precision": 0.516,
+        "recall": 0.5,
+        "f1": 0.5079,
+        "correct_page_rate": 0.9521,
+        "iou_distribution": {
+          "count": 188,
+          "mean": 0.4604,
+          "median": 0.5132,
+          "p25": 0.2336,
+          "p75": 0.7144,
+          "pct_ge_050": 0.516
+        }
+      },
+      "purchase_order_number": {
+        "tp": 12,
+        "fp": 23,
+        "fn": 36,
+        "precision": 0.3429,
+        "recall": 0.25,
+        "f1": 0.2892,
+        "correct_page_rate": 0.8571,
+        "iou_distribution": {
+          "count": 35,
+          "mean": 0.2972,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.6445,
+          "pct_ge_050": 0.3429
+        }
+      },
+      "invoice_date": {
+        "tp": 93,
+        "fp": 59,
+        "fn": 106,
+        "precision": 0.6118,
+        "recall": 0.4673,
+        "f1": 0.5299,
+        "correct_page_rate": 0.9013,
+        "iou_distribution": {
+          "count": 152,
+          "mean": 0.5023,
+          "median": 0.5962,
+          "p25": 0.3944,
+          "p75": 0.7424,
+          "pct_ge_050": 0.6118
+        }
+      },
+      "due_date": {
+        "tp": 14,
+        "fp": 8,
+        "fn": 15,
+        "precision": 0.6364,
+        "recall": 0.4828,
+        "f1": 0.549,
+        "correct_page_rate": 0.7727,
+        "iou_distribution": {
+          "count": 22,
+          "mean": 0.5062,
+          "median": 0.603,
+          "p25": 0.3485,
+          "p75": 0.7691,
+          "pct_ge_050": 0.6364
+        }
+      },
+      "amount_due": {
+        "tp": 45,
+        "fp": 38,
+        "fn": 44,
+        "precision": 0.5422,
+        "recall": 0.5056,
+        "f1": 0.5233,
+        "correct_page_rate": 0.9759,
+        "iou_distribution": {
+          "count": 83,
+          "mean": 0.4244,
+          "median": 0.5321,
+          "p25": 0.0,
+          "p75": 0.6671,
+          "pct_ge_050": 0.5422
+        }
+      },
+      "total_amount": {
+        "tp": 45,
+        "fp": 73,
+        "fn": 81,
+        "precision": 0.3814,
+        "recall": 0.3571,
+        "f1": 0.3689,
+        "correct_page_rate": 0.9237,
+        "iou_distribution": {
+          "count": 118,
+          "mean": 0.3377,
+          "median": 0.3555,
+          "p25": 0.0,
+          "p75": 0.6728,
+          "pct_ge_050": 0.3814
+        }
+      },
+      "total_tax": {
+        "tp": 19,
+        "fp": 12,
+        "fn": 29,
+        "precision": 0.6129,
+        "recall": 0.3958,
+        "f1": 0.481,
+        "correct_page_rate": 0.9677,
+        "iou_distribution": {
+          "count": 31,
+          "mean": 0.4835,
+          "median": 0.6019,
+          "p25": 0.3324,
+          "p75": 0.7326,
+          "pct_ge_050": 0.6129
+        }
+      }
+    },
+    "macro": {
+      "precision": 0.5205,
+      "recall": 0.4227,
+      "f1": 0.4642
+    },
+    "micro": {
+      "tp": 325,
+      "fp": 304,
+      "fn": 408,
+      "precision": 0.5167,
+      "recall": 0.4434,
+      "f1": 0.4772
+    }
+  },
+  "joint_metrics": {
+    "criterion": "exact_normalized_value AND correct_page AND bbox_iou >= 0.50",
+    "per_field": {
+      "invoice_number": {
+        "tp": 76,
+        "fp": 112,
+        "fn": 118,
+        "precision": 0.4043,
+        "recall": 0.3918,
+        "f1": 0.3979
+      },
+      "purchase_order_number": {
+        "tp": 11,
+        "fp": 24,
+        "fn": 37,
+        "precision": 0.3143,
+        "recall": 0.2292,
+        "f1": 0.2651
+      },
+      "invoice_date": {
+        "tp": 90,
+        "fp": 62,
+        "fn": 109,
+        "precision": 0.5921,
+        "recall": 0.4523,
+        "f1": 0.5128
+      },
+      "due_date": {
+        "tp": 13,
+        "fp": 9,
+        "fn": 16,
+        "precision": 0.5909,
+        "recall": 0.4483,
+        "f1": 0.5098
+      },
+      "amount_due": {
+        "tp": 41,
+        "fp": 42,
+        "fn": 48,
+        "precision": 0.494,
+        "recall": 0.4607,
+        "f1": 0.4767
+      },
+      "total_amount": {
+        "tp": 42,
+        "fp": 76,
+        "fn": 84,
+        "precision": 0.3559,
+        "recall": 0.3333,
+        "f1": 0.3443
+      },
+      "total_tax": {
+        "tp": 17,
+        "fp": 14,
+        "fn": 31,
+        "precision": 0.5484,
+        "recall": 0.3542,
+        "f1": 0.4304
+      }
+    },
+    "macro": {
+      "precision": 0.4714,
+      "recall": 0.3814,
+      "f1": 0.4196
+    },
+    "micro": {
+      "tp": 290,
+      "fp": 339,
+      "fn": 443,
+      "precision": 0.461,
+      "recall": 0.3956,
+      "f1": 0.4258
+    }
+  },
+  "candidate_recall": {
+    "invoice_number": {
+      "refs": 194,
+      "recall@1": 0.5928,
+      "recall@3": 0.6649,
+      "recall@5": 0.6701,
+      "recall@10": 0.6753,
+      "box_iou050_recall@10": 0.5825
+    },
+    "purchase_order_number": {
+      "refs": 48,
+      "recall@1": 0.3333,
+      "recall@3": 0.3542,
+      "recall@5": 0.3542,
+      "recall@10": 0.3542,
+      "box_iou050_recall@10": 0.3542
+    },
+    "invoice_date": {
+      "refs": 199,
+      "recall@1": 0.6382,
+      "recall@3": 0.6834,
+      "recall@5": 0.6884,
+      "recall@10": 0.6884,
+      "box_iou050_recall@10": 0.5377
+    },
+    "due_date": {
+      "refs": 29,
+      "recall@1": 0.6552,
+      "recall@3": 0.7241,
+      "recall@5": 0.7241,
+      "recall@10": 0.7241,
+      "box_iou050_recall@10": 0.5517
+    },
+    "amount_due": {
+      "refs": 89,
+      "recall@1": 0.7079,
+      "recall@3": 0.7416,
+      "recall@5": 0.764,
+      "recall@10": 0.7753,
+      "box_iou050_recall@10": 0.573
+    },
+    "total_amount": {
+      "refs": 126,
+      "recall@1": 0.6746,
+      "recall@3": 0.7778,
+      "recall@5": 0.7857,
+      "recall@10": 0.7857,
+      "box_iou050_recall@10": 0.5397
+    },
+    "total_tax": {
+      "refs": 48,
+      "recall@1": 0.4583,
+      "recall@3": 0.5417,
+      "recall@5": 0.5625,
+      "recall@10": 0.5625,
+      "box_iou050_recall@10": 0.4792
+    }
+  },
+  "error_taxonomy": {
+    "overall": {
+      "exact_joint_match": 290,
+      "wrong_bbox": 132,
+      "missing_candidate": 104,
+      "wrong_nearby_candidate": 93,
+      "ocr_char_error": 48,
+      "wrong_page": 25,
+      "repeated_amount_ambiguity": 25,
+      "multipage_aggregation_error": 14,
+      "wrong_field_selected": 2
+    },
+    "by_field": {
+      "invoice_number": {
+        "exact_joint_match": 76,
+        "wrong_nearby_candidate": 37,
+        "wrong_bbox": 34,
+        "ocr_char_error": 31,
+        "missing_candidate": 6,
+        "wrong_page": 5,
+        "multipage_aggregation_error": 4,
+        "wrong_field_selected": 1
+      },
+      "purchase_order_number": {
+        "wrong_nearby_candidate": 14,
+        "missing_candidate": 13,
+        "exact_joint_match": 11,
+        "wrong_page": 4,
+        "ocr_char_error": 4,
+        "wrong_field_selected": 1,
+        "wrong_bbox": 1
+      },
+      "invoice_date": {
+        "exact_joint_match": 90,
+        "missing_candidate": 47,
+        "wrong_bbox": 29,
+        "wrong_nearby_candidate": 19,
+        "wrong_page": 8,
+        "multipage_aggregation_error": 5,
+        "ocr_char_error": 1
+      },
+      "due_date": {
+        "exact_joint_match": 13,
+        "missing_candidate": 7,
+        "wrong_page": 3,
+        "wrong_bbox": 3,
+        "multipage_aggregation_error": 2,
+        "wrong_nearby_candidate": 1
+      },
+      "amount_due": {
+        "exact_joint_match": 41,
+        "wrong_bbox": 21,
+        "repeated_amount_ambiguity": 8,
+        "wrong_nearby_candidate": 6,
+        "ocr_char_error": 6,
+        "missing_candidate": 6,
+        "wrong_page": 1
+      },
+      "total_amount": {
+        "exact_joint_match": 42,
+        "wrong_bbox": 39,
+        "repeated_amount_ambiguity": 14,
+        "wrong_nearby_candidate": 12,
+        "missing_candidate": 8,
+        "ocr_char_error": 5,
+        "wrong_page": 4,
+        "multipage_aggregation_error": 2
+      },
+      "total_tax": {
+        "missing_candidate": 17,
+        "exact_joint_match": 17,
+        "wrong_bbox": 5,
+        "wrong_nearby_candidate": 4,
+        "repeated_amount_ambiguity": 3,
+        "multipage_aggregation_error": 1,
+        "ocr_char_error": 1
+      }
+    }
+  },
+  "breakdowns": {
+    "by_layout_group": {
+      "multi_3plus__landscape__sparse_header": {
+        "docs": 1,
+        "value": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667
+        },
+        "joint": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "multi_3plus__portrait__dense_header": {
+        "docs": 2,
+        "value": {
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1": 0.8571
+        },
+        "joint": {
+          "tp": 1,
+          "fp": 6,
+          "fn": 6,
+          "precision": 0.1429,
+          "recall": 0.1429,
+          "f1": 0.1429
+        }
+      },
+      "multi_3plus__portrait__sparse_header": {
+        "docs": 22,
+        "value": {
+          "tp": 52,
+          "fp": 27,
+          "fn": 28,
+          "precision": 0.6582,
+          "recall": 0.65,
+          "f1": 0.6541
+        },
+        "joint": {
+          "tp": 20,
+          "fp": 59,
+          "fn": 60,
+          "precision": 0.2532,
+          "recall": 0.25,
+          "f1": 0.2516
+        }
+      },
+      "single_page__landscape__dense_header": {
+        "docs": 3,
+        "value": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.7143,
+          "recall": 0.5,
+          "f1": 0.5882
+        },
+        "joint": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.7143,
+          "recall": 0.5,
+          "f1": 0.5882
+        }
+      },
+      "single_page__landscape__sparse_header": {
+        "docs": 7,
+        "value": {
+          "tp": 11,
+          "fp": 8,
+          "fn": 13,
+          "precision": 0.5789,
+          "recall": 0.4583,
+          "f1": 0.5116
+        },
+        "joint": {
+          "tp": 8,
+          "fp": 11,
+          "fn": 16,
+          "precision": 0.4211,
+          "recall": 0.3333,
+          "f1": 0.3721
+        }
+      },
+      "single_page__portrait__dense_header": {
+        "docs": 14,
+        "value": {
+          "tp": 28,
+          "fp": 14,
+          "fn": 24,
+          "precision": 0.6667,
+          "recall": 0.5385,
+          "f1": 0.5957
+        },
+        "joint": {
+          "tp": 18,
+          "fp": 24,
+          "fn": 34,
+          "precision": 0.4286,
+          "recall": 0.3462,
+          "f1": 0.383
+        }
+      },
+      "single_page__portrait__sparse_header": {
+        "docs": 137,
+        "value": {
+          "tp": 317,
+          "fp": 113,
+          "fn": 192,
+          "precision": 0.7372,
+          "recall": 0.6228,
+          "f1": 0.6752
+        },
+        "joint": {
+          "tp": 223,
+          "fp": 207,
+          "fn": 286,
+          "precision": 0.5186,
+          "recall": 0.4381,
+          "f1": 0.475
+        }
+      },
+      "two_pages__landscape__sparse_header": {
+        "docs": 4,
+        "value": {
+          "tp": 9,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.8182,
+          "recall": 0.75,
+          "f1": 0.7826
+        },
+        "joint": {
+          "tp": 8,
+          "fp": 3,
+          "fn": 4,
+          "precision": 0.7273,
+          "recall": 0.6667,
+          "f1": 0.6957
+        }
+      },
+      "two_pages__portrait__dense_header": {
+        "docs": 3,
+        "value": {
+          "tp": 3,
+          "fp": 4,
+          "fn": 7,
+          "precision": 0.4286,
+          "recall": 0.3,
+          "f1": 0.3529
+        },
+        "joint": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "two_pages__portrait__sparse_header": {
+        "docs": 7,
+        "value": {
+          "tp": 14,
+          "fp": 10,
+          "fn": 12,
+          "precision": 0.5833,
+          "recall": 0.5385,
+          "f1": 0.56
+        },
+        "joint": {
+          "tp": 7,
+          "fp": 17,
+          "fn": 19,
+          "precision": 0.2917,
+          "recall": 0.2692,
+          "f1": 0.28
+        }
+      }
+    },
+    "by_scan_quality_group": {
+      "clean_sharp": {
+        "docs": 6,
+        "value": {
+          "tp": 12,
+          "fp": 4,
+          "fn": 6,
+          "precision": 0.75,
+          "recall": 0.6667,
+          "f1": 0.7059
+        },
+        "joint": {
+          "tp": 4,
+          "fp": 12,
+          "fn": 14,
+          "precision": 0.25,
+          "recall": 0.2222,
+          "f1": 0.2353
+        }
+      },
+      "heavy_ink_or_noisy": {
+        "docs": 5,
+        "value": {
+          "tp": 9,
+          "fp": 2,
+          "fn": 7,
+          "precision": 0.8182,
+          "recall": 0.5625,
+          "f1": 0.6667
+        },
+        "joint": {
+          "tp": 6,
+          "fp": 5,
+          "fn": 10,
+          "precision": 0.5455,
+          "recall": 0.375,
+          "f1": 0.4444
+        }
+      },
+      "low_contrast_or_degraded": {
+        "docs": 62,
+        "value": {
+          "tp": 135,
+          "fp": 53,
+          "fn": 83,
+          "precision": 0.7181,
+          "recall": 0.6193,
+          "f1": 0.665
+        },
+        "joint": {
+          "tp": 85,
+          "fp": 103,
+          "fn": 133,
+          "precision": 0.4521,
+          "recall": 0.3899,
+          "f1": 0.4187
+        }
+      },
+      "standard_scan": {
+        "docs": 127,
+        "value": {
+          "tp": 291,
+          "fp": 123,
+          "fn": 190,
+          "precision": 0.7029,
+          "recall": 0.605,
+          "f1": 0.6503
+        },
+        "joint": {
+          "tp": 195,
+          "fp": 219,
+          "fn": 286,
+          "precision": 0.471,
+          "recall": 0.4054,
+          "f1": 0.4358
+        }
+      }
+    },
+    "by_page_count": {
+      "1_page": {
+        "docs": 161,
+        "value": {
+          "tp": 361,
+          "fp": 137,
+          "fn": 234,
+          "precision": 0.7249,
+          "recall": 0.6067,
+          "f1": 0.6606
+        },
+        "joint": {
+          "tp": 254,
+          "fp": 244,
+          "fn": 341,
+          "precision": 0.51,
+          "recall": 0.4269,
+          "f1": 0.4648
+        }
+      },
+      "multi_page": {
+        "docs": 39,
+        "value": {
+          "tp": 86,
+          "fp": 45,
+          "fn": 52,
+          "precision": 0.6565,
+          "recall": 0.6232,
+          "f1": 0.6394
+        },
+        "joint": {
+          "tp": 36,
+          "fp": 95,
+          "fn": 102,
+          "precision": 0.2748,
+          "recall": 0.2609,
+          "f1": 0.2677
+        }
+      }
+    }
+  },
+  "runtime": {},
+  "notes": [
+    "INV-CDIP annotations cover page 1 only and contain 1-6 annotated fields per doc; unannotated fields are not proven absent.",
+    "Both annotated-only precision/F1 and strict closed-world precision/F1 (penalizing predictions on unannotated keys) are reported.",
+    "One-to-one bipartite assignment (Hungarian algorithm) ensures repeated values are matched at most once."
+  ]
+}

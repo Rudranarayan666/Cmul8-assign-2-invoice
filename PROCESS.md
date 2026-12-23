@@ -42,7 +42,29 @@ All timestamps are real UTC/IST execution times recorded as work occurred. Nothi
 - `pytest`: 20 passed, 1 skipped (real dev outputs not yet run), 0 warnings.
 - Fixed test `test_prediction_module_does_not_import_annotation_parser` to use AST import checking instead of naive substring search (docstring false positive).
 
+### Development Pipeline, Experiments & Visual Review (UTC `2026-12-23T05:57Z–06:32Z`)
+- **Portable Tesseract 5.4.0 fix**: `7-Zip` extracted official `UB-Mannheim` `tesseract-ocr-w64-setup-5.4.0.20240606.exe` into `<USER_HOME>\Tesseract-OCR` (`eng`, `osd`, leptonica-1.84.1, AVX2).
+- **Coordinate alignment check**: `200/200` dev docs rendered at `200 DPI` (`312` pages, `0` failed, `99.86s`, `350.48 MB` peak RSS) matched INV-CDIP `image_dims` within 5 px (`199/200` exact `1.000×1.000`).
+- **Frozen Tesseract baseline OCR (`dev`)**: `200/200` docs, `312/312` pages, `0` failed, `158.21s` (`0.791 s/doc`, `0.507 s/page`, `91.25 MB` parent RSS, `OMP_THREAD_LIMIT=1`, 4 workers).
+- **Controlled dev ablation progression (all 200 dev docs, 312 pages)**:
+  - `E0` raw OCR alnum recall upper bound: `0.6042` (`purchase_order_number`) to `0.9167` (`total_tax`).
+  - `E1` frozen baseline (`baseline_e1_keyword_regex_v1`): **0.1797** macro value F1 | **0.1642** strict | **0.1410** joint (IoU≥0.50).
+  - `E2` spatial line grouping (`spatial_e2_lines_v1`): **0.2840** val F1 | **0.1706** joint F1 (`+10.43` pts).
+  - `E3` visual rows/cols + footer zone + negative guards (`spatial_e3_rows_cols_v1`): **0.5671** val F1 | **0.4777** strict | **0.3904** joint F1 (`+38.74` pts vs E1).
+  - `E3b` dev-error-driven fixes (amount truncation regex `41769 .00`, tight y-band slice for split dates like `May 31, 1990`, spaced-hyphen IDs `CO - 06`, missing synonyms `taxes`/`inv.`/`p.o.#`, hyphen-date ID guard, `0.00` total penalty, year bound `1950–2028`): **0.5887** val F1 | **0.3887** joint F1.
+  - `E3c` visual-inspection fix (`PO Box` guard after inspecting `jnkn0094` revealed **45/200** dev docs matched `PO Box` as `purchase_order_number`): **0.6029** val F1 | **0.5092** strict | **0.4014** joint F1 (`PO` F1 `0.2857 -> 0.3855`, `pred_on_unannotated` `71 -> 41`).
+  - `E4-v3-LogReg` (5-fold `GroupKFold` OOF, 2,955 pairs, 189 clusters): **0.6205** val F1 | **0.5198** strict | **0.4091** joint F1 (`0.277s` CPU).
+  - `E4-v3-HGB` (5-fold `GroupKFold` OOF, 2,955 pairs, 189 clusters): **0.6339** val F1 (**+45.42 pts vs E1**) | **0.5297** strict | **0.4235** joint F1 (**+28.25 pts vs E1**, `2.069s` CPU).
+  - `E5` legacy UCSF embedded PDF text + `E3`: **0.5105** val F1 (`-5.66` vs Tesseract `E3`), **0.3642** joint F1 — excluded.
+  - `E5b` 7-mode preprocessing screening (40 stratified dev docs, p1): initial parallel run hit temp-file collision bug (`cleanup_tmp` shared `.tmp_page_001_<mode>.png` across 4 threads); fixed with unique per-call uuid name and re-ran cleanly (`0` errors). `original` dominated raw OCR alnum recall (`0.7832` vs `0.6224–0.7133`). Excluded all transforms (`preprocess_mode = "original"` retained).
+  - `E6` optional cross-encoder (`cross-encoder/ms-marco-MiniLM-L6-v2`, rev `233902d25c440f23af6f7d6e94d2946bac0bee0a`, `22,713,601` params, Apache-2.0, CPU isolated venv, 5,008 `E3c` candidate pairs, `45.55s` infer + `76.84s` cold load): zero-shot CE `0.4862` val F1 / `0.3142` joint F1; fused `HGB + CE` `0.6347` val F1 (`+0.0008` apples-to-apples vs `E4-v3-HGB` `0.6339`), `0.4196` joint F1 (`-0.0039`). **EXCLUDED** (fails predeclared `+0.020` threshold).
+  - `E7` neural table/layout detector: skipped intentionally (lightweight geometric row/col grouping already recovered `+30.5` F1 pts over line grouping in `<0.1 s/doc` CPU; invoice-level task does not need line-item table parsing).
+- **Important localization observation**: Dev `wrong_bbox` analysis showed most failures on exact-value TPs sit right on top of the target text with IoU `0.35–0.49` because Tesseract wraps ink tightly while human INV-CDIP annotators drew ~8–12 px padding. Left boxes **unpadded** intentionally to avoid gaming IoU.
+- **Label Studio integration**: Installed `label-studio==1.23.2` as isolated `uv` tool (pinned `sentry-sdk<2.30` to bypass upstream `send_default_pii` incompatibility with `sentry-sdk 3.x`). Exported 14 tasks across 10 varied dev docs (`label_studio/import_tasks.json`, `0` schema errors, `41/41` coordinate round-trips IoU≥0.99). Kept pre-PO-Box proposals as `artifacts/review/original_proposals_e3b_pre_pobox.jsonl` and current `e3c+hgb` proposals as `artifacts/review/original_proposals.jsonl`.
+- **Verification**: `pytest` **21 passed** (`0` skipped), `ruff check src tests` **0 errors**, all **10/10 Jupytext `.py` notebooks** executed cleanly (`0` `.ipynb` files).
+
 ### Next Steps
-- Complete split-freeze commit and record commit hash.
-- Verify Tesseract user-dir install (`--version` and `eng` traineddata).
-- Render all pages of all 200 dev PDFs and run Tesseract TSV baseline OCR.
+- Complete genuine offline Label Studio UI review (5 actions + screenshots + `reviewed_export.json` + `review_changes.jsonl`).
+- Freeze final solution commit (`final-solution-freeze-v1`) with `artifacts/final_solution_config.json`.
+- Render + OCR + run frozen baseline & final systems on all 150 test docs, validate, hash predictions, then score once against held-out test GT.
+- Finish `reports/FINAL_REPORT.md`, `README.md`, `evidence/DEMO.md`.

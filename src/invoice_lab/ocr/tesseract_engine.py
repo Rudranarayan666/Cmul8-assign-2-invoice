@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import os
 import pathlib
 import subprocess
 import time
@@ -180,9 +181,10 @@ def run_tesseract_on_image(
     cleanup_tmp: pathlib.Path | None = None
     try:
         if preprocess_mode != "original":
+            import uuid
             tdir = tmp_dir or out_tsv_path.parent
             tdir.mkdir(parents=True, exist_ok=True)
-            cleanup_tmp = tdir / f".tmp_{out_tsv_path.stem}_{preprocess_mode}.png"
+            cleanup_tmp = tdir / f".tmp_{out_tsv_path.parent.name}_{out_tsv_path.stem}_{preprocess_mode}_{uuid.uuid4().hex[:8]}.png"
             proc_img.save(cleanup_tmp)
             input_path = cleanup_tmp
 
@@ -199,7 +201,9 @@ def run_tesseract_on_image(
             str(psm),
             "tsv",
         ]
-        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+        env = dict(os.environ)
+        env["OMP_THREAD_LIMIT"] = "1"
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=120, env=env)
         if proc.returncode != 0:
             raise RuntimeError(f"Tesseract failed (rc={proc.returncode}): {proc.stderr.strip()[:400]}")
         if not out_tsv_path.exists():

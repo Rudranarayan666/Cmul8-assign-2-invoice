@@ -1,0 +1,183 @@
+{
+  "generated_at_utc": "2026-12-23T06:06:23.198103+00:00",
+  "git_commit": "a84fe63ba8ae247890d7d9dffecd33a659a1bce3",
+  "ocr_dir": "artifacts/ocr_baseline/dev",
+  "pair_stats": {
+    "positives": 581,
+    "negatives": 2323,
+    "unannotated_skipped": 2073,
+    "val_only_pos": 155
+  },
+  "total_labeled_pairs": 2904,
+  "unique_groups": 189,
+  "models": {
+    "logreg": {
+      "elapsed_seconds": 0.363,
+      "model_path": "artifacts/configs/ranker_logreg.pkl",
+      "value_macro": {
+        "precision": 0.6648,
+        "recall": 0.5251,
+        "f1": 0.5818
+      },
+      "value_strict_macro": {
+        "precision": 0.4849,
+        "recall": 0.5251,
+        "f1": 0.4872
+      },
+      "joint_macro": {
+        "precision": 0.4578,
+        "recall": 0.3523,
+        "f1": 0.3945
+      },
+      "loc_macro": {
+        "precision": 0.5126,
+        "recall": 0.3983,
+        "f1": 0.4442
+      },
+      "value_per_field_f1": {
+        "invoice_number": 0.5782,
+        "purchase_order_number": 0.2697,
+        "invoice_date": 0.7011,
+        "due_date": 0.7347,
+        "amount_due": 0.6744,
+        "total_amount": 0.6281,
+        "total_tax": 0.4865
+      },
+      "joint_per_field_f1": {
+        "invoice_number": 0.3607,
+        "purchase_order_number": 0.1798,
+        "invoice_date": 0.5057,
+        "due_date": 0.5306,
+        "amount_due": 0.4302,
+        "total_amount": 0.3223,
+        "total_tax": 0.4324
+      },
+      "cv": {
+        "kind": "logreg",
+        "n_splits": 5,
+        "seed": 20261223,
+        "folds": [
+          {
+            "fold": 1,
+            "train_rows": 2323,
+            "val_rows": 581,
+            "val_pos": 106,
+            "val_groups": 36
+          },
+          {
+            "fold": 2,
+            "train_rows": 2323,
+            "val_rows": 581,
+            "val_pos": 110,
+            "val_groups": 38
+          },
+          {
+            "fold": 3,
+            "train_rows": 2323,
+            "val_rows": 581,
+            "val_pos": 120,
+            "val_groups": 39
+          },
+          {
+            "fold": 4,
+            "train_rows": 2323,
+            "val_rows": 581,
+            "val_pos": 126,
+            "val_groups": 38
+          },
+          {
+            "fold": 5,
+            "train_rows": 2324,
+            "val_rows": 580,
+            "val_pos": 119,
+            "val_groups": 38
+          }
+        ]
+      }
+    },
+    "hgb": {
+      "elapsed_seconds": 2.257,
+      "model_path": "artifacts/configs/ranker_hgb.pkl",
+      "value_macro": {
+        "precision": 0.6843,
+        "recall": 0.5408,
+        "f1": 0.5991
+      },
+      "value_strict_macro": {
+        "precision": 0.4972,
+        "recall": 0.5408,
+        "f1": 0.5005
+      },
+      "joint_macro": {
+        "precision": 0.4645,
+        "recall": 0.3572,
+        "f1": 0.4
+      },
+      "loc_macro": {
+        "precision": 0.52,
+        "recall": 0.4038,
+        "f1": 0.4503
+      },
+      "value_per_field_f1": {
+        "invoice_number": 0.6048,
+        "purchase_order_number": 0.2921,
+        "invoice_date": 0.7011,
+        "due_date": 0.7347,
+        "amount_due": 0.686,
+        "total_amount": 0.6612,
+        "total_tax": 0.5135
+      },
+      "joint_per_field_f1": {
+        "invoice_number": 0.3767,
+        "purchase_order_number": 0.1798,
+        "invoice_date": 0.4828,
+        "due_date": 0.5306,
+        "amount_due": 0.4651,
+        "total_amount": 0.3058,
+        "total_tax": 0.4595
+      },
+      "cv": {
+        "kind": "hgb",
+        "n_splits": 5,
+        "seed": 20261223,
+        "folds": [
+          {
+            "fold": 1,
+            "train_rows": 2323,
+            "val_rows": 581,
+            "val_pos": 106,
+            "val_groups": 36
+          },
+          {
+            "fold": 2,
+            "train_rows": 2323,
+            "val_rows": 581,
+            "val_pos": 110,
+            "val_groups": 38
+          },
+          {
+            "fold": 3,
+            "train_rows": 2323,
+            "val_rows": 581,
+            "val_pos": 120,
+            "val_groups": 39
+          },
+          {
+            "fold": 4,
+            "train_rows": 2323,
+            "val_rows": 581,
+            "val_pos": 126,
+            "val_groups": 38
+          },
+          {
+            "fold": 5,
+            "train_rows": 2324,
+            "val_rows": 580,
+            "val_pos": 119,
+            "val_groups": 38
+          }
+        ]
+      }
+    }
+  }
+}

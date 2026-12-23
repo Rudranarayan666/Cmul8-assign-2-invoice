@@ -1,0 +1,1907 @@
+[
+  {
+    "id": 1,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/fflb0108/page_001.png",
+      "document_id": "fflb0108",
+      "page": 1,
+      "page_count": 4,
+      "page_width": 1706,
+      "page_height": 2209,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/f/l/b/fflb0108/fflb0108.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.5898,
+        "result": [
+          {
+            "id": "prop_fflb0108_p001_c_0002",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "score": 0.7149,
+            "value": {
+              "x": 77.2567,
+              "y": 11.589,
+              "width": 7.5029,
+              "height": 0.9054,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_fflb0108_p001_c_0002",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.2567,
+              "y": 11.589,
+              "width": 7.5029,
+              "height": 0.9054,
+              "rotation": 0,
+              "text": [
+                "2289186"
+              ]
+            }
+          },
+          {
+            "id": "prop_fflb0108_p001_c_0014",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "score": 0.2743,
+            "value": {
+              "x": 7.6788,
+              "y": 26.9353,
+              "width": 9.6131,
+              "height": 0.9507,
+              "rotation": 0,
+              "rectanglelabels": [
+                "purchase_order_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_fflb0108_p001_c_0014",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 7.6788,
+              "y": 26.9353,
+              "width": 9.6131,
+              "height": 0.9507,
+              "rotation": 0,
+              "text": [
+                "032070003"
+              ]
+            }
+          },
+          {
+            "id": "prop_fflb0108_p001_c_0019",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "score": 0.7802,
+            "value": {
+              "x": 77.374,
+              "y": 13.0376,
+              "width": 8.4994,
+              "height": 0.9507,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "prop_fflb0108_p001_c_0019",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.374,
+              "y": 13.0376,
+              "width": 8.4994,
+              "height": 0.9507,
+              "rotation": 0,
+              "text": [
+                "1989-03-31"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/fflb0108/page_002.png",
+      "document_id": "fflb0108",
+      "page": 2,
+      "page_count": 4,
+      "page_width": 1706,
+      "page_height": 2209,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/f/l/b/fflb0108/fflb0108.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "unknown",
+        "score": 0.0,
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/fflb0108/page_003.png",
+      "document_id": "fflb0108",
+      "page": 3,
+      "page_count": 4,
+      "page_width": 1706,
+      "page_height": 2209,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/f/l/b/fflb0108/fflb0108.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.6744,
+        "result": [
+          {
+            "id": "prop_fflb0108_p003_c_0009",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "score": 0.6733,
+            "value": {
+              "x": 79.4256,
+              "y": 66.4101,
+              "width": 9.6717,
+              "height": 1.2223,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "prop_fflb0108_p003_c_0009",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.4256,
+              "y": 66.4101,
+              "width": 9.6717,
+              "height": 1.2223,
+              "rotation": 0,
+              "text": [
+                "5450.00"
+              ]
+            }
+          },
+          {
+            "id": "prop_fflb0108_p003_c_0012",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "score": 0.6755,
+            "value": {
+              "x": 79.4256,
+              "y": 66.4101,
+              "width": 9.6717,
+              "height": 1.2223,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "prop_fflb0108_p003_c_0012",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.4256,
+              "y": 66.4101,
+              "width": 9.6717,
+              "height": 1.2223,
+              "rotation": 0,
+              "text": [
+                "5450.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/fflb0108/page_004.png",
+      "document_id": "fflb0108",
+      "page": 4,
+      "page_count": 4,
+      "page_width": 1706,
+      "page_height": 2209,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/f/l/b/fflb0108/fflb0108.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "unknown",
+        "score": 0.0,
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/ffyb0108/page_001.png",
+      "document_id": "ffyb0108",
+      "page": 1,
+      "page_count": 1,
+      "page_width": 1706,
+      "page_height": 2209,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/f/y/b/ffyb0108/ffyb0108.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.766,
+        "result": [
+          {
+            "id": "prop_ffyb0108_p001_c_0001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "score": 0.6129,
+            "value": {
+              "x": 78.0188,
+              "y": 16.0254,
+              "width": 7.5029,
+              "height": 0.9507,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_ffyb0108_p001_c_0001",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 78.0188,
+              "y": 16.0254,
+              "width": 7.5029,
+              "height": 0.9507,
+              "rotation": 0,
+              "text": [
+                "9052648"
+              ]
+            }
+          },
+          {
+            "id": "prop_ffyb0108_p001_c_0004",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "score": 0.9191,
+            "value": {
+              "x": 68.0539,
+              "y": 16.0254,
+              "width": 8.6166,
+              "height": 0.9507,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "prop_ffyb0108_p001_c_0004",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 68.0539,
+              "y": 16.0254,
+              "width": 8.6166,
+              "height": 0.9507,
+              "rotation": 0,
+              "text": [
+                "06/01/1989"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/fjvp0060/page_001.png",
+      "document_id": "fjvp0060",
+      "page": 1,
+      "page_count": 1,
+      "page_width": 1692,
+      "page_height": 2245,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/j/v/p/fjvp0060/fjvp0060.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.3378,
+        "result": [
+          {
+            "id": "prop_fjvp0060_p001_c_0001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.4211,
+            "value": {
+              "x": 80.2009,
+              "y": 35.5457,
+              "width": 12.1158,
+              "height": 0.98,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_fjvp0060_p001_c_0001",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.2009,
+              "y": 35.5457,
+              "width": 12.1158,
+              "height": 0.98,
+              "rotation": 0,
+              "text": [
+                "898-2120180"
+              ]
+            }
+          },
+          {
+            "id": "prop_fjvp0060_p001_c_0004",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.0369,
+            "value": {
+              "x": 10.461,
+              "y": 55.2784,
+              "width": 9.9882,
+              "height": 1.069,
+              "rotation": 0,
+              "rectanglelabels": [
+                "purchase_order_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_fjvp0060_p001_c_0004",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 10.461,
+              "y": 55.2784,
+              "width": 9.9882,
+              "height": 1.069,
+              "rotation": 0,
+              "text": [
+                "1-694/494"
+              ]
+            }
+          },
+          {
+            "id": "prop_fjvp0060_p001_c_0005",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.868,
+            "value": {
+              "x": 80.2009,
+              "y": 38.3519,
+              "width": 10.9929,
+              "height": 1.069,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "prop_fjvp0060_p001_c_0005",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.2009,
+              "y": 38.3519,
+              "width": 10.9929,
+              "height": 1.069,
+              "rotation": 0,
+              "text": [
+                "1993-03-31"
+              ]
+            }
+          },
+          {
+            "id": "prop_fjvp0060_p001_fb_0007",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.1815,
+            "value": {
+              "x": 84.9882,
+              "y": 62.7171,
+              "width": 8.3333,
+              "height": 2.3608,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "prop_fjvp0060_p001_fb_0007",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 84.9882,
+              "y": 62.7171,
+              "width": 8.3333,
+              "height": 2.3608,
+              "rotation": 0,
+              "text": [
+                "-333.40"
+              ]
+            }
+          },
+          {
+            "id": "prop_fjvp0060_p001_fb_0009",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.1815,
+            "value": {
+              "x": 84.9882,
+              "y": 62.7171,
+              "width": 8.3333,
+              "height": 2.3608,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "prop_fjvp0060_p001_fb_0009",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 84.9882,
+              "y": 62.7171,
+              "width": 8.3333,
+              "height": 2.3608,
+              "rotation": 0,
+              "text": [
+                "-333.40"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/fklk0189/page_001.png",
+      "document_id": "fklk0189",
+      "page": 1,
+      "page_count": 2,
+      "page_width": 1676,
+      "page_height": 2354,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/k/l/k/fklk0189/fklk0189.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.4273,
+        "result": [
+          {
+            "id": "prop_fklk0189_p001_c_0002",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "score": 0.3376,
+            "value": {
+              "x": 52.4463,
+              "y": 7.9014,
+              "width": 4.8926,
+              "height": 0.7222,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p001_c_0002",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "value": {
+              "x": 52.4463,
+              "y": 7.9014,
+              "width": 4.8926,
+              "height": 0.7222,
+              "rotation": 0,
+              "text": [
+                "NPC/034"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p001_c_0004",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "score": 0.7926,
+            "value": {
+              "x": 82.6969,
+              "y": 83.39,
+              "width": 6.8616,
+              "height": 1.1895,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p001_c_0004",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "value": {
+              "x": 82.6969,
+              "y": 83.39,
+              "width": 6.8616,
+              "height": 1.1895,
+              "rotation": 0,
+              "text": [
+                "2000-07-25"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p001_fb_0015",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "score": 0.3216,
+            "value": {
+              "x": 82.9952,
+              "y": 66.3551,
+              "width": 5.4893,
+              "height": 0.7222,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p001_fb_0015",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "value": {
+              "x": 82.9952,
+              "y": 66.3551,
+              "width": 5.4893,
+              "height": 0.7222,
+              "rotation": 0,
+              "text": [
+                "62000.00"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p001_c_0017",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "score": 0.6436,
+            "value": {
+              "x": 82.9952,
+              "y": 66.3551,
+              "width": 5.4893,
+              "height": 0.7222,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p001_c_0017",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "value": {
+              "x": 82.9952,
+              "y": 66.3551,
+              "width": 5.4893,
+              "height": 0.7222,
+              "rotation": 0,
+              "text": [
+                "62000.00"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p001_c_0026",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "score": 0.0409,
+            "value": {
+              "x": 52.685,
+              "y": 16.5675,
+              "width": 3.3413,
+              "height": 0.7222,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p001_c_0026",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1676,
+            "original_height": 2354,
+            "image_rotation": 0,
+            "value": {
+              "x": 52.685,
+              "y": 16.5675,
+              "width": 3.3413,
+              "height": 0.7222,
+              "rotation": 0,
+              "text": [
+                "41.43"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/fklk0189/page_002.png",
+      "document_id": "fklk0189",
+      "page": 2,
+      "page_count": 2,
+      "page_width": 1667,
+      "page_height": 2348,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/k/l/k/fklk0189/fklk0189.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.1654,
+        "result": [
+          {
+            "id": "prop_fklk0189_p002_c_0017",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1667,
+            "original_height": 2348,
+            "image_rotation": 0,
+            "score": 0.1654,
+            "value": {
+              "x": 51.4697,
+              "y": 81.5162,
+              "width": 6.8986,
+              "height": 1.2351,
+              "rotation": 0,
+              "rectanglelabels": [
+                "purchase_order_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_fklk0189_p002_c_0017",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1667,
+            "original_height": 2348,
+            "image_rotation": 0,
+            "value": {
+              "x": 51.4697,
+              "y": 81.5162,
+              "width": 6.8986,
+              "height": 1.2351,
+              "rotation": 0,
+              "text": [
+                "2ENCOTERMS"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/frvp0060/page_001.png",
+      "document_id": "frvp0060",
+      "page": 1,
+      "page_count": 1,
+      "page_width": 1692,
+      "page_height": 2245,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/r/v/p/frvp0060/frvp0060.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.1126,
+        "result": [
+          {
+            "id": "prop_frvp0060_p001_c_0007",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.24,
+            "value": {
+              "x": 80.26,
+              "y": 47.9733,
+              "width": 8.5697,
+              "height": 1.069,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_frvp0060_p001_c_0007",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.26,
+              "y": 47.9733,
+              "width": 8.5697,
+              "height": 1.069,
+              "rotation": 0,
+              "text": [
+                "71571993"
+              ]
+            }
+          },
+          {
+            "id": "prop_frvp0060_p001_fb_0011",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.0495,
+            "value": {
+              "x": 78.1915,
+              "y": 63.4298,
+              "width": 7.0922,
+              "height": 0.98,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "prop_frvp0060_p001_fb_0011",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 78.1915,
+              "y": 63.4298,
+              "width": 7.0922,
+              "height": 0.98,
+              "rotation": 0,
+              "text": [
+                "900"
+              ]
+            }
+          },
+          {
+            "id": "prop_frvp0060_p001_fb_0012",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.0482,
+            "value": {
+              "x": 78.1915,
+              "y": 63.4298,
+              "width": 7.0922,
+              "height": 0.98,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "prop_frvp0060_p001_fb_0012",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 78.1915,
+              "y": 63.4298,
+              "width": 7.0922,
+              "height": 0.98,
+              "rotation": 0,
+              "text": [
+                "900"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/fsgb0114/page_001.png",
+      "document_id": "fsgb0114",
+      "page": 1,
+      "page_count": 1,
+      "page_width": 1706,
+      "page_height": 2198,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/s/g/b/fsgb0114/fsgb0114.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.7145,
+        "result": [
+          {
+            "id": "prop_fsgb0114_p001_c_0001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "score": 0.9156,
+            "value": {
+              "x": 76.905,
+              "y": 20.1547,
+              "width": 5.3341,
+              "height": 0.9554,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_fsgb0114_p001_c_0001",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.905,
+              "y": 20.1547,
+              "width": 5.3341,
+              "height": 0.9554,
+              "rotation": 0,
+              "text": [
+                "940226"
+              ]
+            }
+          },
+          {
+            "id": "prop_fsgb0114_p001_c_0012",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "score": 0.9735,
+            "value": {
+              "x": 76.9637,
+              "y": 21.6106,
+              "width": 7.1512,
+              "height": 1.1374,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "prop_fsgb0114_p001_c_0012",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.9637,
+              "y": 21.6106,
+              "width": 7.1512,
+              "height": 1.1374,
+              "rotation": 0,
+              "text": [
+                "1994-02-18"
+              ]
+            }
+          },
+          {
+            "id": "prop_fsgb0114_p001_c_0014",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "score": 0.872,
+            "value": {
+              "x": 76.9637,
+              "y": 23.1119,
+              "width": 7.0926,
+              "height": 1.1374,
+              "rotation": 0,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            }
+          },
+          {
+            "id": "prop_fsgb0114_p001_c_0014",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.9637,
+              "y": 23.1119,
+              "width": 7.0926,
+              "height": 1.1374,
+              "rotation": 0,
+              "text": [
+                "1994-03-20"
+              ]
+            }
+          },
+          {
+            "id": "prop_fsgb0114_p001_fb_0018",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "score": 0.0895,
+            "value": {
+              "x": 82.7081,
+              "y": 76.7971,
+              "width": 5.2169,
+              "height": 0.9554,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "prop_fsgb0114_p001_fb_0018",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "value": {
+              "x": 82.7081,
+              "y": 76.7971,
+              "width": 5.2169,
+              "height": 0.9554,
+              "rotation": 0,
+              "text": [
+                "852.80"
+              ]
+            }
+          },
+          {
+            "id": "prop_fsgb0114_p001_c_0019",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "score": 0.722,
+            "value": {
+              "x": 82.7081,
+              "y": 76.7971,
+              "width": 5.2169,
+              "height": 0.9554,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "prop_fsgb0114_p001_c_0019",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2198,
+            "image_rotation": 0,
+            "value": {
+              "x": 82.7081,
+              "y": 76.7971,
+              "width": 5.2169,
+              "height": 0.9554,
+              "rotation": 0,
+              "text": [
+                "852.80"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/fxpy0060/page_001.png",
+      "document_id": "fxpy0060",
+      "page": 1,
+      "page_count": 1,
+      "page_width": 1692,
+      "page_height": 2245,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/f/x/p/y/fxpy0060/fxpy0060.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.3803,
+        "result": [
+          {
+            "id": "prop_fxpy0060_p001_c_0006",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.2624,
+            "value": {
+              "x": 75.6501,
+              "y": 47.7951,
+              "width": 6.6194,
+              "height": 0.8909,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_fxpy0060_p001_c_0006",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 75.6501,
+              "y": 47.7951,
+              "width": 6.6194,
+              "height": 0.8909,
+              "rotation": 0,
+              "text": [
+                "O75549"
+              ]
+            }
+          },
+          {
+            "id": "prop_fxpy0060_p001_fb_0011",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.3268,
+            "value": {
+              "x": 79.1371,
+              "y": 82.5835,
+              "width": 11.2293,
+              "height": 2.0935,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "prop_fxpy0060_p001_fb_0011",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.1371,
+              "y": 82.5835,
+              "width": 11.2293,
+              "height": 2.0935,
+              "rotation": 0,
+              "text": [
+                "2083.33"
+              ]
+            }
+          },
+          {
+            "id": "prop_fxpy0060_p001_c_0012",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.3085,
+            "value": {
+              "x": 79.1371,
+              "y": 82.5835,
+              "width": 11.2293,
+              "height": 2.0935,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "prop_fxpy0060_p001_c_0012",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.1371,
+              "y": 82.5835,
+              "width": 11.2293,
+              "height": 2.0935,
+              "rotation": 0,
+              "text": [
+                "2083.33"
+              ]
+            }
+          },
+          {
+            "id": "prop_fxpy0060_p001_c_0017",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.6235,
+            "value": {
+              "x": 83.6879,
+              "y": 80.0891,
+              "width": 4.3735,
+              "height": 0.8909,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "prop_fxpy0060_p001_c_0017",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 83.6879,
+              "y": 80.0891,
+              "width": 4.3735,
+              "height": 0.8909,
+              "rotation": 0,
+              "text": [
+                "0.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/gjfj0071/page_001.png",
+      "document_id": "gjfj0071",
+      "page": 1,
+      "page_count": 1,
+      "page_width": 2337,
+      "page_height": 1762,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/g/j/f/j/gjfj0071/gjfj0071.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.5393,
+        "result": [
+          {
+            "id": "prop_gjfj0071_p001_c_0004",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "score": 0.928,
+            "value": {
+              "x": 69.5336,
+              "y": 27.5255,
+              "width": 2.8669,
+              "height": 0.9081,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_gjfj0071_p001_c_0004",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.5336,
+              "y": 27.5255,
+              "width": 2.8669,
+              "height": 0.9081,
+              "rotation": 0,
+              "text": [
+                "18832"
+              ]
+            }
+          },
+          {
+            "id": "prop_gjfj0071_p001_c_0009",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "score": 0.7613,
+            "value": {
+              "x": 38.083,
+              "y": 17.8207,
+              "width": 4.7497,
+              "height": 0.8513,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "prop_gjfj0071_p001_c_0009",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "value": {
+              "x": 38.083,
+              "y": 17.8207,
+              "width": 4.7497,
+              "height": 0.8513,
+              "rotation": 0,
+              "text": [
+                "09/02/1984"
+              ]
+            }
+          },
+          {
+            "id": "prop_gjfj0071_p001_c_0011",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "score": 0.3006,
+            "value": {
+              "x": 63.3718,
+              "y": 31.6118,
+              "width": 7.1887,
+              "height": 0.8513,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "prop_gjfj0071_p001_c_0011",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.3718,
+              "y": 31.6118,
+              "width": 7.1887,
+              "height": 0.8513,
+              "rotation": 0,
+              "text": [
+                "41769.00"
+              ]
+            }
+          },
+          {
+            "id": "prop_gjfj0071_p001_c_0017",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "score": 0.1672,
+            "value": {
+              "x": 63.3718,
+              "y": 31.6118,
+              "width": 7.1887,
+              "height": 0.8513,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "prop_gjfj0071_p001_c_0017",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.3718,
+              "y": 31.6118,
+              "width": 7.1887,
+              "height": 0.8513,
+              "rotation": 0,
+              "text": [
+                "41769.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/jnkn0094/page_001.png",
+      "document_id": "jnkn0094",
+      "page": 1,
+      "page_count": 1,
+      "page_width": 1692,
+      "page_height": 2245,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/j/n/k/n/jnkn0094/jnkn0094.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.4894,
+        "result": [
+          {
+            "id": "prop_jnkn0094_p001_c_0001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.6971,
+            "value": {
+              "x": 60.461,
+              "y": 29.4878,
+              "width": 11.8794,
+              "height": 1.1581,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_jnkn0094_p001_c_0001",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 60.461,
+              "y": 29.4878,
+              "width": 11.8794,
+              "height": 1.1581,
+              "rotation": 0,
+              "text": [
+                "99-D06018A"
+              ]
+            }
+          },
+          {
+            "id": "prop_jnkn0094_p001_fb_0005",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.3483,
+            "value": {
+              "x": 54.0189,
+              "y": 24.4543,
+              "width": 11.1702,
+              "height": 1.4254,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "prop_jnkn0094_p001_fb_0005",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 54.0189,
+              "y": 24.4543,
+              "width": 11.1702,
+              "height": 1.4254,
+              "rotation": 0,
+              "text": [
+                "1999-07-15"
+              ]
+            }
+          },
+          {
+            "id": "prop_jnkn0094_p001_fb_0008",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.0809,
+            "value": {
+              "x": 41.5485,
+              "y": 71.7595,
+              "width": 9.3972,
+              "height": 1.3808,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "prop_jnkn0094_p001_fb_0008",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 41.5485,
+              "y": 71.7595,
+              "width": 9.3972,
+              "height": 1.3808,
+              "rotation": 0,
+              "text": [
+                "15800.00"
+              ]
+            }
+          },
+          {
+            "id": "prop_jnkn0094_p001_c_0012",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "score": 0.8315,
+            "value": {
+              "x": 41.5485,
+              "y": 71.7595,
+              "width": 9.3972,
+              "height": 1.3808,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "prop_jnkn0094_p001_c_0012",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 41.5485,
+              "y": 71.7595,
+              "width": 9.3972,
+              "height": 1.3808,
+              "rotation": 0,
+              "text": [
+                "15800.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "data": {
+      "image": "/data/local-files/?d=rendered/dev/msnp0115/page_001.png",
+      "document_id": "msnp0115",
+      "page": 1,
+      "page_count": 1,
+      "page_width": 1706,
+      "page_height": 2220,
+      "pdf_source_rotation": 0,
+      "split": "dev",
+      "source_url": "https://ucsf-idl-dataset.s3.amazonaws.com/m/s/n/p/msnp0115/msnp0115.pdf"
+    },
+    "predictions": [
+      {
+        "model_version": "spatial_e3c_rows_cols_pobox_v3+spatial_rows",
+        "score": 0.5864,
+        "result": [
+          {
+            "id": "prop_msnp0115_p001_c_0001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2220,
+            "image_rotation": 0,
+            "score": 0.0365,
+            "value": {
+              "x": 30.0117,
+              "y": 17.2523,
+              "width": 4.8066,
+              "height": 1.1712,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "prop_msnp0115_p001_c_0001",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2220,
+            "image_rotation": 0,
+            "value": {
+              "x": 30.0117,
+              "y": 17.2523,
+              "width": 4.8066,
+              "height": 1.1712,
+              "rotation": 0,
+              "text": [
+                "21688"
+              ]
+            }
+          },
+          {
+            "id": "prop_msnp0115_p001_c_0008",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2220,
+            "image_rotation": 0,
+            "score": 0.8645,
+            "value": {
+              "x": 55.1583,
+              "y": 49.7748,
+              "width": 7.796,
+              "height": 1.982,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "prop_msnp0115_p001_c_0008",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2220,
+            "image_rotation": 0,
+            "value": {
+              "x": 55.1583,
+              "y": 49.7748,
+              "width": 7.796,
+              "height": 1.982,
+              "rotation": 0,
+              "text": [
+                "1200.00"
+              ]
+            }
+          },
+          {
+            "id": "prop_msnp0115_p001_c_0010",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2220,
+            "image_rotation": 0,
+            "score": 0.8582,
+            "value": {
+              "x": 55.1583,
+              "y": 49.7748,
+              "width": 7.796,
+              "height": 1.982,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "prop_msnp0115_p001_c_0010",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2220,
+            "image_rotation": 0,
+            "value": {
+              "x": 55.1583,
+              "y": 49.7748,
+              "width": 7.796,
+              "height": 1.982,
+              "rotation": 0,
+              "text": [
+                "1200.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

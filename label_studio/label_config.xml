@@ -1,0 +1,25 @@
+<View>
+  <Header value="CMUL8 Invoice Review — Doc: $document_id | Page: $page/$page_count"/>
+  <RectangleLabels name="label" toName="image" strokeWidth="2" opacity="0.25">
+    <Label value="invoice_number" background="#1f77b4"/>
+    <Label value="purchase_order_number" background="#ff7f0e"/>
+    <Label value="invoice_date" background="#2ca02c"/>
+    <Label value="due_date" background="#d62728"/>
+    <Label value="amount_due" background="#9467bd"/>
+    <Label value="total_amount" background="#8c564b"/>
+    <Label value="total_tax" background="#e377c2"/>
+  </RectangleLabels>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="false"/>
+  <TextArea name="transcription" toName="image" editable="true" perRegion="true"
+            required="false" maxSubmissions="1" rows="1"
+            placeholder="Exact transcribed value (edit if OCR misread)"/>
+  <Choices name="review_action" toName="image" perRegion="true" showInline="true">
+    <Choice value="accepted"/>
+    <Choice value="rejected"/>
+    <Choice value="corrected_value"/>
+    <Choice value="corrected_box"/>
+    <Choice value="added_missing_field"/>
+  </Choices>
+  <TextArea name="reviewer_notes" toName="image" editable="true" perRegion="true"
+            required="false" rows="1" placeholder="Optional reason / note"/>
+</View>

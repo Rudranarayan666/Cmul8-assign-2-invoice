@@ -1,0 +1,49 @@
+{
+  "kind": "hgb",
+  "parameter_count": "hgb_160_trees_depth4",
+  "license": "BSD-3-Clause (scikit-learn)",
+  "train_docs": 200,
+  "cv": {
+    "kind": "hgb",
+    "n_splits": 5,
+    "seed": 20261223,
+    "folds": [
+      {
+        "fold": 1,
+        "train_rows": 2364,
+        "val_rows": 591,
+        "val_pos": 109,
+        "val_groups": 35
+      },
+      {
+        "fold": 2,
+        "train_rows": 2364,
+        "val_rows": 591,
+        "val_pos": 117,
+        "val_groups": 37
+      },
+      {
+        "fold": 3,
+        "train_rows": 2364,
+        "val_rows": 591,
+        "val_pos": 138,
+        "val_groups": 39
+      },
+      {
+        "fold": 4,
+        "train_rows": 2364,
+        "val_rows": 591,
+        "val_pos": 125,
+        "val_groups": 39
+      },
+      {
+        "fold": 5,
+        "train_rows": 2364,
+        "val_rows": 591,
+        "val_pos": 120,
+        "val_groups": 39
+      }
+    ]
+  },
+  "elapsed_seconds": 2.069
+}

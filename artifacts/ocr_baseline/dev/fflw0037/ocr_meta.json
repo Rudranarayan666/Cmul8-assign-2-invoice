@@ -1,0 +1,96 @@
+{
+  "document_id": "fflw0037",
+  "split": "dev",
+  "engine": "tesseract",
+  "engine_version": "tesseract v5.4.0.20240606",
+  "engine_label": "tesseract_original",
+  "lang": "eng",
+  "psm": 3,
+  "oem": 3,
+  "preprocess_mode": "original",
+  "page_count": 4,
+  "elapsed_seconds": 13.1392,
+  "pages": [
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fflw0037/page_001.tsv",
+      "page_width": 2486,
+      "page_height": 3218,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 2486,
+        "orig_height": 3218,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 3.3578,
+      "error": null,
+      "page": 1
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fflw0037/page_002.tsv",
+      "page_width": 2486,
+      "page_height": 3218,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 2486,
+        "orig_height": 3218,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 3.2748,
+      "error": null,
+      "page": 2
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fflw0037/page_003.tsv",
+      "page_width": 2487,
+      "page_height": 3219,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 2487,
+        "orig_height": 3219,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 3.4949,
+      "error": null,
+      "page": 3
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fflw0037/page_004.tsv",
+      "page_width": 2489,
+      "page_height": 3221,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 2489,
+        "orig_height": 3221,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 2.9245,
+      "error": null,
+      "page": 4
+    }
+  ],
+  "saved_at_utc": "2026-12-23T06:00:13.550403+00:00"
+}

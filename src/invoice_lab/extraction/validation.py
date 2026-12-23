@@ -49,8 +49,10 @@ def validate_candidate_value(field: str, raw_text: str) -> tuple[bool, str | Non
         # Reject pure currency amounts like "$123.45" or "123.45".
         if re.fullmatch(r"[\$€£]?\d{1,3}(?:,\d{3})*\.\d{2}", norm):
             return False, None, "looks_like_amount"
-        # Reject dates mistaken as IDs.
-        if re.fullmatch(r"\d{1,2}/\d{1,2}/\d{2,4}", norm):
+        # Reject dates mistaken as IDs (slashes, hyphens, or dots).
+        if re.fullmatch(r"\d{1,2}[-/.]\d{1,2}[-/.]\d{2,4}", norm):
+            return False, None, "looks_like_date"
+        if re.fullmatch(r"\d{4}[-/.]\d{1,2}[-/.]\d{1,2}", norm):
             return False, None, "looks_like_date"
         if len(norm) < 2 or len(norm) > 32:
             return False, None, "length_out_of_bounds"

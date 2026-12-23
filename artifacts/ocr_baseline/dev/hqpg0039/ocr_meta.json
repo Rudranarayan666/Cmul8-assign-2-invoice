@@ -1,0 +1,116 @@
+{
+  "document_id": "hqpg0039",
+  "split": "dev",
+  "engine": "tesseract",
+  "engine_version": "tesseract v5.4.0.20240606",
+  "engine_label": "tesseract_original",
+  "lang": "eng",
+  "psm": 3,
+  "oem": 3,
+  "preprocess_mode": "original",
+  "page_count": 5,
+  "elapsed_seconds": 6.8708,
+  "pages": [
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/hqpg0039/page_001.tsv",
+      "page_width": 1653,
+      "page_height": 2142,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1653,
+        "orig_height": 2142,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.191,
+      "error": null,
+      "page": 1
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/hqpg0039/page_002.tsv",
+      "page_width": 1653,
+      "page_height": 2142,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1653,
+        "orig_height": 2142,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.6476,
+      "error": null,
+      "page": 2
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/hqpg0039/page_003.tsv",
+      "page_width": 1653,
+      "page_height": 2142,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1653,
+        "orig_height": 2142,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.5502,
+      "error": null,
+      "page": 3
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/hqpg0039/page_004.tsv",
+      "page_width": 1653,
+      "page_height": 2142,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1653,
+        "orig_height": 2142,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.2494,
+      "error": null,
+      "page": 4
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/hqpg0039/page_005.tsv",
+      "page_width": 1653,
+      "page_height": 2142,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1653,
+        "orig_height": 2142,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.1635,
+      "error": null,
+      "page": 5
+    }
+  ],
+  "saved_at_utc": "2026-12-23T06:00:58.778543+00:00"
+}

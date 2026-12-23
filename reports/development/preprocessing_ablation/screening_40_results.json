@@ -1,0 +1,93 @@
+{
+  "original": {
+    "elapsed_s_40p1": 0.0,
+    "errors": 0,
+    "e0_exact_recall": 0.7203,
+    "e0_alnum_recall": 0.7832,
+    "e3b_micro_precision": 0.6441,
+    "e3b_micro_recall": 0.5315,
+    "e3b_micro_f1": 0.5824,
+    "tp": 76,
+    "fp": 42,
+    "fn": 67,
+    "refs": 143
+  },
+  "autocontrast": {
+    "elapsed_s_40p1": 15.39,
+    "errors": 0,
+    "e0_exact_recall": 0.6434,
+    "e0_alnum_recall": 0.7133,
+    "e3b_micro_precision": 0.6271,
+    "e3b_micro_recall": 0.5175,
+    "e3b_micro_f1": 0.567,
+    "tp": 74,
+    "fp": 44,
+    "fn": 69,
+    "refs": 143
+  },
+  "denoise": {
+    "elapsed_s_40p1": 19.29,
+    "errors": 0,
+    "e0_exact_recall": 0.6434,
+    "e0_alnum_recall": 0.6993,
+    "e3b_micro_precision": 0.6471,
+    "e3b_micro_recall": 0.5385,
+    "e3b_micro_f1": 0.5878,
+    "tp": 77,
+    "fp": 42,
+    "fn": 66,
+    "refs": 143
+  },
+  "clahe_like": {
+    "elapsed_s_40p1": 18.24,
+    "errors": 0,
+    "e0_exact_recall": 0.5804,
+    "e0_alnum_recall": 0.6434,
+    "e3b_micro_precision": 0.6091,
+    "e3b_micro_recall": 0.4685,
+    "e3b_micro_f1": 0.5296,
+    "tp": 67,
+    "fp": 43,
+    "fn": 76,
+    "refs": 143
+  },
+  "adaptive_threshold": {
+    "elapsed_s_40p1": 18.51,
+    "errors": 0,
+    "e0_exact_recall": 0.5455,
+    "e0_alnum_recall": 0.6224,
+    "e3b_micro_precision": 0.5283,
+    "e3b_micro_recall": 0.3916,
+    "e3b_micro_f1": 0.4498,
+    "tp": 56,
+    "fp": 50,
+    "fn": 87,
+    "refs": 143
+  },
+  "deskew": {
+    "elapsed_s_40p1": 21.03,
+    "errors": 0,
+    "e0_exact_recall": 0.6434,
+    "e0_alnum_recall": 0.7063,
+    "e3b_micro_precision": 0.6379,
+    "e3b_micro_recall": 0.5175,
+    "e3b_micro_f1": 0.5714,
+    "tp": 74,
+    "fp": 42,
+    "fn": 69,
+    "refs": 143
+  },
+  "upscale_150": {
+    "elapsed_s_40p1": 22.71,
+    "errors": 0,
+    "e0_exact_recall": 0.6434,
+    "e0_alnum_recall": 0.7063,
+    "e3b_micro_precision": 0.6106,
+    "e3b_micro_recall": 0.4825,
+    "e3b_micro_f1": 0.5391,
+    "tp": 69,
+    "fp": 44,
+    "fn": 74,
+    "refs": 143
+  }
+}

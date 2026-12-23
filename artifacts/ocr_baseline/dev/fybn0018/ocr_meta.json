@@ -1,0 +1,196 @@
+{
+  "document_id": "fybn0018",
+  "split": "dev",
+  "engine": "tesseract",
+  "engine_version": "tesseract v5.4.0.20240606",
+  "engine_label": "tesseract_original",
+  "lang": "eng",
+  "psm": 3,
+  "oem": 3,
+  "preprocess_mode": "original",
+  "page_count": 9,
+  "elapsed_seconds": 19.5219,
+  "pages": [
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fybn0018/page_001.tsv",
+      "page_width": 1692,
+      "page_height": 2112,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1692,
+        "orig_height": 2112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 2.3109,
+      "error": null,
+      "page": 1
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fybn0018/page_002.tsv",
+      "page_width": 1692,
+      "page_height": 2112,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1692,
+        "orig_height": 2112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 2.2152,
+      "error": null,
+      "page": 2
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fybn0018/page_003.tsv",
+      "page_width": 1692,
+      "page_height": 2112,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1692,
+        "orig_height": 2112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.8503,
+      "error": null,
+      "page": 3
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fybn0018/page_004.tsv",
+      "page_width": 1692,
+      "page_height": 2112,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1692,
+        "orig_height": 2112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 2.1237,
+      "error": null,
+      "page": 4
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fybn0018/page_005.tsv",
+      "page_width": 1692,
+      "page_height": 2112,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1692,
+        "orig_height": 2112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 2.6985,
+      "error": null,
+      "page": 5
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fybn0018/page_006.tsv",
+      "page_width": 1692,
+      "page_height": 2112,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1692,
+        "orig_height": 2112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 2.1844,
+      "error": null,
+      "page": 6
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fybn0018/page_007.tsv",
+      "page_width": 1692,
+      "page_height": 2112,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1692,
+        "orig_height": 2112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 2.6337,
+      "error": null,
+      "page": 7
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fybn0018/page_008.tsv",
+      "page_width": 1692,
+      "page_height": 2112,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1692,
+        "orig_height": 2112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.9227,
+      "error": null,
+      "page": 8
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/fybn0018/page_009.tsv",
+      "page_width": 1692,
+      "page_height": 2112,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 1692,
+        "orig_height": 2112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.4438,
+      "error": null,
+      "page": 9
+    }
+  ],
+  "saved_at_utc": "2026-12-23T06:00:34.073982+00:00"
+}

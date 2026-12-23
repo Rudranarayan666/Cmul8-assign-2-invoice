@@ -1,0 +1,109 @@
+{
+  "e0": {
+    "invoice_number": {
+      "refs": 194,
+      "exact_hits": 139,
+      "alnum_hits": 145,
+      "exact_rate": 0.7165,
+      "alnum_rate": 0.7474
+    },
+    "purchase_order_number": {
+      "refs": 48,
+      "exact_hits": 28,
+      "alnum_hits": 29,
+      "exact_rate": 0.5833,
+      "alnum_rate": 0.6042
+    },
+    "invoice_date": {
+      "refs": 199,
+      "exact_hits": 153,
+      "alnum_hits": 159,
+      "exact_rate": 0.7688,
+      "alnum_rate": 0.799
+    },
+    "due_date": {
+      "refs": 29,
+      "exact_hits": 25,
+      "alnum_hits": 25,
+      "exact_rate": 0.8621,
+      "alnum_rate": 0.8621
+    },
+    "amount_due": {
+      "refs": 89,
+      "exact_hits": 65,
+      "alnum_hits": 75,
+      "exact_rate": 0.7303,
+      "alnum_rate": 0.8427
+    },
+    "total_amount": {
+      "refs": 126,
+      "exact_hits": 92,
+      "alnum_hits": 110,
+      "exact_rate": 0.7302,
+      "alnum_rate": 0.873
+    },
+    "total_tax": {
+      "refs": 48,
+      "exact_hits": 40,
+      "alnum_hits": 44,
+      "exact_rate": 0.8333,
+      "alnum_rate": 0.9167
+    }
+  },
+  "e1_baseline": {
+    "value_macro": {
+      "precision": 0.5223,
+      "recall": 0.1187,
+      "f1": 0.1797
+    },
+    "joint_macro": {
+      "precision": 0.4252,
+      "recall": 0.0914,
+      "f1": 0.141
+    }
+  },
+  "e2_spatial_lines": {
+    "value_macro": {
+      "precision": 0.5233,
+      "recall": 0.2152,
+      "f1": 0.284
+    },
+    "joint_macro": {
+      "precision": 0.3065,
+      "recall": 0.1294,
+      "f1": 0.1706
+    }
+  },
+  "e3_spatial_rows": {
+    "value_macro": {
+      "precision": 0.6512,
+      "recall": 0.51,
+      "f1": 0.5671
+    },
+    "joint_macro": {
+      "precision": 0.4574,
+      "recall": 0.3462,
+      "f1": 0.3904
+    }
+  },
+  "e4_logreg_oof": {
+    "precision": 0.6648,
+    "recall": 0.5251,
+    "f1": 0.5818
+  },
+  "e4_logreg_oof_joint": {
+    "precision": 0.4578,
+    "recall": 0.3523,
+    "f1": 0.3945
+  },
+  "e4_hgb_oof": {
+    "precision": 0.6843,
+    "recall": 0.5408,
+    "f1": 0.5991
+  },
+  "e4_hgb_oof_joint": {
+    "precision": 0.4645,
+    "recall": 0.3572,
+    "f1": 0.4
+  }
+}

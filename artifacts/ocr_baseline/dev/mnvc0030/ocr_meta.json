@@ -1,0 +1,76 @@
+{
+  "document_id": "mnvc0030",
+  "split": "dev",
+  "engine": "tesseract",
+  "engine_version": "tesseract v5.4.0.20240606",
+  "engine_label": "tesseract_original",
+  "lang": "eng",
+  "psm": 3,
+  "oem": 3,
+  "preprocess_mode": "original",
+  "page_count": 3,
+  "elapsed_seconds": 5.0961,
+  "pages": [
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/mnvc0030/page_001.tsv",
+      "page_width": 2486,
+      "page_height": 3219,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 2486,
+        "orig_height": 3219,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.7988,
+      "error": null,
+      "page": 1
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/mnvc0030/page_002.tsv",
+      "page_width": 2514,
+      "page_height": 3240,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 2514,
+        "orig_height": 3240,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.5561,
+      "error": null,
+      "page": 2
+    },
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/dev/mnvc0030/page_003.tsv",
+      "page_width": 2552,
+      "page_height": 3269,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 2552,
+        "orig_height": 3269,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 1.7005,
+      "error": null,
+      "page": 3
+    }
+  ],
+  "saved_at_utc": "2026-12-23T06:01:48.500629+00:00"
+}

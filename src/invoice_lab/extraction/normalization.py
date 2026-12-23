@@ -68,10 +68,12 @@ def normalize_identifier(raw_text: str) -> NormalizedResult:
 def _expand_year(y_str: str) -> int | None:
     y = int(y_str)
     if len(y_str) == 4:
-        return y if 1950 <= y <= 2035 else None
+        return y if 1950 <= y <= 2028 else None
     if len(y_str) == 2:
         # INV-CDIP spans historical tobacco litigation records (~1960-2005) plus modern test fixtures.
-        return 1900 + y if y >= 50 else 2000 + y
+        # Reject OCR-corrupted years like '36' (e.g. '86' misread) instead of emitting 2036 or 1936.
+        expanded = 1900 + y if y >= 50 else 2000 + y
+        return expanded if 1950 <= expanded <= 2028 else None
     return None
 
 
@@ -98,7 +100,23 @@ def normalize_date(raw_text: str, allow_us_default: bool = False) -> NormalizedR
 
     # 2. Month name DD, YYYY  (e.g. "Jan 15, 1995", "January 5 94", "Feb. 12, 1998")
     m = re.fullmatch(
-        r"([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?[,\s]+(\d{2}|\d{4})",
+        r"([A-Za-z]{3,9})\.?\s*(\d{1,2})(?:st|nd|rd|th)?[,\s]+(\d{2}|\d{4})",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    if m and m.group(1).lower() in MONTH_MAP:
+        mo = MONTH_MAP[m.group(1).lower()]
+        d = int(m.group(2))
+        y = _expand_year(m.group(3))
+        if y is not None:
+            try:
+                return NormalizedResult(raw_text, date(y, mo, d).isoformat(), "date", True)
+            except ValueError:
+                return NormalizedResult(raw_text, None, "date", False, reason="invalid_calendar_date")
+
+    # 2b. Compact MonthDD/YY or MonthDD-YY (e.g. "FEB12/03", "MAR05/98")
+    m = re.fullmatch(
+        r"([A-Za-z]{3,9})\.?\s*(\d{1,2})\s*[-/.]\s*(\d{2}|\d{4})",
         cleaned,
         flags=re.IGNORECASE,
     )
@@ -209,6 +227,8 @@ def normalize_amount(raw_text: str) -> NormalizedResult:
         cleaned = re.sub(r"(?:-|CR)$", "", cleaned, flags=re.IGNORECASE).strip()
 
     cleaned = cleaned.replace(" ", "")
+    if cleaned.startswith(".") and re.fullmatch(r"\.\d{2}", cleaned):
+        cleaned = "0" + cleaned
     # Common OCR fix only on decimal separator edge: disallow silent letter replacement here!
     if not re.fullmatch(r"[\d,\.]+", cleaned):
         return NormalizedResult(raw_text, None, "amount", False, currency=currency, reason="non_numeric_chars")
