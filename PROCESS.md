@@ -63,8 +63,20 @@ All timestamps are real UTC/IST execution times recorded as work occurred. Nothi
 - **Label Studio integration**: Installed `label-studio==1.23.2` as isolated `uv` tool (pinned `sentry-sdk<2.30` to bypass upstream `send_default_pii` incompatibility with `sentry-sdk 3.x`). Exported 14 tasks across 10 varied dev docs (`label_studio/import_tasks.json`, `0` schema errors, `41/41` coordinate round-trips IoU≥0.99). Kept pre-PO-Box proposals as `artifacts/review/original_proposals_e3b_pre_pobox.jsonl` and current `e3c+hgb` proposals as `artifacts/review/original_proposals.jsonl`.
 - **Verification**: `pytest` **21 passed** (`0` skipped), `ruff check src tests` **0 errors**, all **10/10 Jupytext `.py` notebooks** executed cleanly (`0` `.ipynb` files).
 
-### Next Steps
-- Complete genuine offline Label Studio UI review (5 actions + screenshots + `reviewed_export.json` + `review_changes.jsonl`).
-- Freeze final solution commit (`final-solution-freeze-v1`) with `artifacts/final_solution_config.json`.
-- Render + OCR + run frozen baseline & final systems on all 150 test docs, validate, hash predictions, then score once against held-out test GT.
-- Finish `reports/FINAL_REPORT.md`, `README.md`, `evidence/DEMO.md`.
+### Freeze & Held-Out Test Evaluation (UTC `2026-12-23T06:34Z–06:40Z`)
+- **Pre-test dev commit**: `9bf3bbc` + CLI path fix `c3890cf` (`git_dirty: false`).
+- **Final solution freeze commit**: `aec11cc9c20560b6b21a53a5bd1d48759cbdafab` (`tag: final-solution-freeze-v1`, UTC `2026-12-23T06:35:22Z`, `artifacts/final_solution_config.json`, `uv_lock_sha256: 5b3351ec55f42881d2bfdab4452907ffa6ec1f2c4f0e504e751c88ce4904a004`, `ranker_hgb.pkl` sha256 `2fd9a9f8...`).
+- **Test rendering & Tesseract 5.4.0 OCR**: `150/150` docs, `229/229` pages, `0` failed, `108.01s` (`0.720 s/doc`, `0.472 s/page`, `89.81 MB` parent RSS).
+- **Test baseline inference (`E1`)**: `150/150` records, `293` proposals, `10.457s` (`69.71 ms/doc`, `91.90 MB` peak RSS), schema-valid (`0` errors).
+- **Test final inference (`E3c + ranker_hgb`)**: `150/150` records, `3,200` proposals, `18.670s` (`124.47 ms/doc`, `192.71 MB` peak RSS), schema-valid (`0` errors).
+- **Pre-scoring hash lock (`artifacts/test_prediction_hashes.json`)**: UTC `2026-12-23T06:39:21.874623Z`.
+- **First & only held-out test scoring**:
+  - `test_baseline`: `0.1901` val macro F1 | `0.1714` strict macro F1 | `0.1312` joint macro F1.
+  - `test_final`: **`0.5876` val macro F1** (`+39.75 pts`) | **`0.6416` val micro F1** | **`0.4908` strict macro F1** | **`0.3812` joint macro F1** (`+25.00 pts`) | **`0.4162` joint micro F1**.
+- **Post-test changes**: None. Zero rules, weights, thresholds, or models modified after scoring test.
+- **Reports completed**: `reports/test_summary.md`, `reports/test_comparison.csv`, `reports/test_per_document_disagreements.csv`, `reports/FINAL_REPORT.md`, `README.md`, `evidence/DEMO.md`.
+
+### Remaining Manual User Actions
+- Complete 5-minute manual review in running local Label Studio (`http://127.0.0.1:8080`) for genuine UI screenshots, `reviewed_export.json`, and `review_changes.jsonl`.
+- Record 15-minute Zoom walkthrough (`evidence/DEMO.md`) and add link.
+- Optionally export & redact real coding-agent session JSONL into `agent_traces/`.

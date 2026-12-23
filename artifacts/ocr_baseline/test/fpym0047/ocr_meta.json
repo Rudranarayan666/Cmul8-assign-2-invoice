@@ -1,0 +1,36 @@
+{
+  "document_id": "fpym0047",
+  "split": "test",
+  "engine": "tesseract",
+  "engine_version": "tesseract v5.4.0.20240606",
+  "engine_label": "tesseract_original",
+  "lang": "eng",
+  "psm": 3,
+  "oem": 3,
+  "preprocess_mode": "original",
+  "page_count": 1,
+  "elapsed_seconds": 2.3848,
+  "pages": [
+    {
+      "cached": false,
+      "tsv_path": "artifacts/ocr_baseline/test/fpym0047/page_001.tsv",
+      "page_width": 2509,
+      "page_height": 3233,
+      "preprocess": {
+        "mode": "original",
+        "orig_width": 2509,
+        "orig_height": 3233,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "deskew_angle_deg": 0.0
+      },
+      "lang": "eng",
+      "psm": 3,
+      "oem": 3,
+      "elapsed_seconds": 2.372,
+      "error": null,
+      "page": 1
+    }
+  ],
+  "saved_at_utc": "2026-12-23T06:36:54.154763+00:00"
+}

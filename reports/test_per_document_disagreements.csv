@@ -1,0 +1,503 @@
+document_id,field,page_gt,page_pred,gt_value,gt_status,pred_value,iou,error_category,evidence_text,pred_bbox,gt_bbox_scaled
+ffcy0002,invoice_number,1,2,17795,annotated,MI108,0.0,wrong_nearby_candidate,"PACKAGES, CORRESPONDENCE AND INVOICES. | MI108 7 4","[1188.0, 229.0, 1357.0, 265.0]","[1231.0, 263.0, 1323.0, 306.0]"
+ffcy0002,purchase_order_number,1,2,M10874-M-193,annotated,1100,0.0,wrong_nearby_candidate,"P.O. CHESTER, BOX 1100 VIRGINIA 23831-8100","[216.0, 269.0, 252.0, 283.0]","[1238.0, 444.0, 1435.0, 483.0]"
+ffcy0002,invoice_date,1,,12/16/88,annotated,,,missing_candidate,,,"[1233.0, 316.0, 1366.0, 363.0]"
+ffcy0002,amount_due,1,1,"$15,726.56",annotated,15726.56,0.3485,wrong_bbox,"TOTAL. DUE _ . $15,726.56","[1337.0, 1303.0, 1481.0, 1327.0]","[1321.0, 1287.0, 1495.0, 1344.0]"
+ffcy0002,total_amount,,1,,unannotated_in_inv_cdip,15726.56,,unknown_unannotated_gt,"TOTAL. DUE _ . $15,726.56","[1337.0, 1303.0, 1481.0, 1327.0]",
+ffpm0094,invoice_date,,1,,unannotated_in_inv_cdip,1999-10-17,,unknown_unannotated_gt,"Sunday, October 17, 1999","[800.0, 510.0, 980.0, 533.0]",
+ffpm0094,amount_due,,1,,unannotated_in_inv_cdip,600.00,,unknown_unannotated_gt,$600.00,"[1082.0, 1143.0, 1185.0, 1169.0]",
+ffpm0094,total_amount,1,1,"$1,533.54",annotated,1533.54,0.471,wrong_bbox,"GRAND TOTAL $1,533.54","[1400.0, 1745.0, 1525.0, 1771.0]","[1396.0, 1735.0, 1534.0, 1785.0]"
+ffpm0094,total_tax,,1,,unannotated_in_inv_cdip,3.94,,unknown_unannotated_gt,MISCELLANEOUS SALES TAX $3.94,"[1454.0, 1633.0, 1524.0, 1658.0]",
+fhfy0085,invoice_number,1,1,9900001-IN,annotated,9900002-1N,0.4523,ocr_char_error,INVOICE INVOICE DATE: NUMBER: 9900002-1N,"[1118.0, 597.0, 1280.0, 651.0]","[1112.0, 590.0, 1288.0, 626.0]"
+fhfy0085,purchase_order_number,,1,,unannotated_in_inv_cdip,11-PMNY,,unknown_unannotated_gt,9th Floor CUSTOMER NO: 11-PMNY,"[1118.0, 723.0, 1229.0, 743.0]",
+fhfy0085,invoice_date,1,,01/08/99,annotated,,,missing_candidate,,,"[1108.0, 619.0, 1268.0, 661.0]"
+fhfy0085,amount_due,,1,,unannotated_in_inv_cdip,75000.00,,unknown_unannotated_gt,"75,000.00","[1099.0, 1034.0, 1243.0, 1059.0]",
+fhfy0085,total_amount,1,1,"75,000.00",annotated,900.00,0.2597,wrong_nearby_candidate,INVOICE TOTAL =—757 900.00,"[1143.0, 1849.0, 1236.0, 1870.0]","[1079.0, 1832.0, 1239.0, 1879.0]"
+fhfy0085,total_tax,1,1,.00,annotated,900.00,0.0,wrong_field_selected,SALES TAX: 9 | =—757 900.00,"[1143.0, 1849.0, 1236.0, 1870.0]","[1183.0, 1755.0, 1252.0, 1786.0]"
+fhhh0144,invoice_number,1,1,#808448,annotated,808448,0.3745,wrong_bbox,Invoice #808448,"[845.0, 497.0, 948.0, 517.0]","[839.0, 486.0, 964.0, 530.0]"
+fhhh0144,invoice_date,1,1,"August 10, 1984",annotated,1984-08-20,0.0,wrong_nearby_candidate,"August 20, 1984","[887.0, 289.0, 1108.0, 315.0]","[720.0, 222.0, 947.0, 261.0]"
+fhhh0144,amount_due,,1,,unannotated_in_inv_cdip,1250.00,,unknown_unannotated_gt,"Please pay this amount $1,250.00","[1311.0, 1729.0, 1441.0, 1752.0]",
+fhhh0144,total_amount,1,1,"$1,250.00",annotated,1250.00,0.0,wrong_bbox,"amount $1,250.00","[1311.0, 1729.0, 1441.0, 1752.0]","[1272.0, 809.0, 1420.0, 855.0]"
+fjmp0115,invoice_number,1,1,0-903-7,annotated,0-903-7,0.4124,wrong_bbox,"_ Invoice No, 0-903-7","[1135.0, 857.0, 1248.0, 880.0]","[1120.0, 848.0, 1257.0, 894.0]"
+fjmp0115,purchase_order_number,1,2,#056B,annotated,056B,0.0,wrong_page,P.O. #056B,"[1309.0, 411.0, 1393.0, 435.0]","[1011.0, 876.8, 1105.0, 926.8]"
+fjmp0115,invoice_date,1,,"October 8, 1986",annotated,,,missing_candidate,,,"[918.0, 472.0, 1190.0, 528.0]"
+fjmp0115,amount_due,,1,,unannotated_in_inv_cdip,1430.66,,unknown_unannotated_gt,"1,430.66","[1310.0, 1564.0, 1441.0, 1591.0]",
+fmjb0108,invoice_date,1,1,04/20/90,annotated,1990-04-20,0.453,wrong_bbox,ATTN: DR. THOMAS VOLLMUTH INVOICE DATE: 04/20/90,"[1375.0, 337.0, 1519.0, 357.0]","[1370.0, 327.0, 1533.0, 366.0]"
+fmjb0108,amount_due,,3,,unannotated_in_inv_cdip,3722,,unknown_unannotated_gt,"TOTAL AMOUNT DUE $3,722 27","[1381.0, 1513.0, 1545.0, 1536.0]",
+fmjb0108,total_amount,1,3,"$3,722.27",annotated,3722,0.0,multipage_aggregation_error,"TOTAL AMOUNT DUE $3,722 27","[1381.0, 1513.0, 1545.0, 1536.0]","[1383.0, 1427.1, 1566.0, 1471.0]"
+fmly0054,invoice_number,1,1,28895,annotated,28895,0.4216,wrong_bbox,Client P.O. No. Invoice No. 28895,"[1058.0, 600.0, 1146.0, 622.0]","[1054.0, 592.0, 1166.0, 633.0]"
+fmly0054,purchase_order_number,,1,,unannotated_in_inv_cdip,28895,,unknown_unannotated_gt,Client P.O. No. Invoice No. 28895,"[1058.0, 600.0, 1146.0, 622.0]",
+fmly0054,amount_due,1,1,"$12,600.00",annotated,12600.00,0.4796,wrong_bbox,"Vendors Gt 1184 Total Due This Invoice $12,600.00","[1177.0, 1265.0, 1342.0, 1290.0]","[1176.0, 1252.0, 1359.0, 1299.0]"
+fmly0054,total_amount,,1,,unannotated_in_inv_cdip,12600.00,,unknown_unannotated_gt,"Vendors Gt 1184 Total Due This Invoice $12,600.00","[1177.0, 1265.0, 1342.0, 1290.0]",
+fmnp0115,amount_due,,1,,unannotated_in_inv_cdip,182500.00,,unknown_unannotated_gt,"ccneeeeeeeees ..$ 182,500.00","[1021.0, 1169.0, 1184.0, 1205.0]",
+fmnp0115,total_amount,,1,,unannotated_in_inv_cdip,182500.00,,unknown_unannotated_gt,"ccneeeeeeeees ..$ 182,500.00","[1021.0, 1169.0, 1184.0, 1205.0]",
+fpym0047,invoice_number,1,1,951695,annotated,000024060000,0.0,wrong_nearby_candidate,NEW PROVIDENCE DUPLICATE INVOICE H : 000024060000,"[1917.0, 69.0, 2193.0, 94.0]","[1969.0, 153.0, 2143.0, 194.0]"
+fpym0047,amount_due,,1,,unannotated_in_inv_cdip,279.95,,unknown_unannotated_gt,7 2 279.95 :,"[2146.0, 1565.0, 2288.0, 1622.0]",
+fpym0047,total_amount,1,1,316.77,annotated,316.77,0.0,wrong_bbox,- TOTAL CHARGES 316.77,"[2147.0, 1771.0, 2280.0, 1798.0]","[2139.0, 1875.0, 2295.0, 1946.0]"
+fqcm0034,invoice_number,1,1,088916007,annotated,088916007,0.4674,wrong_bbox,Invoice 088916007,"[1569.0, 448.0, 1778.0, 477.0]","[1570.0, 426.0, 1792.0, 484.0]"
+fqcm0034,purchase_order_number,1,1,NONE,annotated,43260,0.0,wrong_nearby_candidate,"Purchase Order NONE | Columbus, Ohio 43260","[780.0, 303.0, 896.0, 333.0]","[1557.0, 236.0, 1679.0, 297.0]"
+fqcm0034,invoice_date,1,1,28-Aug-89,annotated,1989-08-28,0.4877,wrong_bbox,Date 28-Aug-89,"[1569.0, 731.0, 1779.0, 764.0]","[1557.0, 723.0, 1802.0, 781.0]"
+fqcm0034,total_amount,1,,10.00T,annotated,,,missing_candidate,,,"[2024.0, 1407.0, 2202.0, 1484.0]"
+frkk0024,invoice_number,1,1,03949,annotated,03949,0.3545,wrong_bbox,ATTN: KAREN MARRYSHOW INVOICE NO: 03949,"[1325.0, 435.0, 1392.0, 455.0]","[1319.0, 422.0, 1403.0, 467.0]"
+frkk0024,amount_due,1,1,"$7,990.00",annotated,7990.00,0.0,wrong_bbox,"7,990.00","[1285.0, 871.0, 1382.0, 895.0]","[1231.0, 1798.0, 1377.0, 1843.0]"
+fspb0030,invoice_number,1,4,329S1,annotated,32135,0.0,ocr_char_error,Invoice No. 32135,"[1928.0, 101.0, 2104.0, 148.0]","[1875.2, 80.0, 2091.5, 157.1]"
+fspb0030,invoice_date,1,3,"Novemer 28, 1983",annotated,1983-10-31,0.0,wrong_nearby_candidate,"Date: October 31, 1983","[1691.0, 502.0, 2071.0, 539.0]","[1666.3, 459.6, 2069.7, 524.5]"
+fspb0030,amount_due,1,3,565.31,annotated,432.19,0.0,multipage_aggregation_error,p4. TOTAL DUE $432.19,"[2091.0, 2504.0, 2254.0, 2543.0]","[2027.8, 2454.7, 2188.5, 2519.7]"
+fspb0030,total_amount,,3,,unannotated_in_inv_cdip,432.19,,unknown_unannotated_gt,p4. TOTAL DUE $432.19,"[2091.0, 2504.0, 2254.0, 2543.0]",
+fspb0030,total_tax,1,1,21.08,annotated,21.08,0.391,wrong_bbox,2 YS /) 302 ~SLOS C Gove-roras SALES TAX 351.30 21.08,"[2070.0, 2253.0, 2187.0, 2283.0]","[2060.0, 2238.0, 2192.0, 2306.0]"
+fsyl0189,invoice_date,1,2,12/12/2002,annotated,2002-12-12,0.0,wrong_page,Invoice Date | 12/12/2002,"[821.0, 184.0, 941.0, 206.0]","[822.1, 225.9, 975.6, 267.7]"
+fsyl0189,amount_due,,2,,unannotated_in_inv_cdip,45715.00,,unknown_unannotated_gt,45715.00,"[1380.0, 1692.0, 1476.0, 1709.0]",
+fsyl0189,total_amount,1,2,45715.00,annotated,45715.00,0.0,wrong_page,-t- INVOICE TOTAL -*- Yniked States Dojlar 45715.00,"[1375.0, 1797.0, 1472.0, 1815.0]","[1366.8, 1516.9, 1473.8, 1559.7]"
+ftkk0067,invoice_number,1,1,TRA-120939,annotated,120939,0.569,ocr_char_error,Invoice #: TRA-~120939,"[454.0, 768.0, 637.0, 789.0]","[455.0, 759.0, 641.0, 795.0]"
+ftkk0067,amount_due,,1,,unannotated_in_inv_cdip,475.00,,unknown_unannotated_gt,$ 475.00,"[1261.0, 1013.0, 1409.0, 1042.0]",
+fxnb0017,invoice_number,1,1,PM1002,annotated,PM102,0.0,wrong_nearby_candidate,Invoice | Ordes# |PM102,"[1066.0, 389.0, 1145.0, 409.0]","[1296.0, 381.0, 1398.0, 415.0]"
+fxnb0017,invoice_date,1,1,8/21/97,annotated,1997-08-21,0.4458,wrong_bbox,Date 8/21/97,"[1305.0, 433.0, 1388.0, 453.0]","[1300.0, 427.0, 1398.0, 465.0]"
+fxnb0017,amount_due,,1,,unannotated_in_inv_cdip,2035.00,,unknown_unannotated_gt,Total 2035.00,"[1245.0, 1373.0, 1334.0, 1393.0]",
+fxnb0017,total_amount,1,1,2035.00,annotated,2035.00,0.4847,wrong_bbox,Total 2035.00,"[1245.0, 1373.0, 1334.0, 1393.0]","[1241.0, 1367.0, 1343.0, 1403.0]"
+fydc0210,invoice_number,1,1,84/11,annotated,BA/11,0.5415,ocr_char_error,"British-American Tobacco Co. Ltd., NUMBER > BA/11","[1221.0, 721.0, 1294.0, 748.0]","[1215.0, 713.0, 1306.0, 753.0]"
+fydc0210,purchase_order_number,1,1,RDL/05333/A,annotated,ROL/05333/A,0.4686,ocr_char_error,ORDER NO. : ROL/05333/A,"[1222.0, 847.0, 1391.0, 875.0]","[1212.0, 828.0, 1399.0, 882.0]"
+fydc0210,amount_due,,1,,unannotated_in_inv_cdip,112.14,,unknown_unannotated_gt,112.14,"[1415.0, 1666.0, 1506.0, 1691.0]",
+fydc0210,total_amount,1,1,859.76,annotated,859.76,0.4048,wrong_bbox,A TOTAL 859.76,"[1090.0, 1824.0, 1180.0, 1848.0]","[1079.0, 1811.0, 1195.0, 1857.0]"
+fydc0210,total_tax,,1,,unannotated_in_inv_cdip,112.14,,unknown_unannotated_gt,dl VAT 112.14,"[1090.0, 1728.0, 1180.0, 1753.0]",
+fzdw0051,invoice_number,1,1,72010,annotated,72010,0.4045,wrong_bbox,Invoice No: 72010,"[1855.0, 483.0, 1989.0, 515.0]","[1840.0, 468.0, 2011.0, 530.0]"
+fzdw0051,purchase_order_number,1,1,88015/1312-5201,annotated,83a15/IS,0.6381,wrong_nearby_candidate,P.O. Number: 83a15/IS\2- Sz!,"[1829.0, 610.0, 2100.0, 672.0]","[1824.0, 614.0, 2230.0, 672.0]"
+fzdw0051,amount_due,,1,,unannotated_in_inv_cdip,3154.00,,unknown_unannotated_gt,AMT DUE 3154.00,"[2150.0, 1813.0, 2341.0, 1846.0]",
+fzdw0051,total_amount,1,1,3154.00,annotated,3154.00,0.4995,wrong_bbox,TOTAL INVOICE 3154.00,"[2148.0, 1670.0, 2339.0, 1704.0]","[2146.0, 1655.0, 2346.0, 1720.0]"
+fzkj0025,invoice_number,1,1,100014,annotated,100014,0.4994,wrong_bbox,Invoice No. 100014,"[244.0, 368.0, 348.0, 392.0]","[241.0, 358.0, 360.0, 400.0]"
+fzkj0025,amount_due,,1,,unannotated_in_inv_cdip,186.00,,unknown_unannotated_gt,$186.00,"[1135.0, 1846.0, 1263.0, 1869.0]",
+fzng0129,invoice_number,1,2,1414-9,annotated,1414-9,0.0,wrong_page,Invoice No.: 1414-9,"[524.0, 1016.0, 623.0, 1043.0]","[524.0, 1020.6, 628.0, 1058.6]"
+fzng0129,purchase_order_number,1,,#166C,annotated,,,missing_candidate,,,"[615.0, 949.0, 710.0, 987.0]"
+fzng0129,invoice_date,1,1,"September 24, 1982",annotated,1982-09-24,0.4795,wrong_bbox,"September 24, 1982","[255.0, 586.0, 552.0, 617.0]","[248.0, 571.0, 568.0, 631.0]"
+fzng0129,amount_due,,1,,unannotated_in_inv_cdip,1610.00,,unknown_unannotated_gt,"$1,610.00 “AMOUNT Dept. tect 454 4M if","[1155.0, 1183.0, 1301.0, 1214.0]",
+fzng0129,total_amount,1,1,"$1,610.00",annotated,1610.00,0.4222,wrong_bbox,"$1,610.00 “AMOUNT Dept. tect 454 4M if","[1155.0, 1183.0, 1301.0, 1214.0]","[1153.0, 1167.0, 1304.0, 1238.0]"
+gfnk0010,invoice_number,,1,,unannotated_in_inv_cdip,21688,,unknown_unannotated_gt,INVOICE | P.0. Box 21688,"[571.0, 816.0, 645.0, 837.0]",
+gfnk0010,purchase_order_number,1,1,354B,annotated,3548,0.4133,ocr_char_error,~ Project 642-163 Purchase Arde: (3548 } Ending ———____,"[801.0, 1047.0, 880.0, 1072.0]","[819.0, 1037.0, 891.0, 1082.0]"
+gfnk0010,total_amount,1,,"2,050.00",annotated,,,missing_candidate,,,"[1391.0, 1210.0, 1531.0, 1255.0]"
+ggmb0036,invoice_number,1,1,CLE897,annotated,CLES97,0.3851,ocr_char_error,INVOICE NUMBER: CLES97,"[542.0, 539.0, 647.0, 559.0]","[529.0, 524.0, 662.0, 565.0]"
+ggmb0036,invoice_date,1,1,09/15/95,annotated,1995-09-15,0.4985,wrong_bbox,INVOICE NUMBER: CLES97 ' INVOICE DATE: 09/15/95,"[1091.0, 538.0, 1230.0, 558.0]","[1079.0, 529.0, 1248.0, 562.0]"
+ggmb0036,amount_due,,1,,unannotated_in_inv_cdip,6750.00,,unknown_unannotated_gt,"6750.00 = % 750,00 ae","[883.0, 1132.0, 1021.0, 1168.0]",
+ggmb0036,total_amount,1,1,750.00,annotated,6750.00,0.0,ocr_char_error,"6750.00 = % 750,00 ae","[883.0, 1132.0, 1021.0, 1168.0]","[1210.0, 1248.0, 1329.0, 1289.0]"
+ghwm0010,invoice_number,1,1,0001021271,annotated,0001021271,0.4762,wrong_bbox,INVOICE#: 0001021271,"[1304.0, 170.0, 1456.0, 188.0]","[1301.0, 161.0, 1470.0, 195.0]"
+ghwm0010,invoice_date,,1,,unannotated_in_inv_cdip,2000-03-13,,unknown_unannotated_gt,IND. DATE | ¥ 03/13/2000,"[129.0, 835.0, 258.0, 850.0]",
+ghwm0010,total_amount,1,,"$7,308.00",annotated,,,missing_candidate,,,"[1366.0, 843.0, 1497.0, 877.0]"
+glfm0045,amount_due,1,1,230.00,annotated,230.00,0.4233,wrong_bbox,230.00,"[2161.0, 2795.0, 2331.0, 2832.0]","[2149.0, 2782.0, 2342.0, 2859.0]"
+glfm0045,total_amount,,1,,unannotated_in_inv_cdip,230.00,,unknown_unannotated_gt,230.00,"[2161.0, 2795.0, 2331.0, 2832.0]",
+glfm0045,total_tax,1,1,0.00,annotated,0.00,0.4011,wrong_bbox,0.00,"[2226.0, 2647.0, 2332.0, 2683.0]","[2207.0, 2637.0, 2349.0, 2704.0]"
+glyg0129,invoice_number,1,1,1550-1,annotated,1550-1,0.4858,wrong_bbox,Invoice #: 1550-1,"[460.0, 887.0, 554.0, 913.0]","[456.0, 880.0, 573.0, 923.0]"
+glyg0129,purchase_order_number,1,1,354C,annotated,354C,0.3002,wrong_bbox,REFERENCE: Purchase Order No. 354C,"[783.0, 820.0, 847.0, 850.0]","[768.0, 803.0, 891.0, 855.0]"
+glyg0129,amount_due,,1,,unannotated_in_inv_cdip,7650.00,,unknown_unannotated_gt,"$7,650.00","[1121.0, 1122.0, 1272.0, 1154.0]",
+glyg0129,total_amount,,1,,unannotated_in_inv_cdip,7650.00,,unknown_unannotated_gt,"$7,650.00","[1121.0, 1122.0, 1272.0, 1154.0]",
+gmdy0036,invoice_number,1,2,136566,annotated,136566,0.0,wrong_page,Invoice Number 136566,"[1393.0, 202.0, 1501.0, 222.0]","[1307.0, 340.0, 1437.0, 377.0]"
+gmdy0036,amount_due,1,1,$92.00,annotated,92.00,0.4674,wrong_bbox,Total Balance Due Upon Receipt $92.00,"[1224.0, 913.0, 1330.0, 939.0]","[1212.0, 904.0, 1346.0, 948.0]"
+gmdy0036,total_amount,,1,,unannotated_in_inv_cdip,92.00,,unknown_unannotated_gt,Total Balance Due Upon Receipt $92.00,"[1224.0, 913.0, 1330.0, 939.0]",
+gmfh0118,invoice_number,1,1,330528,annotated,330528,0.4231,wrong_bbox,INVOICE NO. | CONTRACTIP.C. # |! | 04/12/93) 330528) I0,"[1194.0, 649.0, 1303.0, 669.0]","[1191.0, 637.0, 1303.0, 683.0]"
+gmfh0118,purchase_order_number,1,,10,annotated,,,missing_candidate,,,"[1319.0, 639.0, 1379.0, 679.0]"
+gmfh0118,amount_due,,1,,unannotated_in_inv_cdip,29851.75,,unknown_unannotated_gt,29851.75,"[1312.0, 1609.0, 1456.0, 1630.0]",
+gmfh0118,total_amount,1,1,"2,851.75",annotated,29851.75,0.4667,ocr_char_error,29851.75,"[1312.0, 1609.0, 1456.0, 1630.0]","[1299.0, 1599.0, 1461.0, 1639.0]"
+gnfb0105,invoice_number,1,1,00444,annotated,00444,0.45,wrong_bbox,INVOICE NO. 00444,"[1246.0, 598.0, 1327.0, 613.0]","[1243.0, 595.0, 1333.0, 625.0]"
+gnfb0105,purchase_order_number,,1,,unannotated_in_inv_cdip,4674,,unknown_unannotated_gt,P.O. EOX 4674,"[1345.0, 1189.0, 1397.0, 1202.0]",
+gnfb0105,invoice_date,1,1,6-16-88,annotated,1988-06-16,0.4127,wrong_bbox,LORILLARD COMPANY DATE 6-16-88,"[1261.0, 626.0, 1377.0, 641.0]","[1253.0, 620.0, 1389.0, 651.0]"
+gnfb0105,due_date,1,1,7-04-88,annotated,07/04/1988,0.3741,wrong_bbox,ENE PARK AVENUE 17TH FL TERMS NET: DUE 7-04-88,"[1261.0, 654.0, 1378.0, 670.0]","[1248.0, 642.0, 1387.0, 678.0]"
+gnfb0105,amount_due,,1,,unannotated_in_inv_cdip,2040.30,,unknown_unannotated_gt,14+2040.30,"[1468.0, 849.0, 1618.0, 865.0]",
+gnfb0105,total_amount,,1,,unannotated_in_inv_cdip,2040.30,,unknown_unannotated_gt,14+2040.30,"[1468.0, 849.0, 1618.0, 865.0]",
+gnjh0042,invoice_number,1,1,H4625600,annotated,H4625600,0.3753,wrong_bbox,INVOICE NUMBER | H4625600,"[1691.0, 188.0, 1875.0, 216.0]","[1684.0, 171.0, 1892.0, 237.0]"
+gnjh0042,invoice_date,1,1,5/29/91,annotated,1991-05-29,0.3995,wrong_bbox,INVOICE DATE YOUR RECORDS CUSTOHER nl TOTAL AIRBILLS | 5/29/91,"[264.0, 187.0, 424.0, 215.0]","[251.0, 171.0, 429.0, 234.0]"
+gnjh0042,due_date,1,,6/13/91,annotated,,,missing_candidate,,,"[2017.0, 167.0, 2217.0, 234.0]"
+gnjh0042,amount_due,,1,,unannotated_in_inv_cdip,22.25,,unknown_unannotated_gt,C8 a $22.25 WA,"[2114.0, 1232.0, 2228.0, 1258.0]",
+gnjh0042,total_amount,1,1,$22.25,annotated,22.25,0.3545,wrong_bbox,TOTAL C8 a $22.25 WA,"[2114.0, 1232.0, 2228.0, 1258.0]","[2095.0, 1219.0, 2247.0, 1274.0]"
+grdb0022,invoice_number,1,1,2131652,annotated,2131652,0.0,wrong_bbox,INVOICE NO.: 2131652 = involceNo: 2131652,"[984.0, 755.0, 1111.0, 776.0]","[1357.0, 758.0, 1496.0, 791.0]"
+grdb0022,invoice_date,1,1,02/01/91,annotated,02/01/1991,0.0,wrong_bbox,DATE: 02/01/91 pate: O2/0 1/91,"[984.0, 725.0, 1129.0, 746.0]","[1348.0, 722.0, 1517.0, 755.0]"
+grdb0022,due_date,1,1,03/03/91,annotated,1951-03-03,0.4315,wrong_nearby_candidate,NET DUE | 03/03/51,"[782.0, 1942.0, 927.0, 1964.0]","[777.0, 1929.0, 931.0, 1977.0]"
+grdb0022,amount_due,1,1,"12,070.10",annotated,12070.10,0.4102,wrong_bbox,"PAY THIS AMGUNT 12%070.10 NET DUE 12,070.10","[1401.0, 1912.0, 1563.0, 1934.0]","[1393.0, 1898.0, 1574.0, 1946.0]"
+grdb0022,total_amount,,1,,unannotated_in_inv_cdip,12070.10,,unknown_unannotated_gt,"PAY THIS AMGUNT 12%070.10 NET DUE 12,070.10","[1401.0, 1912.0, 1563.0, 1934.0]",
+gspv0105,invoice_number,1,,00885,annotated,,,missing_candidate,,,"[1295.0, 384.0, 1384.0, 412.0]"
+gspv0105,invoice_date,1,3,12-10-92,annotated,12/10/1992,0.0,wrong_page,12-10-92,"[1309.0, 419.0, 1433.0, 438.0]","[1291.0, 412.6, 1431.0, 436.6]"
+gspv0105,due_date,1,,12-28-92,annotated,,,missing_candidate,,,"[1291.0, 438.0, 1429.0, 472.0]"
+gspv0105,amount_due,,3,,unannotated_in_inv_cdip,87.13,,unknown_unannotated_gt,$-O87.13CE,"[1527.0, 753.0, 1678.0, 772.0]",
+gspv0105,total_amount,,3,,unannotated_in_inv_cdip,87.13,,unknown_unannotated_gt,$-O87.13CE,"[1527.0, 753.0, 1678.0, 772.0]",
+gxgm0045,invoice_number,1,1,81966,annotated,91966,0.5592,wrong_nearby_candidate,InvoiceNo: 91966,"[1834.0, 438.0, 1972.0, 469.0]","[1828.0, 430.0, 1981.0, 480.0]"
+gxgm0045,purchase_order_number,,1,,unannotated_in_inv_cdip,81966,,unknown_unannotated_gt,__ P.O. Number: | JobNumber: 81966,"[1838.0, 673.0, 1975.0, 706.0]",
+gxgm0045,invoice_date,1,,06/21/91,annotated,,,missing_candidate,,,"[1795.0, 473.0, 2038.0, 526.0]"
+gxgm0045,amount_due,1,,12775.00,annotated,,,missing_candidate,,,"[2088.0, 1455.0, 2331.0, 1533.0]"
+hhcl0146,invoice_number,1,2,19104106IA,annotated,191041,0.0,multipage_aggregation_error,Invoice 191041 “» 10/31/96,"[1058.0, 94.0, 1117.0, 109.0]","[1303.0, 313.0, 1462.0, 347.0]"
+hhcl0146,invoice_date,1,1,10/31/96,annotated,1996-10-31,0.4292,wrong_bbox,invoice Date | 10/31/96,"[1519.0, 319.0, 1627.0, 335.0]","[1516.0, 310.0, 1638.0, 343.0]"
+hhcl0146,amount_due,1,1,96.18,annotated,96.18,0.3309,wrong_bbox,Balance Due) | 96.18,"[730.0, 1375.0, 791.0, 1390.0]","[718.0, 1365.0, 797.0, 1400.0]"
+hhcl0146,total_amount,,2,,unannotated_in_inv_cdip,96.18,,unknown_unannotated_gt,Total Invoice: 96.18,"[1390.0, 596.0, 1438.0, 612.0]",
+hhcl0146,total_tax,,2,,unannotated_in_inv_cdip,96.18,,unknown_unannotated_gt,Tax: | 96.18,"[1390.0, 596.0, 1438.0, 612.0]",
+hjbl0010,invoice_number,1,1,2189117,annotated,2189117,0.4464,wrong_bbox,SOLD TO: LORILLARD RESEARCH CENTER INVOICE NUMBER: 2189117,"[1261.0, 443.0, 1386.0, 463.0]","[1249.0, 437.0, 1409.0, 472.0]"
+hjbl0010,amount_due,1,1,"$5,000.00",annotated,5000.00,0.0,wrong_bbox,"5,000.00","[1299.0, 982.0, 1442.0, 1006.0]","[1276.0, 1512.0, 1451.0, 1557.0]"
+hjbl0010,total_amount,,1,,unannotated_in_inv_cdip,5000,,unknown_unannotated_gt,"TOTAL AMOUNT DUE | ¢ $5,000. oo","[1284.0, 1524.0, 1404.0, 1545.0]",
+hjfp0094,invoice_number,1,1,PR01-005651,annotated,PRO1-005651,0.3643,ocr_char_error,INVOICE PRO1-005651,"[1244.0, 362.0, 1380.0, 377.0]","[1236.0, 350.0, 1396.0, 385.0]"
+hjfp0094,amount_due,,1,,unannotated_in_inv_cdip,31000.00,,unknown_unannotated_gt,"PLEASE PAY THIS AMOUNT 31,000.00","[885.0, 841.0, 996.0, 858.0]",
+hjfp0094,total_amount,1,1,"31,000.00",annotated,31000.00,0.0,wrong_bbox,"PLEASE PAY THIS AMOUNT 31,000.00","[885.0, 841.0, 996.0, 858.0]","[1251.0, 785.0, 1394.0, 815.0]"
+hjpv0105,invoice_number,1,1,77885,annotated,77885,0.37,wrong_bbox,INVOICE NO | 77885,"[1466.0, 418.0, 1563.0, 442.0]","[1453.0, 405.0, 1574.0, 457.0]"
+hjpv0105,amount_due,1,1,25347.00,annotated,9920.00,0.0,repeated_amount_ambiguity,9920.00,"[1122.0, 894.0, 1259.0, 919.0]","[1096.0, 1055.0, 1268.0, 1098.0]"
+hjpv0105,total_amount,1,1,29820.00,annotated,9920.00,0.0,wrong_nearby_candidate,9920.00,"[1122.0, 894.0, 1259.0, 919.0]","[1096.0, 988.0, 1268.0, 1027.0]"
+hmfk0009,invoice_number,,1,,unannotated_in_inv_cdip,2315,,unknown_unannotated_gt,INVOICE # | 2/26/98 | [2315 |,"[1244.0, 361.0, 1328.0, 402.0]",
+hmfk0009,amount_due,,1,,unannotated_in_inv_cdip,200.00,,unknown_unannotated_gt,$200.00,"[489.0, 1191.0, 588.0, 1220.0]",
+hmfk0009,total_amount,1,1,$200.00,annotated,200.00,0.4834,wrong_bbox,TOTAL $200.00 ! oe,"[486.0, 1358.0, 587.0, 1386.0]","[481.0, 1349.0, 598.0, 1399.0]"
+hmxd0060,invoice_number,1,1,#4681,annotated,4681,0.3319,wrong_bbox,To: GCl ‘INVOICE # 4681,"[1370.0, 867.0, 1439.0, 893.0]","[1339.0, 860.0, 1454.0, 907.0]"
+hmxd0060,amount_due,1,1,"99,825.50",annotated,99825.50,0.4079,wrong_bbox,"TOTAL DUE $ 99,825.50","[1245.0, 1559.0, 1442.0, 1590.0]","[1286.0, 1542.0, 1454.0, 1605.0]"
+hmxd0060,total_amount,,1,,unannotated_in_inv_cdip,99825.50,,unknown_unannotated_gt,"TOTAL DUE $ 99,825.50","[1245.0, 1559.0, 1442.0, 1590.0]",
+hpnj0035,invoice_number,1,1,3807,annotated,7/25/8,0.0,wrong_nearby_candidate,INVOICE DATE: 7/25/8 4,"[1176.0, 295.0, 1289.0, 343.0]","[1171.0, 241.0, 1268.0, 278.0]"
+hpnj0035,invoice_date,1,1,7/25/84,annotated,1984-02-02,0.0,wrong_nearby_candidate,Date: 2/2/84,"[333.0, 699.0, 442.0, 733.0]","[1171.0, 311.0, 1333.0, 353.0]"
+hpnj0035,amount_due,,1,,unannotated_in_inv_cdip,454.50,,unknown_unannotated_gt,$ 454.50,"[1344.0, 1372.0, 1504.0, 1398.0]",
+hpnj0035,total_amount,1,1,656.77,annotated,656.77,0.4167,wrong_bbox,05 Total: 656.77,"[1398.0, 1642.0, 1503.0, 1664.0]","[1386.0, 1641.0, 1518.0, 1683.0]"
+hpnj0035,total_tax,1,1,27.27,annotated,27.27,0.4095,wrong_bbox,Ol Tax: $ 27.27,"[1342.0, 1609.0, 1503.0, 1635.0]","[1406.0, 1596.0, 1513.0, 1638.0]"
+hppv0002,invoice_number,1,1,A/R C0003317,annotated,C0003317,0.1806,ocr_char_error,"Dd. 2 “liti"" SWALLOW LINES ade 4 Invoice pate FEBRUARY No. A/R C0003317 14, 1994","[1368.0, 58.0, 1490.0, 77.0]","[1293.0, 34.0, 1500.0, 96.0]"
+hppv0002,purchase_order_number,,1,,unannotated_in_inv_cdip,7294,,unknown_unannotated_gt,CUSTOMER: . = 7294,"[1291.0, 248.0, 1350.0, 268.0]",
+hppv0002,invoice_date,1,,"FEBRUARY 14, 1994",annotated,,,missing_candidate,,,"[1222.0, 105.0, 1517.0, 150.0]"
+hppv0002,amount_due,1,1,1200.00,annotated,1200.00,0.4298,wrong_bbox,BALANCE DUE....PLEASE REMIT. 1200.00,"[1341.0, 992.0, 1446.0, 1013.0]","[1341.0, 979.0, 1455.0, 1024.0]"
+hppv0002,total_amount,,1,,unannotated_in_inv_cdip,1200.00,,unknown_unannotated_gt,1200.00,"[1341.0, 929.0, 1446.0, 949.0]",
+hsxf0026,invoice_number,1,1,9304002107,annotated,21263-0422,0.0,wrong_nearby_candidate,"1 COPY OF INVOICE WITH PAYMENT T@xtiuore, MD. 21263-0422","[1418.0, 1402.0, 1537.0, 1426.0]","[1362.0, 280.0, 1538.0, 315.0]"
+hsxf0026,invoice_date,1,,03-22-93,annotated,,,missing_candidate,,,"[1189.0, 278.0, 1316.0, 319.0]"
+hsxf0026,amount_due,,1,,unannotated_in_inv_cdip,2686.58,,unknown_unannotated_gt,"2,686.58","[1443.0, 1211.0, 1566.0, 1234.0]",
+hsxf0026,total_amount,1,1,"2,686.50",annotated,283.52,0.0,repeated_amount_ambiguity,"LESS YOUR 15% AGENCY COMMISSION (ON SPACE.TL): 402.98 * NET TOTAL: 7, 283.52","[1472.0, 1254.0, 1566.0, 1293.0]","[1438.0, 1200.0, 1594.0, 1232.0]"
+htkp0045,invoice_date,1,,"May 23, 1985",annotated,,,missing_candidate,,,"[1311.0, 1026.0, 1561.0, 1059.0]"
+htkp0045,amount_due,,1,,unannotated_in_inv_cdip,425.90,,unknown_unannotated_gt,425.90,"[1544.0, 2032.0, 1650.0, 2055.0]",
+htkp0045,total_amount,1,1,425.90,annotated,425.90,0.4646,wrong_bbox,425.90,"[1544.0, 2032.0, 1650.0, 2055.0]","[1531.0, 2020.0, 1659.0, 2061.0]"
+hzdg0147,invoice_number,1,1,No.23782,annotated,11123561509,0.0,wrong_nearby_candidate,"Less: Previous Invoices ""11123561509","[799.0, 755.0, 985.0, 784.0]","[1273.0, 37.0, 1492.0, 109.0]"
+hzdg0147,invoice_date,1,1,"Jan. 12, 1972",annotated,1972-01-12,0.4457,wrong_bbox,"INVOICE . + Date: Jan. 12, 1972","[1268.0, 131.0, 1460.0, 157.0]","[1261.0, 118.0, 1485.0, 168.0]"
+hzdg0147,amount_due,,1,,unannotated_in_inv_cdip,6040.60,,unknown_unannotated_gt,"| $6,040.60","[823.0, 800.0, 985.0, 841.0]",
+hzdg0147,total_amount,1,1,"$6,040.60",annotated,6040.60,0.0,wrong_bbox,"| $6,040.60","[823.0, 800.0, 985.0, 841.0]","[1264.0, 792.0, 1428.0, 844.0]"
+hzpn0004,invoice_number,1,1,CBH 96-01,annotated,96-01,0.2614,ocr_char_error,Invoice Number: CBH 96-01,"[1296.0, 742.0, 1370.0, 764.0]","[1204.0, 738.0, 1377.0, 774.0]"
+hzpn0004,amount_due,,1,,unannotated_in_inv_cdip,626464.00,,unknown_unannotated_gt,"$626,464.00","[1150.0, 1150.0, 1330.0, 1178.0]",
+jfyb0108,purchase_order_number,1,1,351B,annotated,3518,0.4612,ocr_char_error,DER NUMBER | 3518,"[139.0, 736.0, 200.0, 759.0]","[129.0, 728.0, 207.0, 767.0]"
+jfyb0108,total_amount,,1,,unannotated_in_inv_cdip,2975.00,,unknown_unannotated_gt,"TOTAL AMOUNT DUE: $2,975.00","[1338.0, 1169.0, 1479.0, 1197.0]",
+jjlh0144,invoice_number,1,1,101786-B,annotated,191786-B,0.3769,ocr_char_error,REMIT TO: Location 00166 INVOICE NUMBER 191786-B,"[1257.0, 137.0, 1373.0, 156.0]","[1252.0, 123.0, 1388.0, 166.0]"
+jjlh0144,amount_due,,1,,unannotated_in_inv_cdip,34.56,,unknown_unannotated_gt,$34.56,"[1071.0, 875.0, 1153.0, 897.0]",
+jjlh0144,total_amount,1,1,"$20,044.80",annotated,34.56,0.0,repeated_amount_ambiguity,$34.56,"[1071.0, 875.0, 1153.0, 897.0]","[1273.0, 1654.0, 1433.0, 1697.0]"
+jjly0035,invoice_number,1,1,PM-2153,annotated,2153,0.4816,ocr_char_error,INVOICE #: PM~2153,"[1426.0, 155.0, 1553.0, 176.0]","[1418.0, 147.0, 1560.0, 186.0]"
+jjly0035,total_amount,,1,,unannotated_in_inv_cdip,17000.00,,unknown_unannotated_gt,"Total Due $17,000.00","[1409.0, 740.0, 1603.0, 768.0]",
+jkkv0031,amount_due,1,1,534.90,annotated,477.10,0.0,repeated_amount_ambiguity,477.10,"[1531.0, 1130.0, 1606.0, 1151.0]","[1496.0, 1772.0, 1621.0, 1817.0]"
+jkkv0031,total_amount,,1,,unannotated_in_inv_cdip,477.10,,unknown_unannotated_gt,477.10,"[1531.0, 1130.0, 1606.0, 1151.0]",
+jnbn0018,invoice_number,1,2,PR02-019799,annotated,PRO2Z-019799,0.0,ocr_char_error,INVOICE PRO2Z-019799,"[1216.0, 262.0, 1354.0, 277.0]","[1217.0, 236.0, 1372.0, 277.0]"
+jnbn0018,invoice_date,1,3,FEB14/02,annotated,2002-02-14,0.0,wrong_page,INVOICE DATE FEB14/02,"[323.0, 246.0, 422.0, 265.0]","[315.0, 239.0, 424.0, 269.0]"
+jnbn0018,due_date,1,,MAR06/02,annotated,,,missing_candidate,,,"[307.0, 260.0, 429.0, 298.0]"
+jnbn0018,amount_due,,1,,unannotated_in_inv_cdip,2305.35,,unknown_unannotated_gt,"PLEASE PAY THIS AMOUNT 2,305.35","[858.0, 723.0, 956.0, 739.0]",
+jnbn0018,total_amount,1,1,"2,305.35",annotated,2305.35,0.0,wrong_bbox,"PLEASE PAY THIS AMOUNT 2,305.35","[858.0, 723.0, 956.0, 739.0]","[1238.0, 665.0, 1374.0, 712.0]"
+jpkf0130,invoice_number,1,1,07-53-0031,annotated,1982,0.0,wrong_nearby_candidate,NUMBER | 1982 Allowance Per Agreement,"[479.0, 758.0, 544.0, 781.0]","[1098.0, 519.0, 1282.0, 553.0]"
+jpkf0130,amount_due,,1,,unannotated_in_inv_cdip,-861850.00,,unknown_unannotated_gt,"(861,850.00)","[1305.0, 1818.0, 1498.0, 1847.0]",
+kggw0051,purchase_order_number,1,1,87008/1309-7501,annotated,67197,0.0,wrong_nearby_candidate,( ) Job Salesman: Number: M. 67197 McKillips,"[1905.0, 697.0, 2040.0, 729.0]","[1899.0, 592.0, 2328.0, 647.0]"
+kggw0051,amount_due,,1,,unannotated_in_inv_cdip,1513.75,,unknown_unannotated_gt,"AMT DUE $1,513.75","[2058.0, 1494.0, 2301.0, 1533.0]",
+kggw0051,total_amount,,1,,unannotated_in_inv_cdip,1513.75,,unknown_unannotated_gt,"$1,513.75","[2058.0, 1494.0, 2301.0, 1533.0]",
+kllh0042,invoice_number,1,1,F1651355,annotated,31870414,0.0,wrong_nearby_candidate,THE eee INVOICE For ‘your RECORDS | 31870414,"[565.0, 167.0, 755.0, 196.0]","[1673.0, 150.0, 1896.0, 205.0]"
+kllh0042,invoice_date,1,1,1/11/91,annotated,01/11/1991,0.4882,wrong_bbox,INVOICE DATE CUSTOHER NUHBER eo ORIGINAL ATRBILLS INVOICE Ma OICE NUMBER | 1/11/91,"[265.0, 168.0, 429.0, 197.0]","[247.0, 157.0, 438.0, 208.0]"
+kllh0042,due_date,1,,1/26/91,annotated,,,missing_candidate,,,"[2021.0, 147.0, 2221.0, 208.0]"
+kllh0042,total_amount,1,,$8.88,annotated,,,missing_candidate,,,"[2128.0, 1241.0, 2247.0, 1286.0]"
+knfk0009,invoice_number,1,1,12308,annotated,12308,0.3929,wrong_bbox,INVOICE # | 12308,"[1291.0, 215.0, 1368.0, 242.0]","[1289.0, 203.0, 1387.0, 257.0]"
+knfk0009,amount_due,,1,,unannotated_in_inv_cdip,228.50,,unknown_unannotated_gt,$228.50,"[521.0, 1117.0, 624.0, 1147.0]",
+ktdb0046,invoice_number,1,1,520581217,annotated,16-046-8020,0.0,wrong_nearby_candidate,THIS IS INVOICE 4& | XEROX FEDERAL IDENTIFICATION # 16-046-8020 at Canes Ta,"[502.0, 1467.0, 587.0, 1479.0]","[1277.0, 440.0, 1451.0, 464.0]"
+ktdb0046,invoice_date,1,1,11-02-88,annotated,11/09/1988,0.0,wrong_nearby_candidate,NT DUE 11-09-88,"[1189.0, 284.0, 1334.0, 305.0]","[1299.0, 368.0, 1451.0, 408.0]"
+ktdb0046,due_date,,1,,unannotated_in_inv_cdip,11/09/1988,,unknown_unannotated_gt,NT DUE 11-09-88,"[1189.0, 284.0, 1334.0, 305.0]",
+ktdb0046,amount_due,1,1,$48.52,annotated,48.52,0.4901,wrong_bbox,TOTAL PAYMENT DUE $48.52,"[1155.0, 921.0, 1261.0, 943.0]","[1151.0, 914.0, 1273.0, 953.0]"
+ktdb0046,total_amount,,1,,unannotated_in_inv_cdip,48.52,,unknown_unannotated_gt,TOTAL PAYMENT DUE $48.52,"[1155.0, 921.0, 1261.0, 943.0]",
+ktdb0046,total_tax,1,1,2.31,annotated,2.31,0.4017,wrong_bbox,SALES TAX 2.31,"[1191.0, 831.0, 1261.0, 851.0]","[1186.0, 825.0, 1271.0, 866.0]"
+lfdl0024,invoice_number,1,1,04074,annotated,04074,0.3929,wrong_bbox,INVOICE NO: 04074,"[1319.0, 412.0, 1388.0, 434.0]","[1314.0, 403.0, 1398.0, 449.0]"
+lfdl0024,total_amount,1,1,"7,990.00",annotated,7990.00,0.0,wrong_bbox,"$7,990.00 6SS20S1202","[1229.0, 1814.0, 1365.0, 1845.0]","[1275.0, 959.0, 1377.0, 999.0]"
+lhvm0029,invoice_number,1,1,76873,annotated,74873,0.3193,ocr_char_error,InvoiceNo: 74873,"[1827.0, 429.0, 1965.0, 460.0]","[1806.0, 404.0, 2003.0, 472.0]"
+lhvm0029,purchase_order_number,,1,,unannotated_in_inv_cdip,74873,,unknown_unannotated_gt,P.O. Number: ya | JobNumber: 74873,"[1832.0, 661.0, 1968.0, 692.0]",
+lhvm0029,invoice_date,1,,01/18/90,annotated,,,missing_candidate,,,"[1796.0, 466.0, 2041.0, 514.0]"
+lhvm0029,amount_due,,1,,unannotated_in_inv_cdip,14982.00,,unknown_unannotated_gt,14982.00,"[2089.0, 1450.0, 2305.0, 1482.0]",
+lhvm0029,total_amount,1,1,15244.92,annotated,15244.92,0.4235,wrong_bbox,TOTAL INVOICE 15244.92,"[2089.0, 1638.0, 2305.0, 1669.0]","[2086.0, 1624.0, 2322.0, 1691.0]"
+lhvm0029,total_tax,1,1,862.92,annotated,15244.92,0.0,repeated_amount_ambiguity,TAX | 15244.92,"[2089.0, 1638.0, 2305.0, 1669.0]","[2135.0, 1485.0, 2312.0, 1543.0]"
+lhxp0073,invoice_number,1,1,00341,annotated,60530,0.0,wrong_nearby_candidate,INVOICE NO. 00361 60530,"[1377.0, 647.0, 1448.0, 662.0]","[1223.0, 639.0, 1306.0, 668.0]"
+lknk0038,invoice_date,,1,,unannotated_in_inv_cdip,02/08/1995,,unknown_unannotated_gt,DATE: 2/8/95,"[240.0, 377.0, 323.0, 400.0]",
+lknk0038,due_date,1,,3/10/95,annotated,,,missing_candidate,,,"[308.0, 1403.0, 414.0, 1427.0]"
+lknk0038,amount_due,,1,,unannotated_in_inv_cdip,9275.51,,unknown_unannotated_gt,"PLEASE PAY THIS AMOUNT: $9,275.51","[1259.0, 1335.0, 1387.0, 1363.0]",
+lknk0038,total_amount,1,1,"$9,275.51",annotated,12.50,0.0,wrong_nearby_candidate,$12.50,"[1051.0, 993.0, 1141.0, 1018.0]","[1247.0, 1334.0, 1395.0, 1366.0]"
+lnmx0042,invoice_number,1,1,02-0372-J,annotated,11L569,0.0,wrong_nearby_candidate,"COPY OF THIS INVOICE TO: | H.0, BOX @11L569","[1538.0, 2285.0, 1678.0, 2317.0]","[2549.0, 450.0, 2769.0, 490.0]"
+lnmx0042,invoice_date,1,,02/24/92,annotated,,,missing_candidate,,,"[2552.0, 543.0, 2751.0, 580.0]"
+lnmx0042,amount_due,1,,"7,820.18",annotated,,,missing_candidate,,,"[2893.0, 2241.0, 3111.0, 2287.0]"
+lqbv0206,invoice_number,1,,MJA/730550/,annotated,,,missing_candidate,,,"[1112.0, 775.0, 1292.0, 794.0]"
+lqbv0206,invoice_date,1,,01-NOV-85,annotated,,,missing_candidate,,,"[1109.0, 800.0, 1268.0, 825.0]"
+lqbv0206,amount_due,,1,,unannotated_in_inv_cdip,9,,unknown_unannotated_gt,£9v122601,"[1432.0, 1883.0, 1471.0, 2124.0]",
+lqbv0206,total_amount,1,1,231.00,annotated,9,0.0,repeated_amount_ambiguity,£9v122601,"[1432.0, 1883.0, 1471.0, 2124.0]","[1082.0, 1699.0, 1187.0, 1727.0]"
+lybl0010,purchase_order_number,,1,,unannotated_in_inv_cdip,1743,,unknown_unannotated_gt,PURCHASE ORDER NO. | PROJECT AUTHORIZATION NO.: 1743,"[730.0, 969.0, 796.0, 987.0]",
+lybl0010,amount_due,1,1,"$11,200.00",annotated,1600.00,0.0,wrong_nearby_candidate,"1,600.00","[1338.0, 1386.0, 1478.0, 1410.0]","[1294.0, 1619.0, 1478.0, 1645.0]"
+lybl0010,total_amount,,1,,unannotated_in_inv_cdip,1600.00,,unknown_unannotated_gt,"1,600.00","[1338.0, 1386.0, 1478.0, 1410.0]",
+lzph0118,invoice_number,1,1,042471,annotated,832-3800,0.0,wrong_nearby_candidate,INVOICE DATE | (212) 832-3800,"[819.0, 253.0, 902.0, 267.0]","[1351.0, 332.0, 1460.0, 355.0]"
+lzph0118,invoice_date,1,,4/23/93,annotated,,,missing_candidate,,,"[1390.0, 214.0, 1519.0, 236.0]"
+lzph0118,due_date,1,,5/03/93,annotated,,,missing_candidate,,,"[1387.0, 271.0, 1516.0, 299.0]"
+lzph0118,amount_due,1,1,541.25,annotated,41.25,0.6253,wrong_nearby_candidate,“$41.25,"[1527.0, 1128.0, 1650.0, 1156.0]","[1535.0, 1134.0, 1651.0, 1161.0]"
+lzph0118,total_amount,,1,,unannotated_in_inv_cdip,541.25,,unknown_unannotated_gt,TOTAL | 541.25,"[1543.0, 990.0, 1651.0, 1010.0]",
+lzph0118,total_tax,,1,,unannotated_in_inv_cdip,41.25,,unknown_unannotated_gt,NON-COMM SALES TAX | 41.25,"[1365.0, 990.0, 1453.0, 1009.0]",
+mjjk0042,invoice_number,1,1,P285208-00,annotated,P285208-00,0.3882,wrong_bbox,“INVOICE NO. | P285208-00,"[2035.0, 153.0, 2321.0, 183.0]","[2023.0, 132.0, 2348.0, 200.0]"
+mjjk0042,purchase_order_number,1,1,2970192,annotated,2970192,0.373,wrong_bbox,CUSTOMER P.O. NO. | 2970192,"[1356.0, 293.0, 1554.0, 324.0]","[1342.0, 274.0, 1584.0, 342.0]"
+mjjk0042,amount_due,,1,,unannotated_in_inv_cdip,213.60,,unknown_unannotated_gt,213.60 |,"[2171.0, 1135.0, 2371.0, 1171.0]",
+mjjk0042,total_amount,1,1,252.78,annotated,252.78,0.4494,wrong_bbox,TOTAL ’ INVOICE BALANCE Receive iy) 252.78 . “a,"[2170.0, 1370.0, 2340.0, 1400.0]","[2177.0, 1351.0, 2361.0, 1409.0]"
+mjjk0042,total_tax,,2,,unannotated_in_inv_cdip,1,,unknown_unannotated_gt,.. « NO TAX | .. $1-995174 -,"[2065.0, 1080.0, 2208.0, 1101.0]",
+mjpy0094,invoice_number,,2,,unannotated_in_inv_cdip,67089,,unknown_unannotated_gt,10 W 35TH STREET IITRI CONTRACT # —LL-08610 INVOICE NUMBER 67089,"[1321.0, 174.0, 1380.0, 192.0]",
+mjpy0094,invoice_date,1,2,9/1/99,annotated,09/01/1999,0.0,wrong_page,IIT RESEARCH INSTITUTE (ITRI) CUSTOMER CONTRACT # AGR DATED 12/1/87 INVOICE DATE 09/01/99,"[1287.0, 150.0, 1380.0, 169.0]","[338.4, 918.3, 457.2, 939.5]"
+mjpy0094,due_date,,1,,unannotated_in_inv_cdip,09/01/1999,,unknown_unannotated_gt,e DATE 9/1/99 LL-08610,"[253.0, 1157.0, 328.0, 1204.0]",
+mjpy0094,amount_due,1,1,"$5,500.00",annotated,8500.00,0.8356,wrong_nearby_candidate,"AMOUNT DUE $8,500.00","[1411.0, 1661.0, 1529.0, 1692.0]","[1409.0, 1659.0, 1529.0, 1689.0]"
+mjpy0094,total_amount,,2,,unannotated_in_inv_cdip,5500.00,,unknown_unannotated_gt,"TOTAL INVOICE 5,500.00","[918.0, 617.0, 1013.0, 638.0]",
+mlbd0006,invoice_number,1,1,PR09011327,annotated,PROG011327,0.6994,ocr_char_error,Invoice #: ~PROG011327,"[1080.0, 232.0, 1261.0, 255.0]","[1075.0, 229.0, 1267.0, 260.0]"
+mlbd0006,amount_due,,1,,unannotated_in_inv_cdip,7464.44,,unknown_unannotated_gt,"$7,464.44","[1225.0, 1144.0, 1339.0, 1166.0]",
+mmvy0082,invoice_number,1,1,1151,annotated,1h,0.0,wrong_nearby_candidate,INVOICE | REVISED 1h,"[772.0, 316.0, 816.0, 343.0]","[1339.0, 268.0, 1455.0, 314.0]"
+mmvy0082,total_amount,,1,,unannotated_in_inv_cdip,61000.00,,unknown_unannotated_gt,"Total due: $61,000.00","[1336.0, 1781.0, 1490.0, 1810.0]",
+mmxh0029,invoice_date,1,1,10/31/85,annotated,1985-09-26,0.0,wrong_nearby_candidate,Invoice Date: | Ship Date: 09/26/85,"[1900.0, 593.0, 2119.0, 626.0]","[1902.0, 546.0, 2122.0, 584.0]"
+mmxh0029,amount_due,1,1,436.72,annotated,412.00,0.0,repeated_amount_ambiguity,412.00,"[2241.0, 1245.0, 2404.0, 1277.0]","[2234.0, 1941.0, 2419.0, 1981.0]"
+mmxh0029,total_amount,1,1,436.72,annotated,412.00,0.0,repeated_amount_ambiguity,412.00,"[2241.0, 1245.0, 2404.0, 1277.0]","[2232.0, 1802.0, 2399.0, 1841.0]"
+mmxh0029,total_tax,1,,24.72,annotated,,,missing_candidate,,,"[2264.0, 1667.0, 2415.0, 1702.0]"
+mpfm0044,invoice_number,1,1,094914,annotated,074924,0.6106,ocr_char_error,MNVOICE NO.: 074924,"[1144.0, 254.0, 1256.0, 287.0]","[1144.0, 266.0, 1258.0, 288.0]"
+mpfm0044,amount_due,1,1,922.84,annotated,470.60,0.0,wrong_nearby_candidate,' 470.60,"[1469.0, 1051.0, 1582.0, 1083.0]","[1465.0, 1126.0, 1582.0, 1150.0]"
+mpfm0044,total_amount,,1,,unannotated_in_inv_cdip,470.60,,unknown_unannotated_gt,' 470.60,"[1469.0, 1051.0, 1582.0, 1083.0]",
+mpfm0044,total_tax,1,1,52.24,annotated,82.24,0.7137,ocr_char_error,7 TAX: . . 82.24 #!,"[1488.0, 1094.0, 1579.0, 1114.0]","[1484.0, 1094.0, 1586.0, 1119.0]"
+mqfm0045,invoice_number,1,1,15350,annotated,15350,0.4801,wrong_bbox,INVOICE NO.: 15350,"[1848.0, 639.0, 1992.0, 675.0]","[1832.0, 629.0, 2009.0, 690.0]"
+mqfm0045,invoice_date,1,1,11/22/91,annotated,1991-11-22,0.4915,wrong_bbox,INVOICE DATE: 11/22/91,"[1878.0, 692.0, 2072.0, 728.0]","[1845.0, 684.0, 2090.0, 742.0]"
+mqfm0045,amount_due,1,1,341.07,annotated,341.07,0.4218,wrong_bbox,341.07,"[2246.0, 2834.0, 2419.0, 2869.0]","[2228.0, 2813.0, 2422.0, 2887.0]"
+mqfm0045,total_amount,,1,,unannotated_in_inv_cdip,341.07,,unknown_unannotated_gt,341.07,"[2246.0, 2834.0, 2419.0, 2869.0]",
+mqfm0045,total_tax,1,,0.00,annotated,,,missing_candidate,,,"[2293.0, 2677.0, 2435.0, 2739.0]"
+mqxp0045,invoice_number,1,1,-83-1205,annotated,63-1205,0.683,ocr_char_error,INVOICE T -63-1205,"[1458.0, 157.0, 1609.0, 179.0]","[1453.1, 152.0, 1610.1, 183.0]"
+mqxp0045,invoice_date,1,,MAR25/85,annotated,,,missing_candidate,,,"[309.0, 160.0, 463.0, 185.0]"
+mqxp0045,due_date,1,,APR09/85,annotated,,,missing_candidate,,,"[311.0, 193.0, 462.0, 219.0]"
+mqxp0045,amount_due,1,,"4,558.55",annotated,,,missing_candidate,,,"[1462.0, 1555.0, 1619.0, 1583.0]"
+mqxp0045,total_amount,1,,"4,558.55",annotated,,,missing_candidate,,,"[1457.0, 1460.0, 1617.0, 1485.0]"
+mshn0038,invoice_number,1,1,5232,annotated,5232,0.4035,wrong_bbox,120 Park Avenue INVOICE #: 5232,"[1043.0, 544.0, 1101.0, 566.0]","[1033.0, 538.0, 1135.0, 569.0]"
+mshn0038,amount_due,1,1,"$80,200.00",annotated,180200.00,0.0,ocr_char_error,"180,200.00","[1013.0, 1077.0, 1165.0, 1103.0]","[1243.0, 1407.0, 1406.0, 1457.0]"
+mshn0038,total_amount,,1,,unannotated_in_inv_cdip,180200.00,,unknown_unannotated_gt,"180,200.00","[1013.0, 1077.0, 1165.0, 1103.0]",
+mydf0071,invoice_number,1,1,1414400,annotated,10020,0.0,wrong_nearby_candidate,"Invoice . | YORK, NY 10020","[1044.0, 298.0, 1099.0, 314.0]","[1747.0, 167.0, 1884.0, 193.0]"
+mydf0071,invoice_date,1,1,12/06/85,annotated,12/08/1985,0.6685,ocr_char_error,DATE 12/08/85,"[1740.0, 231.0, 1881.0, 253.0]","[1731.0, 225.0, 1891.0, 254.0]"
+mydf0071,amount_due,,1,,unannotated_in_inv_cdip,9655.00,,unknown_unannotated_gt,49 9655.00,"[1486.0, 749.0, 1606.0, 772.0]",
+mydf0071,total_amount,1,1,"42,206.75",annotated,9655.00,0.0,repeated_amount_ambiguity,49 9655.00,"[1486.0, 749.0, 1606.0, 772.0]","[1738.0, 1537.0, 1906.0, 1573.0]"
+mykk0143,purchase_order_number,,1,,unannotated_in_inv_cdip,057/1308/5,,unknown_unannotated_gt,"Customer Order No. 84 057/1308/5 10Q"""" 106","[1340.0, 1200.0, 1524.0, 1247.0]",
+mykk0143,amount_due,,1,,unannotated_in_inv_cdip,299.10,,unknown_unannotated_gt,------------ $ 299.10,"[1342.0, 1496.0, 1488.0, 1522.0]",
+nfvl0010,invoice_number,1,1,709560,annotated,709560,0.3926,wrong_bbox,INVOICE NO.t 709560,"[1315.0, 380.0, 1421.0, 399.0]","[1306.0, 372.0, 1441.0, 410.0]"
+nfvl0010,purchase_order_number,,1,,unannotated_in_inv_cdip,343D,,unknown_unannotated_gt,' PURCHASE ORDER NUMBER. 343D,"[1045.0, 923.0, 1113.0, 940.0]",
+nfvl0010,invoice_date,1,1,03-01-87,annotated,03/01/1987,0.4525,wrong_bbox,DATE: 03-01-87,"[1279.0, 560.0, 1420.0, 579.0]","[1275.0, 555.0, 1423.0, 595.0]"
+nfvl0010,amount_due,1,,"$1,250",annotated,,,missing_candidate,,,"[1315.0, 1521.0, 1435.0, 1552.0]"
+nggg0027,invoice_number,1,1,00001502,annotated,00001502,0.4017,wrong_bbox,Inveice: 00001502,"[1391.0, 445.0, 1543.0, 465.0]","[1381.0, 429.0, 1553.0, 473.0]"
+nggg0027,invoice_date,1,,03/01/90,annotated,,,missing_candidate,,,"[1386.0, 471.0, 1555.0, 499.0]"
+nggg0027,due_date,1,,03/31/90,annotated,,,missing_candidate,,,"[1384.0, 501.0, 1553.0, 538.0]"
+nggg0027,amount_due,,1,,unannotated_in_inv_cdip,15.80,,unknown_unannotated_gt,15.80°,"[1184.0, 1155.0, 1284.0, 1176.0]",
+nggg0027,total_amount,1,1,342.46,annotated,15.80,0.0,repeated_amount_ambiguity,15.80°,"[1184.0, 1155.0, 1284.0, 1176.0]","[1473.0, 1308.0, 1616.0, 1338.0]"
+nggg0027,total_tax,1,,18.96,annotated,,,missing_candidate,,,"[1505.0, 1271.0, 1603.0, 1301.0]"
+nhnd0145,invoice_date,1,1,10/19/92,annotated,1992-09-30,0.0,wrong_nearby_candidate,09/30/92,"[1441.0, 354.0, 1590.0, 377.0]","[1438.0, 322.0, 1596.0, 348.0]"
+nhnd0145,amount_due,,1,,unannotated_in_inv_cdip,40001,,unknown_unannotated_gt,€40001 103 TI/advertising,"[49.0, 954.0, 157.0, 976.0]",
+nhnd0145,total_amount,1,1,"$4,021.16",annotated,40001,0.0,repeated_amount_ambiguity,€40001 103 TI/advertising,"[49.0, 954.0, 157.0, 976.0]","[870.0, 1135.0, 1050.0, 1169.0]"
+nlbw0181,total_amount,,1,,unannotated_in_inv_cdip,493.00,,unknown_unannotated_gt,TOTAL AMOUNT DUE $493.00,"[1471.0, 953.0, 1567.0, 981.0]",
+npkk0143,purchase_order_number,,1,,unannotated_in_inv_cdip,84057,,unknown_unannotated_gt,Customer Order No. 84057,"[1233.0, 1281.0, 1323.0, 1303.0]",
+npkk0143,amount_due,,1,,unannotated_in_inv_cdip,408.90,,unknown_unannotated_gt,$ 408.90,"[1251.0, 1563.0, 1397.0, 1588.0]",
+nqpl0094,invoice_number,1,1,7273060981,annotated,7273060981,0.0,wrong_bbox,INVOICE NUMBER | 7273060981,"[1109.0, 810.0, 1261.0, 830.0]","[654.0, 251.0, 812.0, 278.0]"
+nqpl0094,purchase_order_number,,1,,unannotated_in_inv_cdip,42438748,,unknown_unannotated_gt,CUSTOMER i: INVOICE | 42438748,"[425.0, 254.0, 550.0, 272.0]",
+nqpl0094,due_date,1,,5/18/99,annotated,,,missing_candidate,,,"[1133.0, 254.0, 1250.0, 281.0]"
+nqpl0094,amount_due,1,1,$38.00,annotated,38.00,0.4951,wrong_bbox,ux NET AHOUNT DUE ## $38.00,"[1416.0, 1552.0, 1486.0, 1568.0]","[1406.0, 1546.0, 1493.0, 1572.0]"
+nqpl0094,total_amount,1,1,$38.00,annotated,38.00,0.0,wrong_bbox,$38.00,"[1416.0, 1552.0, 1486.0, 1568.0]","[964.0, 249.0, 1063.0, 280.0]"
+nrpv0117,invoice_number,1,1,2412,annotated,2853,0.0,wrong_nearby_candidate,Invoice . # | 2853,"[1270.0, 577.0, 1330.0, 601.0]","[1263.0, 524.0, 1335.0, 553.0]"
+nrpv0117,total_amount,,1,,unannotated_in_inv_cdip,12233.00,,unknown_unannotated_gt,"$12,233.00","[1403.0, 1223.0, 1565.0, 1252.0]",
+nsgn0151,invoice_number,1,2,5S-0878,annotated,5S-0848,0.0,ocr_char_error,INVOICE NO. 5S-0848,"[1111.0, 553.0, 1207.0, 574.0]","[1109.4, 514.3, 1210.2, 534.3]"
+nsgn0151,purchase_order_number,,1,,unannotated_in_inv_cdip,KC-4-94-7,,unknown_unannotated_gt,‘OUR ORDER NO KC-4-94-7,"[1116.0, 566.0, 1239.0, 587.0]",
+nsgn0151,amount_due,,2,,unannotated_in_inv_cdip,78900.00,,unknown_unannotated_gt,"$78,900.00","[1098.0, 1090.0, 1235.0, 1113.0]",
+nsgn0151,total_amount,1,2,"$28,400.00",annotated,78900.00,0.0,multipage_aggregation_error,"$78,900.00","[1098.0, 1090.0, 1235.0, 1113.0]","[1093.4, 1213.3, 1247.1, 1238.3]"
+nsjj0087,amount_due,,1,,unannotated_in_inv_cdip,115754.00,,unknown_unannotated_gt,"$115,754.00","[1384.0, 904.0, 1566.0, 933.0]",
+nsjj0110,purchase_order_number,1,,343C,annotated,,,missing_candidate,,,"[82.0, 715.0, 157.0, 744.0]"
+nsjj0110,total_amount,,1,,unannotated_in_inv_cdip,2850.00,,unknown_unannotated_gt,"TOTAL AMOUNT DUE: $ 2,850.00","[1371.0, 1138.0, 1535.0, 1169.0]",
+nspc0030,purchase_order_number,1,,83141/1101-5200,annotated,,,missing_candidate,,,"[1980.0, 288.0, 2421.0, 325.0]"
+nspc0030,invoice_date,1,,"December 9, 1983",annotated,,,missing_candidate,,,"[1871.0, 382.0, 2335.0, 423.0]"
+nspc0030,amount_due,,1,,unannotated_in_inv_cdip,755.00,,unknown_unannotated_gt,$755.00,"[1966.0, 1299.0, 2159.0, 1333.0]",
+ntwm0045,total_amount,,1,,unannotated_in_inv_cdip,72.00,,unknown_unannotated_gt,TOTAL 72.00,"[2206.0, 2768.0, 2346.0, 2806.0]",
+ntwm0045,total_tax,1,,0.00,annotated,,,missing_candidate,,,"[2226.0, 2611.0, 2347.0, 2662.0]"
+ntxf0107,invoice_number,1,1,P3677671,annotated,P3677671,0.3308,wrong_bbox,INVOICE NUMBER: | P3677671,"[933.0, 184.0, 1059.0, 203.0]","[921.0, 170.0, 1075.0, 217.0]"
+ntxf0107,invoice_date,1,1,3/09/92,annotated,1992-03-24,0.0,wrong_nearby_candidate,PAYHENT OUE DATE | 3/24/92,"[1142.0, 183.0, 1250.0, 202.0]","[160.0, 173.0, 302.0, 212.0]"
+ntxf0107,due_date,1,1,3/24/92,annotated,1992-03-24,0.3792,wrong_bbox,PAYHENT OUE DATE | 3/24/92,"[1142.0, 183.0, 1250.0, 202.0]","[1126.0, 173.0, 1258.0, 214.0]"
+nzjh0042,invoice_number,1,1,G7866655,annotated,2PAYHENT,0.0,wrong_nearby_candidate,INVOICE NUMBER [2PAYHENT=DURSATES,"[1586.0, 169.0, 1929.0, 217.0]","[1345.0, 241.0, 1558.0, 282.0]"
+nzjh0042,invoice_date,1,1,4/23/91,annotated,1991-06-23,0.5558,wrong_nearby_candidate,INVOICE DATE | CUSTOMER | 6/23/91,"[252.0, 248.0, 415.0, 277.0]","[233.0, 239.0, 422.0, 284.0]"
+nzjh0042,due_date,1,,5/08/91,annotated,,,missing_candidate,,,"[1650.0, 239.0, 1832.0, 285.0]"
+pjld0148,invoice_number,1,1,56541,annotated,56541,0.0,wrong_bbox,Job Salesman: Number MICHAEL 56541 J MCKILLIPS,"[1225.0, 486.0, 1316.0, 508.0]","[1223.0, 325.0, 1325.0, 353.0]"
+pjld0148,purchase_order_number,1,1,84057/1302-5100,annotated,56541,0.0,wrong_nearby_candidate,P.O. Number: | Job Salesman: Number MICHAEL 56541 J MCKILLIPS,"[1225.0, 486.0, 1316.0, 508.0]","[1203.0, 421.0, 1500.0, 453.0]"
+pjld0148,invoice_date,1,1,08/31/84,annotated,1984-08-16,0.0,wrong_nearby_candidate,nvolce invoice Ship Date: Bate: Mo: . 08/16/84 08/31/84 56541,"[1205.0, 392.0, 1356.0, 413.0]","[1202.0, 356.0, 1357.0, 387.0]"
+pjld0148,amount_due,1,1,2185.72,annotated,2062.00,0.0,repeated_amount_ambiguity,2062.00,"[1417.0, 840.0, 1547.0, 860.0]","[1411.0, 1238.0, 1554.0, 1270.0]"
+pjld0148,total_amount,1,1,2185.72,annotated,2062.00,0.0,repeated_amount_ambiguity,2062.00,"[1417.0, 840.0, 1547.0, 860.0]","[1412.0, 1125.0, 1549.0, 1152.0]"
+pjld0148,total_tax,1,,123.72,annotated,,,missing_candidate,,,"[1420.0, 1031.0, 1553.0, 1061.0]"
+pjpk0014,invoice_number,1,1,91-2530,annotated,94-2530,0.7382,ocr_char_error,~ e < — . 4uv I R Invoice: Invoice Date: 94-2530 9-26-94.,"[1339.0, 182.0, 1442.0, 207.0]","[1337.0, 181.0, 1446.0, 213.0]"
+pjpk0014,total_amount,,1,,unannotated_in_inv_cdip,163972.84,,unknown_unannotated_gt,"TOTAL DUE 163,972.84 i pat x","[1184.0, 1796.0, 1345.0, 1828.0]",
+plpm0019,invoice_number,1,1,0000472-IN,annotated,0000472-I1N,0.8021,ocr_char_error,wvoice NuMBER: 0000472-I1N,"[1207.0, 253.0, 1382.0, 277.0]","[1204.0, 253.0, 1391.0, 281.0]"
+plpm0019,purchase_order_number,,1,,unannotated_in_inv_cdip,11101,,unknown_unannotated_gt,CUSTOMER P.0.: | NY 11101,"[662.0, 575.0, 742.0, 597.0]",
+plpm0019,invoice_date,1,,03/18/99,annotated,,,missing_candidate,,,"[1198.0, 312.0, 1355.0, 339.0]"
+plpm0019,amount_due,,1,,unannotated_in_inv_cdip,619.85,,unknown_unannotated_gt,619.85,"[1398.0, 1735.0, 1500.0, 1755.0]",
+plpm0019,total_amount,1,1,619.85,annotated,619.85,0.0,wrong_bbox,619.85,"[1398.0, 1735.0, 1500.0, 1755.0]","[1391.0, 1852.0, 1511.0, 1874.0]"
+plpm0019,total_tax,1,,.00,annotated,,,missing_candidate,,,"[1443.0, 1797.0, 1506.0, 1817.0]"
+ppfj0064,invoice_number,1,1,B229572,annotated,B229572,0.0,wrong_bbox,Invoice No. | B229572,"[235.0, 1940.0, 359.0, 1963.0]","[1083.0, 261.0, 1198.0, 289.0]"
+ppfj0064,amount_due,,1,,unannotated_in_inv_cdip,185.11,,unknown_unannotated_gt,Please Remit This Amount | 185.11,"[1369.0, 1935.0, 1459.0, 1959.0]",
+ppfj0064,total_tax,1,,14.11,annotated,,,missing_candidate,,,"[785.0, 1935.0, 868.0, 1964.0]"
+ppnx0147,invoice_number,1,,2203,annotated,,,missing_candidate,,,"[1214.0, 545.0, 1284.0, 571.0]"
+ppnx0147,purchase_order_number,,1,,unannotated_in_inv_cdip,26,,unknown_unannotated_gt,P.O. | 26.75,"[1169.0, 932.0, 1249.0, 967.0]",
+ppnx0147,amount_due,,1,,unannotated_in_inv_cdip,34.18,,unknown_unannotated_gt,34.18,"[1380.0, 1748.0, 1457.0, 1768.0]",
+ppnx0147,total_amount,1,1,56.18,annotated,34.18,0.5347,repeated_amount_ambiguity,34.18,"[1380.0, 1748.0, 1457.0, 1768.0]","[1373.0, 1743.0, 1463.0, 1775.0]"
+ppnx0147,total_tax,1,,2.68,annotated,,,missing_candidate,,,"[1384.0, 1625.0, 1463.0, 1655.0]"
+ppvx0047,purchase_order_number,,1,,unannotated_in_inv_cdip,701793,,unknown_unannotated_gt,Your Order No. | $/701793,"[135.0, 792.0, 265.0, 826.0]",
+ppvx0047,invoice_date,1,,5/01/93,annotated,,,missing_candidate,,,"[129.0, 794.0, 263.0, 817.0]"
+ppvx0047,amount_due,,1,,unannotated_in_inv_cdip,711.25,,unknown_unannotated_gt,711.25,"[1082.0, 1769.0, 1197.0, 1791.0]",
+ppvx0047,total_amount,,1,,unannotated_in_inv_cdip,711.25,,unknown_unannotated_gt,711.25,"[1082.0, 1769.0, 1197.0, 1791.0]",
+ppvx0047,total_tax,,1,,unannotated_in_inv_cdip,13.50,,unknown_unannotated_gt,G. Gleeson 3719 & 4712/93 Local Taxis 13.50,"[1102.0, 1396.0, 1194.0, 1417.0]",
+pqmf0145,purchase_order_number,,1,,unannotated_in_inv_cdip,B8/31791,,unknown_unannotated_gt,Your Order No. | B8/31791,"[121.0, 833.0, 251.0, 868.0]",
+pqmf0145,invoice_date,1,,8/31/91,annotated,,,missing_candidate,,,"[116.0, 832.0, 255.0, 860.0]"
+pqmf0145,amount_due,,1,,unannotated_in_inv_cdip,5040.00,,unknown_unannotated_gt,"$5,040.00","[1450.0, 1565.0, 1625.0, 1590.0]",
+pyfm0189,purchase_order_number,,2,,unannotated_in_inv_cdip,18_ASSIGNMENT,,unknown_unannotated_gt,he Customer to pay for Goods already delivered. | 18_ASSIGNMENT,"[809.0, 1269.0, 938.0, 1283.0]",
+pyfm0189,amount_due,,1,,unannotated_in_inv_cdip,61280.00,,unknown_unannotated_gt,Total Cube (m3) | 61280.00,"[1366.0, 1098.0, 1459.0, 1115.0]",
+pyhj0042,purchase_order_number,,2,,unannotated_in_inv_cdip,40285-5390,,unknown_unannotated_gt,P.O. | 40285-5390,"[1120.0, 2019.0, 1308.0, 2046.0]",
+pyhj0042,amount_due,1,1,93.09,annotated,-93.09,0.6087,wrong_nearby_candidate,PO BOX 12070 TOTAL AMOUNT DUE: $ - 93.09,"[1757.0, 445.0, 1895.0, 471.0]","[1790.0, 442.0, 1907.0, 473.0]"
+pyhj0042,total_amount,1,1,93.09,annotated,-93.09,0.0,wrong_nearby_candidate,PO BOX 12070 TOTAL AMOUNT DUE: $ - 93.09,"[1757.0, 445.0, 1895.0, 471.0]","[2293.0, 1418.0, 2402.0, 1443.0]"
+pyhj0042,total_tax,,1,,unannotated_in_inv_cdip,6.09,,unknown_unannotated_gt,TAXES: | STATE: 3.48 COUNTY: 2.61 CITY: 0.00 TOTAL TAX: 6.09,"[2321.0, 1351.0, 2399.0, 1376.0]",
+pymp0031,amount_due,,1,,unannotated_in_inv_cdip,470.40,,unknown_unannotated_gt,470.40,"[3047.0, 1175.0, 3205.0, 1208.0]",
+pymp0031,total_amount,1,1,470.40,annotated,470.40,0.0,wrong_bbox,470.40,"[3047.0, 1175.0, 3205.0, 1208.0]","[3040.0, 1927.0, 3200.0, 1963.0]"
+qgkw0037,purchase_order_number,,2,,unannotated_in_inv_cdip,8601WI0289,,unknown_unannotated_gt,CUSTOMER PURCHASE ORDER NO. | 8601WI0289,"[418.0, 975.0, 692.0, 1009.0]",
+qgkw0037,amount_due,,1,,unannotated_in_inv_cdip,480.18,,unknown_unannotated_gt,480.18,"[2204.0, 2488.0, 2361.0, 2522.0]",
+qgkw0037,total_amount,,2,,unannotated_in_inv_cdip,2900.16,,unknown_unannotated_gt,"TOTAL 2,900.16,","[2154.0, 1655.0, 2378.0, 1701.0]",
+qgkw0037,total_tax,,1,,unannotated_in_inv_cdip,14.10,,unknown_unannotated_gt,TAX DISTRICT OF COLUMBIA STATE ZJ 14.10,"[2231.0, 2626.0, 2362.0, 2659.0]",
+qgng0129,invoice_number,1,2,2L,annotated,13-Week,0.0,multipage_aggregation_error,Invoice No. | 13-Week Subschronic Oral,"[261.0, 1121.0, 375.0, 1147.0]","[504.0, 986.9, 545.0, 1013.9]"
+qgng0129,purchase_order_number,1,2,244B,annotated,244B,0.0,wrong_page,Ref: Purchase Order No. 244B,"[830.0, 857.0, 895.0, 883.0]","[824.0, 851.8, 891.0, 883.8]"
+qgng0129,amount_due,,2,,unannotated_in_inv_cdip,123000.00,,unknown_unannotated_gt,"Balance Remaining $123,000.00","[834.0, 1516.0, 1017.0, 1546.0]",
+qgng0129,total_amount,1,2,"$123,000.00",annotated,15075.00,0.0,multipage_aggregation_error,"15,075.00","[868.0, 1452.0, 1016.0, 1484.0]","[824.0, 1513.4, 1017.0, 1549.4]"
+qpjd0006,invoice_date,1,,06/08/'01,annotated,,,missing_candidate,,,"[1187.0, 247.0, 1324.0, 268.0]"
+qpjd0006,amount_due,,1,,unannotated_in_inv_cdip,7000.00,,unknown_unannotated_gt,"| Total $7,000.00","[1376.0, 1852.0, 1512.0, 1875.0]",
+qqbl0010,invoice_number,1,1,902014,annotated,699-633/642-470,0.0,wrong_nearby_candidate,PROJECT NUMBER. | 699-633/642-470,"[173.0, 719.0, 398.0, 744.0]","[1327.0, 455.0, 1434.0, 479.0]"
+qqbl0010,invoice_date,1,,02/03/89,annotated,,,missing_candidate,,,"[1152.0, 453.0, 1283.0, 478.0]"
+qqbl0010,amount_due,1,,"$2, 975.00",annotated,,,missing_candidate,,,"[1302.0, 1253.0, 1451.0, 1282.0]"
+qqgm0078,invoice_number,1,1,051.25314,annotated,28258-0175,0.0,wrong_nearby_candidate,"ORIGINAL INVOICE Charlotte, NC 28258-0175","[1300.0, 1905.0, 1403.0, 1921.0]","[1244.0, 678.0, 1404.0, 698.0]"
+qqgm0078,purchase_order_number,,1,,unannotated_in_inv_cdip,0378,,unknown_unannotated_gt,CUSTOMER NO. | 0378,"[1248.0, 737.0, 1315.0, 755.0]",
+qqgm0078,invoice_date,1,1,08.07.95,annotated,08/07/1995,0.0,wrong_bbox,ENTRY DATE OR B/L DATE | 08.07.95,"[479.0, 686.0, 616.0, 705.0]","[857.0, 684.0, 1005.0, 701.0]"
+qqgm0078,amount_due,,1,,unannotated_in_inv_cdip,2594.15,,unknown_unannotated_gt,"PLEASE PAY THIS AMOUNT _———— > $2,594.15","[1291.0, 1353.0, 1447.0, 1371.0]",
+qqgm0078,total_amount,1,1,"$2,394.15",annotated,2594.15,0.8643,ocr_char_error,"PLEASE PAY THIS AMOUNT _———— > $2,594.15","[1291.0, 1353.0, 1447.0, 1371.0]","[1289.0, 1355.0, 1450.0, 1371.0]"
+qrmj0107,invoice_number,1,1,00615,annotated,6235,0.0,wrong_nearby_candidate,INVOICE NO. OO415 $6235,"[1384.0, 571.0, 1469.0, 591.0]","[1205.0, 564.0, 1301.0, 592.0]"
+qrmj0107,due_date,1,,10-23-89,annotated,,,missing_candidate,,,"[1213.0, 628.0, 1350.0, 652.0]"
+qrmj0107,amount_due,,1,,unannotated_in_inv_cdip,2308.72,,unknown_unannotated_gt,CASH DISCOUNT NOT APPLICABLE FLEASE PAY THIB AMOUNT 2308.72,"[1451.0, 952.0, 1588.0, 973.0]",
+qrmj0107,total_amount,1,1,"2,308.72",annotated,2308.72,0.0,wrong_bbox,"TOTAL 2s 71G.14 2,308.72","[1450.0, 893.0, 1587.0, 915.0]","[1443.0, 948.0, 1593.0, 975.0]"
+qxcw0148,amount_due,,1,,unannotated_in_inv_cdip,45.00,,unknown_unannotated_gt,........ $ 45.00,"[1102.0, 977.0, 1211.0, 1003.0]",
+qxcw0148,total_amount,1,1,85.86,annotated,45.00,0.0,repeated_amount_ambiguity,........ $ 45.00,"[1102.0, 977.0, 1211.0, 1003.0]","[1132.0, 1235.0, 1220.0, 1258.0]"
+qxcw0148,total_tax,1,,4.86,annotated,,,missing_candidate,,,"[1136.0, 1167.0, 1218.0, 1202.0]"
+qxgm0044,due_date,1,,04/11/90,annotated,,,missing_candidate,,,"[1357.0, 548.0, 1510.0, 577.0]"
+qxgm0044,amount_due,,1,,unannotated_in_inv_cdip,1000.00,,unknown_unannotated_gt,1000.00,"[1445.0, 1209.0, 1571.0, 1228.0]",
+qxgm0044,total_tax,1,1,97.23,annotated,37.23,0.6327,ocr_char_error,« Y i . “Oy APPRGVED FOR PAYMERE Total Tax 1732.73 37.23,"[1484.0, 1520.0, 1577.0, 1540.0]","[1474.0, 1517.0, 1579.0, 1545.0]"
+qzmg0129,purchase_order_number,1,1,216A,annotated,276A,0.6448,ocr_char_error,REFERENCE: Purchase: Order No. 276A,"[769.0, 826.0, 834.0, 851.0]","[766.0, 821.0, 838.0, 856.0]"
+qzmg0129,invoice_date,1,,"November 14, 1983",annotated,,,missing_candidate,,,"[237.0, 420.0, 537.0, 458.0]"
+rfmj0110,purchase_order_number,1,,117A,annotated,,,missing_candidate,,,"[1070.0, 835.0, 1157.0, 855.0]"
+rfmj0110,amount_due,1,1,"$5,400.00",annotated,5,0.6991,wrong_nearby_candidate,TOYAL AMOUNT DUE UPON RECEIPT: $5.400.00,"[1432.0, 1479.0, 1601.0, 1504.0]","[1429.0, 1482.0, 1605.0, 1500.0]"
+rfmj0110,total_amount,,1,,unannotated_in_inv_cdip,5400.00,,unknown_unannotated_gt,"5,400.00","[1450.0, 1390.0, 1601.0, 1411.0]",
+rgyg0129,invoice_number,1,2,1457-1,annotated,1457-1,0.0,wrong_page,_ INVOICE No. :1457-1,"[456.0, 1142.0, 562.0, 1167.0]","[467.0, 1147.9, 579.0, 1174.8]"
+rgyg0129,purchase_order_number,1,2,174-B,annotated,174-B,0.0,wrong_page,Order No. 174-B,"[791.0, 963.0, 872.0, 988.0]","[789.0, 959.4, 879.0, 991.3]"
+rgyg0129,invoice_date,1,,"June 30, 1982",annotated,,,missing_candidate,,,"[269.0, 468.0, 491.0, 503.0]"
+rgyg0129,amount_due,1,2,"$40,275.00",annotated,40275.00,0.0,wrong_page,"BALANCE: $40,275.00","[837.0, 1630.0, 1003.0, 1660.0]","[835.0, 1627.6, 1009.0, 1659.5]"
+rgyg0129,total_amount,1,2,"13,425.00",annotated,13425.00,0.0,wrong_page,"$13,425.00","[1313.0, 1347.0, 1478.0, 1378.0]","[1311.0, 1338.4, 1482.0, 1378.3]"
+rhyb0108,amount_due,1,1,"$14,000.00",annotated,-14000.00,0.4154,ocr_char_error,"TOTAL AMOUNT DUE UPON RECEIPT: . ($14,000.00) Se","[1262.0, 1515.0, 1509.0, 1585.0]","[1298.0, 1531.0, 1487.0, 1569.0]"
+rhyb0108,total_amount,,1,,unannotated_in_inv_cdip,-14000.00,,unknown_unannotated_gt,"TOTAL AMOUNT DUE UPON RECEIPT: . ($14,000.00) Se","[1262.0, 1515.0, 1509.0, 1585.0]",
+rkfg0101,invoice_number,1,1,11300701,annotated,099,0.0,wrong_nearby_candidate,"Please reference invoice number on your remittance. | $1,099.00","[1310.0, 1657.0, 1403.0, 1684.0]","[831.0, 464.0, 920.0, 486.0]"
+rkfg0101,amount_due,,1,,unannotated_in_inv_cdip,1099.00,,unknown_unannotated_gt,"$1,099.00","[1310.0, 1657.0, 1403.0, 1684.0]",
+rndb0044,amount_due,1,1,781.19,annotated,78.19,0.5684,ocr_char_error,BALANCE. DUE 78.19,"[1435.0, 1152.0, 1541.0, 1181.0]","[1427.0, 1160.0, 1545.0, 1186.0]"
+rndb0044,total_amount,,1,,unannotated_in_inv_cdip,778.61,,unknown_unannotated_gt,778.61,"[1436.0, 1005.0, 1544.0, 1026.0]",
+rpmp0137,purchase_order_number,1,,Esitmate,annotated,,,missing_candidate,,,"[1119.0, 569.0, 1227.0, 593.0]"
+rpmp0137,invoice_date,1,2,12/3/93,annotated,12/03/1993,0.0,wrong_page,American Tobacco Co. DATE 12/3/93,"[1169.0, 476.0, 1256.0, 497.0]","[1140.0, 485.0, 1226.0, 509.0]"
+rpmp0137,amount_due,,1,,unannotated_in_inv_cdip,1350.00,,unknown_unannotated_gt,"WILL APPLY TO UNPAID BALANCES OVER 30 DAYS. TOTAL $1,350.00","[1091.0, 1735.0, 1208.0, 1761.0]",
+rpmp0137,total_tax,1,1,$0.00,annotated,1350.00,0.0,wrong_nearby_candidate,"TAX | $1,350.00","[1091.0, 1735.0, 1208.0, 1761.0]","[1139.0, 1693.0, 1212.0, 1725.0]"
+rpwp0009,amount_due,,1,,unannotated_in_inv_cdip,402.00,,unknown_unannotated_gt,Total $402.00,"[1418.0, 1458.0, 1506.0, 1522.0]",
+rpwp0009,total_amount,1,1,$402.00,annotated,402.00,0.3906,wrong_bbox,Total $402.00,"[1418.0, 1458.0, 1506.0, 1522.0]","[1421.0, 1475.0, 1507.0, 1501.0]"
+rskw0073,invoice_number,1,1,77-10-100,annotated,5-77,0.0,wrong_nearby_candidate,INVOICE DATE SHIPPED VIA DATE SHIPPED | 1@-5-77,"[569.0, 597.0, 693.0, 617.0]","[1298.0, 207.0, 1465.0, 234.0]"
+rskw0073,purchase_order_number,,1,,unannotated_in_inv_cdip,60607,,unknown_unannotated_gt,P.O. # 60607,"[603.0, 1005.0, 692.0, 1025.0]",
+rskw0073,invoice_date,1,,10-5-77,annotated,,,missing_candidate,,,"[562.0, 592.0, 696.0, 617.0]"
+rskw0073,amount_due,,1,,unannotated_in_inv_cdip,60.00,,unknown_unannotated_gt,"S PL p, PLEASE PAY THIS AMOUNT p> $60.00","[1201.0, 1748.0, 1304.0, 1773.0]",
+rxhv0031,purchase_order_number,,1,,unannotated_in_inv_cdip,4023,,unknown_unannotated_gt,Customer # | 4023,"[1376.0, 351.0, 1444.0, 373.0]",
+rxhv0031,total_amount,,1,,unannotated_in_inv_cdip,16042.50,,unknown_unannotated_gt,"@ TOTAL DUE: $16,042.50","[1313.0, 1828.0, 1471.0, 1857.0]",
+rzfp0026,total_amount,,1,,unannotated_in_inv_cdip,13000.00,,unknown_unannotated_gt,"TOTAL DUE: $13,000.00 \\ i ly.","[730.0, 922.0, 868.0, 951.0]",
+sfbx0063,invoice_number,1,1,10052 R,annotated,10052,0.3545,ocr_char_error,TNVOICE NO. | 10052 R,"[1327.0, 1045.0, 1394.0, 1061.0]","[1322.0, 1039.0, 1430.0, 1067.0]"
+sfbx0063,invoice_date,1,1,9/01/87,annotated,09/11/1987,0.0,ocr_char_error,THVOTGE DATE | piguies i 9/11/87,"[1115.0, 1043.0, 1224.0, 1075.0]","[930.0, 1039.0, 1031.0, 1062.0]"
+sfbx0063,amount_due,,1,,unannotated_in_inv_cdip,11804.80,,unknown_unannotated_gt,"AGENCY COPY. ORIGINAL Hf y hy | &7 PAY THIS AMOUNT ——2| 11,804.80","[1369.0, 1734.0, 1490.0, 1752.0]",
+smmk0117,invoice_number,1,1,330589,annotated,50225-00,0.0,wrong_nearby_candidate,BILL TO # 50225-00,"[1180.0, 987.0, 1331.0, 1009.0]","[688.0, 691.0, 808.0, 720.0]"
+smmk0117,amount_due,,1,,unannotated_in_inv_cdip,949.50,,unknown_unannotated_gt,$949.50,"[1028.0, 1239.0, 1156.0, 1265.0]",
+smmk0117,total_amount,1,1,$949.50,annotated,949.50,0.0,wrong_bbox,$949.50,"[1028.0, 1239.0, 1156.0, 1265.0]","[1356.0, 2006.0, 1496.0, 2038.0]"
+smnp0031,amount_due,1,1,$177.89,annotated,169.64,0.0,repeated_amount_ambiguity,169.64,"[2113.0, 1287.0, 2245.0, 1318.0]","[2080.0, 2071.0, 2257.0, 2117.0]"
+smnp0031,total_amount,,1,,unannotated_in_inv_cdip,169.64,,unknown_unannotated_gt,169.64,"[2113.0, 1287.0, 2245.0, 1318.0]",
+snmp0115,invoice_number,1,2,4817,annotated,881-5600,0.0,wrong_nearby_candidate,‘5516 i516 e Nicholson’ BIONETICS eto Lane : OP INVOICE ae ‘ - AND CORRESPONDENCE | 301- 881-5600,"[215.0, 331.0, 330.0, 377.0]","[1323.0, 102.9, 1431.0, 149.9]"
+snmp0115,purchase_order_number,1,,#012A,annotated,,,missing_candidate,,,"[519.0, 1308.0, 605.0, 1334.0]"
+snmp0115,amount_due,,1,,unannotated_in_inv_cdip,1800.00,,unknown_unannotated_gt,"@ $900.00 each = $1,800.00","[723.0, 1405.0, 868.0, 1431.0]",
+snmp0115,total_amount,1,1,1.800.00,annotated,1800.00,0.0,ocr_char_error,"@ $900.00 each = $1,800.00","[723.0, 1405.0, 868.0, 1431.0]","[314.0, 736.0, 451.0, 762.0]"
+symf0145,purchase_order_number,,1,,unannotated_in_inv_cdip,83502,,unknown_unannotated_gt,P.O. Number: | JobNumber: 83502,"[1301.0, 473.0, 1396.0, 495.0]",
+symf0145,amount_due,1,1,5070.00,annotated,70,0.3536,repeated_amount_ambiguity,"' AMT DUE $070 ,00","[1496.0, 1019.0, 1570.0, 1039.0]","[1484.0, 1015.0, 1639.0, 1042.0]"
+symf0145,total_amount,,1,,unannotated_in_inv_cdip,970.00,,unknown_unannotated_gt,970.00,"[1496.0, 827.0, 1630.0, 848.0]",
+szkp0031,invoice_number,1,1,C003772,annotated,01942-9000,0.0,wrong_nearby_candidate,NUMBER | 01942-9000 10/29/87,"[1997.0, 598.0, 2240.0, 646.0]","[2826.0, 602.0, 3040.0, 646.0]"
+szkp0031,amount_due,,1,,unannotated_in_inv_cdip,704.00,,unknown_unannotated_gt,704.00,"[3056.0, 1160.0, 3214.0, 1192.0]",
+szkp0031,total_amount,1,1,1213.60,annotated,704.00,0.0,repeated_amount_ambiguity,704.00,"[3056.0, 1160.0, 3214.0, 1192.0]","[2984.0, 1952.0, 3190.0, 1996.0]"
+tflj0110,total_amount,1,1,"$13,425.00",annotated,13425.00,0.0,wrong_bbox,"BALANCE:..... $13,425.00","[940.0, 1529.0, 1101.0, 1560.0]","[1231.0, 1235.0, 1398.0, 1267.0]"
+tfnh0039,invoice_number,,4,,unannotated_in_inv_cdip,736569374,,unknown_unannotated_gt,ABIL NO | 736569374 AMOUNT.,"[1575.0, 974.0, 1677.0, 988.0]",
+tfnh0039,purchase_order_number,,3,,unannotated_in_inv_cdip,736569245,,unknown_unannotated_gt,"ECRNE . aan, Po'8o E NOMAD 'O. eaareen” BOX parntint 662, To SEATTLE, THLE. WA TSS 9815: WAM ORIGINAL 5/05/89 OATE SHIPPED DCA INVOICE AINILL 736569256 NUMBER: ni TREES iRBORNI 'e PO euaneaen 7.0 AURIS 80x BOx Raion 682, B01, SEATTLE, SEATTLE, otare WA batoss SOTIT WAHUIIT e000 = ORIGINAL 5/05/89 ‘DATE SHIPPED DCA INVOICE AIRBILL 736569245 HUMBER","[1880.0, 463.0, 1979.0, 477.0]",
+tfnh0039,invoice_date,1,2,4/17/89,annotated,05/01/1989,0.0,multipage_aggregation_error,INVOICE DATE | 5/01/89,"[329.0, 369.0, 453.0, 389.0]","[229.0, 431.0, 367.0, 458.0]"
+tfnh0039,due_date,1,6,5/02/89,annotated,1989-05-23,0.0,multipage_aggregation_error,DUE DATE | 5/23/89 ®@,"[1937.0, 149.0, 2017.0, 164.0]","[1762.3, 335.7, 1943.7, 355.8]"
+tfnh0039,amount_due,,6,,unannotated_in_inv_cdip,15.00,,unknown_unannotated_gt,PAY THiS AMOUNT | 15.00,"[1798.0, 149.0, 1852.0, 162.0]",
+tfnh0039,total_amount,1,6,8.50,annotated,15.00,0.0,multipage_aggregation_error,PAY THiS AMOUNT | 15.00,"[1798.0, 149.0, 1852.0, 162.0]","[1494.1, 334.1, 1608.1, 353.4]"
+thgp0041,purchase_order_number,,1,,unannotated_in_inv_cdip,01926000401,,unknown_unannotated_gt,SALES ORDER NUMBER | 01926000401,"[105.0, 705.0, 270.0, 730.0]",
+thgp0041,invoice_date,1,1,09-08-85,annotated,09/08/1985,0.0,wrong_bbox,INVOICE DATE: 09-08-85,"[1360.0, 1631.0, 1470.0, 1650.0]","[1355.0, 527.0, 1471.0, 545.0]"
+thgp0041,due_date,1,,10-08-85,annotated,,,missing_candidate,,,"[459.0, 925.0, 596.0, 949.0]"
+thgp0041,amount_due,1,1,$864.05,annotated,767.00,0.0,repeated_amount_ambiguity,AMOUNT DUE | 767.00,"[1210.0, 665.0, 1342.0, 701.0]","[1191.0, 923.0, 1306.0, 952.0]"
+thgp0041,total_amount,,1,,unannotated_in_inv_cdip,831.00,,unknown_unannotated_gt,INVOICE TOTALS (CURRENT PAGE) 831.00,"[1210.0, 767.0, 1301.0, 793.0]",
+thvd0030,invoice_number,1,1,71233,annotated,366,0.0,wrong_nearby_candidate,"Newsletter, Number 366, September 18,","[868.0, 1326.0, 954.0, 1365.0]","[2148.0, 275.0, 2353.0, 343.0]"
+thvd0030,amount_due,,2,,unannotated_in_inv_cdip,413.96,,unknown_unannotated_gt,$413.96,"[2016.0, 2856.0, 2178.0, 2894.0]",
+thvd0030,total_amount,1,2,$494.53,annotated,413.96,0.0,multipage_aggregation_error,— TOTAL $413.96,"[2016.0, 2856.0, 2178.0, 2894.0]","[2016.0, 2887.7, 2193.4, 2927.7]"
+tjcv0027,amount_due,,1,,unannotated_in_inv_cdip,33.75,,unknown_unannotated_gt,33.75,"[2305.0, 2637.0, 2385.0, 2661.0]",
+tjxp0031,invoice_number,1,1,CS39593,annotated,5434/87,0.0,wrong_nearby_candidate,INVOICE | CS | 5434/87| CS$39593,"[245.0, 851.0, 436.0, 886.0]","[461.0, 847.0, 666.0, 894.0]"
+tjxp0031,invoice_date,1,,5/31/87,annotated,,,missing_candidate,,,"[243.0, 845.0, 440.0, 889.0]"
+tjxp0031,amount_due,,1,,unannotated_in_inv_cdip,315.35,,unknown_unannotated_gt,315.35,"[1785.0, 2057.0, 1949.0, 2103.0]",
+tkff0071,invoice_number,1,1,12891,annotated,O1/1S/95,0.0,wrong_nearby_candidate,IRVOICE DATE | O1/1S/95,"[819.0, 386.0, 915.0, 401.0]","[1011.0, 382.0, 1088.0, 405.0]"
+tkff0071,invoice_date,1,1,01/15/85,annotated,1985-01-15,0.0,wrong_bbox,PIR “LRTB 01/15/85,"[1310.0, 540.0, 1407.0, 554.0]","[817.0, 381.0, 919.0, 406.0]"
+tkff0071,amount_due,1,,48348.00,annotated,,,missing_candidate,,,"[1384.0, 603.0, 1490.0, 620.0]"
+tkkk0010,invoice_number,1,1,00902,annotated,FL0SO,0.0,wrong_nearby_candidate,INVOICE NO. OOF FL0SO,"[1366.0, 565.0, 1445.0, 581.0]","[1193.0, 564.0, 1283.0, 581.0]"
+tkkk0010,invoice_date,1,1,4-08-93,annotated,1993-04-26,0.0,wrong_nearby_candidate,DATE | 4-26-93,"[1214.0, 621.0, 1328.0, 639.0]","[1211.0, 592.0, 1331.0, 611.0]"
+tkkk0010,amount_due,,1,,unannotated_in_inv_cdip,4581.24,,unknown_unannotated_gt,"4,581.24","[1430.0, 872.0, 1560.0, 891.0]",
+tkkk0010,total_amount,1,1,"40,013.81",annotated,4581.24,0.0,repeated_amount_ambiguity,"4,581.24","[1430.0, 872.0, 1560.0, 891.0]","[1409.0, 981.0, 1565.0, 1010.0]"
+tnfm0044,amount_due,,1,,unannotated_in_inv_cdip,508.95,,unknown_unannotated_gt,Lee $ 508.95,"[1051.0, 900.0, 1176.0, 926.0]",
+tnvf0145,total_amount,,1,,unannotated_in_inv_cdip,1420.02,,unknown_unannotated_gt,1420.02,"[1408.0, 1979.0, 1540.0, 2004.0]",
+tphh0144,invoice_number,1,7,#805728,annotated,806672,0.0,multipage_aggregation_error,Invoice #806672,"[873.0, 469.0, 975.0, 491.0]","[833.0, 454.0, 938.0, 478.0]"
+tphh0144,invoice_date,1,3,"December 20, 1982",annotated,1983-02-22,0.0,wrong_nearby_candidate,"February 22, 1983","[765.0, 200.0, 1013.0, 225.0]","[711.0, 193.0, 971.0, 218.0]"
+tphh0144,due_date,1,6,"December 30, 1982",annotated,1983-05-30,0.0,multipage_aggregation_error,"| New York, New York 10017 Due Date: May 30, 1983","[924.0, 239.0, 1101.0, 261.0]","[881.0, 252.0, 1135.0, 274.0]"
+tphh0144,amount_due,,2,,unannotated_in_inv_cdip,2677.58,,unknown_unannotated_gt,"pay this amount $2,677.58","[1315.0, 1604.0, 1445.0, 1628.0]",
+tphh0144,total_amount,1,2,"$3,986.47",annotated,2677.58,0.0,multipage_aggregation_error,"pay this amount $2,677.58","[1315.0, 1604.0, 1445.0, 1628.0]","[1284.0, 1605.0, 1427.0, 1629.0]"
+tydw0051,purchase_order_number,1,1,1309-5201,annotated,73228,0.0,wrong_nearby_candidate,Job Number: 73228,"[1875.0, 664.0, 2009.0, 698.0]","[1843.0, 566.0, 2104.0, 617.0]"
+tydw0051,total_amount,1,1,203.52,annotated,203.52,0.4929,wrong_bbox,TOTAL INVOICE 203.52,"[2190.0, 1661.0, 2352.0, 1694.0]","[2174.0, 1648.0, 2361.0, 1706.0]"
+tyvk0067,invoice_number,1,1,R068B,annotated,ROG8B,0.6452,ocr_char_error,INVOICE NO. ROG8B,"[1318.0, 709.0, 1396.0, 729.0]","[1316.0, 708.0, 1409.0, 734.0]"
+tyvk0067,amount_due,1,1,"$8, 864.47",annotated,6354.83,0.0,wrong_nearby_candidate,"$6,354.83","[1141.0, 974.0, 1284.0, 1002.0]","[1428.0, 1105.0, 1589.0, 1135.0]"
+tyvk0067,total_amount,,1,,unannotated_in_inv_cdip,7708.41,,unknown_unannotated_gt,"Total Direct Costs $7,708.41","[1142.0, 1040.0, 1282.0, 1070.0]",
+tzgv0061,invoice_number,,1,,unannotated_in_inv_cdip,SEA07179,,unknown_unannotated_gt,Invoice No. | SEA07179,"[64.0, 920.0, 212.0, 959.0]",
+tzgv0061,purchase_order_number,,1,,unannotated_in_inv_cdip,82250080398,,unknown_unannotated_gt,Customer No. SEA-HAGE | 82250080398,"[534.0, 724.0, 788.0, 748.0]",
+tzgv0061,amount_due,,2,,unannotated_in_inv_cdip,21632.87,,unknown_unannotated_gt,"$21,632.87","[1348.0, 2046.0, 1532.0, 2071.0]",
+tzgv0061,total_amount,1,2,"$21, 632.87",annotated,21632.87,0.0,wrong_page,"$21,632.87","[1348.0, 2046.0, 1532.0, 2071.0]","[1328.0, 327.0, 1525.0, 360.0]"
+xlwv0042,invoice_number,1,1,H067557H,annotated,72550-1,0.0,wrong_nearby_candidate,INVOICE NUMBER: | HO67557H | CUSTOMER NUMBER: 72550-1,"[1296.0, 380.0, 1386.0, 399.0]","[1291.0, 321.0, 1408.0, 350.0]"
+xlwv0042,purchase_order_number,1,1,NONE,annotated,30,0.0,wrong_nearby_candidate,CUSTOMER P.O. NO.: NONE | TERMS: NET 30 DAYS,"[779.0, 514.0, 803.0, 533.0]","[1288.0, 429.0, 1351.0, 458.0]"
+xlwv0042,amount_due,,2,,unannotated_in_inv_cdip,175.00,,unknown_unannotated_gt,_{_175.00,"[1414.0, 966.0, 1560.0, 1009.0]",
+xtmh0034,invoice_date,1,,"February 14, 1991",annotated,,,missing_candidate,,,"[1747.0, 241.0, 2158.0, 296.0]"
+xtmh0034,amount_due,,1,,unannotated_in_inv_cdip,4174.59,,unknown_unannotated_gt,"$ 4,174.59","[2034.0, 1377.0, 2269.0, 1425.0]",
+xxbc0146,purchase_order_number,1,1,17264,annotated,o1108,0.0,wrong_nearby_candidate,CUSTOMER 1.0. | o1108 | $T,"[1216.0, 520.0, 1295.0, 547.0]","[494.0, 529.0, 581.0, 557.0]"
+xxbc0146,amount_due,,1,,unannotated_in_inv_cdip,7147.00,,unknown_unannotated_gt,7147.00,"[995.0, 853.0, 1119.0, 872.0]",
+xxbc0146,total_amount,1,1,"8,056.24",annotated,56.24,0.5358,ocr_char_error,"1 : INVOICE TOVAL @,056.24","[1343.0, 1060.0, 1468.0, 1079.0]","[1333.0, 1053.0, 1476.0, 1084.0]"
+xxbc0146,total_tax,1,1,284.70,annotated,7147.00,0.0,wrong_nearby_candidate,i 4% TAX ON 7147.00 TAX 284.70,"[995.0, 853.0, 1119.0, 872.0]","[1368.0, 848.0, 1477.0, 874.0]"
+yjhd0006,invoice_number,1,1,51782,annotated,81782,0.5684,ocr_char_error,INVOICE # 81782,"[1331.0, 328.0, 1401.0, 347.0]","[1327.0, 323.0, 1405.0, 353.0]"
+yjhd0006,purchase_order_number,1,,Verbal-Teen H.I.P.,annotated,,,missing_candidate,,,"[548.0, 679.0, 781.0, 710.0]"
+yjhd0006,amount_due,,1,,unannotated_in_inv_cdip,480.00,,unknown_unannotated_gt,$480.00,"[1394.0, 1805.0, 1507.0, 1833.0]",
+ylfh0144,invoice_date,1,,"November 17, 1983",annotated,,,missing_candidate,,,"[735.0, 231.0, 998.0, 264.0]"
+ylfh0144,amount_due,,1,,unannotated_in_inv_cdip,6000.00,,unknown_unannotated_gt,"pay this amount | $6,000.00","[1288.0, 1740.0, 1419.0, 1763.0]",
+ymlb0132,invoice_number,1,2,155534-003,annotated,155534-003,0.0,wrong_page,INVOICE NO. 155534-003,"[1175.0, 293.0, 1343.0, 312.0]","[1169.0, 287.0, 1348.0, 309.0]"
+ymlb0132,invoice_date,1,2,10/11/90,annotated,10/11/1990,0.0,wrong_page,BATUS INC DATE 10/11/90,"[1175.0, 320.0, 1308.0, 345.0]","[1164.0, 310.0, 1313.0, 339.0]"
+ymlb0132,total_amount,1,,"14,037.30CR",annotated,,,missing_candidate,,,"[1221.0, 343.0, 1421.0, 368.0]"
+yxwd0056,invoice_number,1,1,82-166,annotated,672-2000,0.0,wrong_nearby_candidate,INVOICE | (212) 672-2000,"[1060.0, 334.0, 1178.0, 357.0]","[1128.0, 511.0, 1250.0, 535.0]"
+yxwd0056,amount_due,,1,,unannotated_in_inv_cdip,200000.00,,unknown_unannotated_gt,"* 200,000.00","[1392.0, 1320.0, 1578.0, 1346.0]",
+zfkj0110,amount_due,,1,,unannotated_in_inv_cdip,2050.00,,unknown_unannotated_gt,"$ 2,050.00","[1199.0, 1068.0, 1362.0, 1098.0]",
+zfvb0105,invoice_number,1,1,00808A,annotated,90808A,0.6971,ocr_char_error,DATE INVOICENO. — 90808A 69884,"[1253.0, 420.0, 1332.0, 438.0]","[1248.0, 417.0, 1333.0, 441.0]"
+zfvb0105,due_date,1,,5-26-92,annotated,,,missing_candidate,,,"[1250.0, 472.0, 1348.0, 494.0]"
+zfvb0105,amount_due,,1,,unannotated_in_inv_cdip,7225.51,,unknown_unannotated_gt,"CASH DISCOUNT NOT APPLICABLE PLEASE [PAY THIS AMOUNT 7,225.51","[1490.0, 774.0, 1592.0, 794.0]",
+zfvn0094,purchase_order_number,,1,,unannotated_in_inv_cdip,01-44644,,unknown_unannotated_gt,JOB NUMBER | 01-44644,"[1360.0, 326.0, 1458.0, 348.0]",
+zfvn0094,total_amount,,1,,unannotated_in_inv_cdip,3566.70,,unknown_unannotated_gt,"Durham, NC 27705 TOTAL DUE : 3,566.70","[1172.0, 1727.0, 1294.0, 1746.0]",
+zlfd0006,invoice_number,1,1,348,annotated,2Take10,0.0,wrong_nearby_candidate,Invoice Invoice IN Number: Date: WOUCTE eision | Weber Shandwick - 2Take10,"[535.0, 419.0, 649.0, 441.0]","[1320.0, 392.0, 1376.0, 416.0]"
+zlfd0006,invoice_date,1,,6/4/02,annotated,,,missing_candidate,,,"[1274.0, 429.0, 1375.0, 456.0]"
+zlfd0006,total_amount,1,1,$540.00,annotated,540.00,0.0,wrong_bbox,"Remit to: Larsen Interactive, Inc. TOTAL DUE $540.00","[1287.0, 1749.0, 1373.0, 1770.0]","[1285.0, 1706.0, 1378.0, 1734.0]"
+zmxf0112,invoice_number,,1,,unannotated_in_inv_cdip,12/91,,unknown_unannotated_gt,Invoice no. 12/91,"[500.0, 814.0, 593.0, 842.0]",
+zmxf0112,invoice_date,1,,30 Aug. 91,annotated,,,missing_candidate,,,"[1437.0, 641.0, 1615.0, 678.0]"
+zmxf0112,amount_due,,1,,unannotated_in_inv_cdip,0.89,,unknown_unannotated_gt,HIR\ BOR C.89:,"[852.0, 2159.0, 902.0, 2177.0]",
+zmxf0112,total_amount,1,1,8.554,annotated,0.89,0.0,repeated_amount_ambiguity,HIR\ BOR C.89:,"[852.0, 2159.0, 902.0, 2177.0]","[1342.0, 1247.0, 1455.0, 1276.0]"
+zpgl0036,invoice_number,1,2,418001581,annotated,418001581,0.0,wrong_page,INVOICE NUMBER: 418001581,"[397.0, 395.0, 563.0, 418.0]","[393.0, 352.0, 572.0, 381.0]"
+zpgl0036,invoice_date,1,1,12/02/91,annotated,12/02/1991,0.0,wrong_bbox,REAT COM CUSTOMER INVOICE DATE: NUMBER: 418151 12/02/91,"[1244.0, 1434.0, 1387.0, 1461.0]","[391.0, 384.0, 550.0, 413.0]"
+zpgl0036,amount_due,1,1,"$1,284.80",annotated,1284.80,0.0,wrong_bbox,"TOTAL AMOUNT DUE: $1,284.80","[1299.0, 1783.0, 1464.0, 1811.0]","[1029.0, 987.0, 1208.0, 1017.0]"
+zpgl0036,total_amount,,1,,unannotated_in_inv_cdip,1284.80,,unknown_unannotated_gt,"TOTAL AMOUNT DUE: $1,284.80","[1299.0, 1783.0, 1464.0, 1811.0]",
+zpgl0036,total_tax,,2,,unannotated_in_inv_cdip,49.51,,unknown_unannotated_gt,WA ST LOCL SALES TAX $49.51,"[1092.0, 1281.0, 1200.0, 1306.0]",
+zsdc0141,invoice_number,1,,17429,annotated,,,missing_candidate,,,"[1217.0, 268.0, 1302.0, 300.0]"
+zsdc0141,purchase_order_number,,1,,unannotated_in_inv_cdip,L0695-H-114d,,unknown_unannotated_gt,JOB NUMBER | H L0695-H-114d,"[1261.0, 451.0, 1419.0, 469.0]",
+zsdc0141,invoice_date,1,1,07/29/88,annotated,1988-07-29,0.4661,wrong_bbox,07/29/88 ra],"[1231.0, 335.0, 1345.0, 352.0]","[1224.0, 325.0, 1350.0, 358.0]"
+zsdc0141,amount_due,1,1,"$48,934.60",annotated,934.40,0.3885,repeated_amount_ambiguity,TOTAL DUE $48) 934.40,"[1383.0, 1301.0, 1467.0, 1320.0]","[1315.0, 1300.0, 1473.0, 1326.0]"
+zsdc0141,total_amount,,1,,unannotated_in_inv_cdip,934.40,,unknown_unannotated_gt,TOTAL DUE $48) 934.40,"[1383.0, 1301.0, 1467.0, 1320.0]",

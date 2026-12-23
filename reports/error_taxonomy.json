@@ -1,0 +1,219 @@
+{
+  "dev_e4_v3_hgb_oof": {
+    "overall": {
+      "exact_joint_match": 287,
+      "wrong_bbox": 132,
+      "missing_candidate": 104,
+      "wrong_nearby_candidate": 96,
+      "ocr_char_error": 48,
+      "repeated_amount_ambiguity": 25,
+      "wrong_page": 24,
+      "multipage_aggregation_error": 15,
+      "wrong_field_selected": 2
+    },
+    "by_field": {
+      "invoice_number": {
+        "exact_joint_match": 74,
+        "wrong_nearby_candidate": 37,
+        "wrong_bbox": 34,
+        "ocr_char_error": 32,
+        "wrong_page": 6,
+        "missing_candidate": 6,
+        "multipage_aggregation_error": 4,
+        "wrong_field_selected": 1
+      },
+      "purchase_order_number": {
+        "wrong_nearby_candidate": 15,
+        "missing_candidate": 13,
+        "exact_joint_match": 12,
+        "wrong_page": 3,
+        "ocr_char_error": 3,
+        "wrong_field_selected": 1,
+        "wrong_bbox": 1
+      },
+      "invoice_date": {
+        "exact_joint_match": 86,
+        "missing_candidate": 47,
+        "wrong_bbox": 31,
+        "wrong_nearby_candidate": 21,
+        "wrong_page": 7,
+        "multipage_aggregation_error": 6,
+        "ocr_char_error": 1
+      },
+      "due_date": {
+        "exact_joint_match": 13,
+        "missing_candidate": 7,
+        "wrong_page": 3,
+        "wrong_bbox": 3,
+        "multipage_aggregation_error": 2,
+        "wrong_nearby_candidate": 1
+      },
+      "amount_due": {
+        "exact_joint_match": 42,
+        "wrong_bbox": 20,
+        "repeated_amount_ambiguity": 8,
+        "wrong_nearby_candidate": 6,
+        "ocr_char_error": 6,
+        "missing_candidate": 6,
+        "wrong_page": 1
+      },
+      "total_amount": {
+        "exact_joint_match": 42,
+        "wrong_bbox": 38,
+        "repeated_amount_ambiguity": 14,
+        "wrong_nearby_candidate": 13,
+        "missing_candidate": 8,
+        "ocr_char_error": 5,
+        "wrong_page": 4,
+        "multipage_aggregation_error": 2
+      },
+      "total_tax": {
+        "exact_joint_match": 18,
+        "missing_candidate": 17,
+        "wrong_bbox": 5,
+        "repeated_amount_ambiguity": 3,
+        "wrong_nearby_candidate": 3,
+        "multipage_aggregation_error": 1,
+        "ocr_char_error": 1
+      }
+    }
+  },
+  "test_baseline": {
+    "overall": {
+      "missing_candidate": 396,
+      "exact_joint_match": 51,
+      "wrong_nearby_candidate": 31,
+      "ocr_char_error": 19,
+      "wrong_bbox": 17,
+      "wrong_page": 10,
+      "multipage_aggregation_error": 3,
+      "repeated_amount_ambiguity": 2
+    },
+    "by_field": {
+      "invoice_number": {
+        "missing_candidate": 77,
+        "exact_joint_match": 21,
+        "ocr_char_error": 16,
+        "wrong_nearby_candidate": 15,
+        "wrong_bbox": 7,
+        "wrong_page": 5,
+        "multipage_aggregation_error": 2
+      },
+      "purchase_order_number": {
+        "missing_candidate": 14,
+        "wrong_nearby_candidate": 12,
+        "exact_joint_match": 6,
+        "wrong_page": 2,
+        "ocr_char_error": 2,
+        "wrong_bbox": 1
+      },
+      "invoice_date": {
+        "missing_candidate": 114,
+        "exact_joint_match": 17,
+        "wrong_bbox": 5,
+        "wrong_nearby_candidate": 4,
+        "wrong_page": 1,
+        "ocr_char_error": 1,
+        "multipage_aggregation_error": 1
+      },
+      "due_date": {
+        "missing_candidate": 25,
+        "exact_joint_match": 1
+      },
+      "amount_due": {
+        "missing_candidate": 55,
+        "exact_joint_match": 2,
+        "wrong_page": 1
+      },
+      "total_amount": {
+        "missing_candidate": 89,
+        "wrong_bbox": 4,
+        "exact_joint_match": 2,
+        "wrong_page": 1,
+        "repeated_amount_ambiguity": 1
+      },
+      "total_tax": {
+        "missing_candidate": 22,
+        "exact_joint_match": 2,
+        "repeated_amount_ambiguity": 1
+      }
+    }
+  },
+  "test_final": {
+    "overall": {
+      "exact_joint_match": 205,
+      "wrong_bbox": 93,
+      "missing_candidate": 74,
+      "wrong_nearby_candidate": 65,
+      "ocr_char_error": 38,
+      "repeated_amount_ambiguity": 22,
+      "wrong_page": 18,
+      "multipage_aggregation_error": 13,
+      "wrong_field_selected": 1
+    },
+    "by_field": {
+      "invoice_number": {
+        "exact_joint_match": 50,
+        "wrong_nearby_candidate": 32,
+        "wrong_bbox": 27,
+        "ocr_char_error": 22,
+        "wrong_page": 5,
+        "missing_candidate": 4,
+        "multipage_aggregation_error": 3
+      },
+      "purchase_order_number": {
+        "exact_joint_match": 12,
+        "wrong_nearby_candidate": 8,
+        "missing_candidate": 8,
+        "ocr_char_error": 4,
+        "wrong_page": 3,
+        "wrong_bbox": 2
+      },
+      "invoice_date": {
+        "exact_joint_match": 78,
+        "missing_candidate": 27,
+        "wrong_bbox": 18,
+        "wrong_nearby_candidate": 11,
+        "wrong_page": 6,
+        "ocr_char_error": 2,
+        "multipage_aggregation_error": 1
+      },
+      "due_date": {
+        "missing_candidate": 14,
+        "exact_joint_match": 7,
+        "wrong_bbox": 2,
+        "multipage_aggregation_error": 2,
+        "wrong_nearby_candidate": 1
+      },
+      "amount_due": {
+        "exact_joint_match": 18,
+        "wrong_bbox": 14,
+        "repeated_amount_ambiguity": 8,
+        "wrong_nearby_candidate": 7,
+        "missing_candidate": 6,
+        "ocr_char_error": 3,
+        "multipage_aggregation_error": 1,
+        "wrong_page": 1
+      },
+      "total_amount": {
+        "exact_joint_match": 34,
+        "wrong_bbox": 26,
+        "repeated_amount_ambiguity": 13,
+        "multipage_aggregation_error": 6,
+        "missing_candidate": 6,
+        "ocr_char_error": 5,
+        "wrong_nearby_candidate": 4,
+        "wrong_page": 3
+      },
+      "total_tax": {
+        "missing_candidate": 9,
+        "exact_joint_match": 6,
+        "wrong_bbox": 4,
+        "ocr_char_error": 2,
+        "wrong_nearby_candidate": 2,
+        "wrong_field_selected": 1,
+        "repeated_amount_ambiguity": 1
+      }
+    }
+  }
+}

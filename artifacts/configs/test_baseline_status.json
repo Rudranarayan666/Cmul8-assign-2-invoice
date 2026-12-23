@@ -1,0 +1,28 @@
+{
+  "generated_at_utc": "2026-12-23T06:38:47.981307+00:00",
+  "split": "test",
+  "system": "baseline",
+  "mode_used": "baseline",
+  "preprocess_mode": "original",
+  "strict_abstain": false,
+  "git_commit": "aec11cc9c20560b6b21a53a5bd1d48759cbdafab",
+  "split_manifest_sha256": "18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730",
+  "extraction_jsonl": "artifacts/extractions/test_baseline.jsonl",
+  "extraction_jsonl_sha256": "e7815a8c87b7a135f5f013931207c1095be1ca33cc1c9a6ae90796fd392b4cbd",
+  "proposals_jsonl": "artifacts/predictions/test_baseline_proposals.jsonl",
+  "proposals_jsonl_sha256": "2d7ee437780e6dbdc5dc25b279bad3696e866805b45136d59b42c9be860b134c",
+  "docs_attempted": 150,
+  "docs_completed": 150,
+  "docs_failed": 0,
+  "failed_document_ids": [],
+  "failed_details": [],
+  "total_proposals": 293,
+  "runtime": {
+    "extraction_seconds": 10.457,
+    "avg_ms_per_doc": 69.71,
+    "pages_processed": 229,
+    "peak_rss_mb": 91.9,
+    "gpu_memory_mb": null,
+    "hardware_used": "CPU"
+  }
+}
