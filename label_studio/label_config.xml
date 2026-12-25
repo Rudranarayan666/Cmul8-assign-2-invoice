@@ -9,17 +9,20 @@
     <Label value="total_amount" background="#8c564b"/>
     <Label value="total_tax" background="#e377c2"/>
   </RectangleLabels>
+  <View visibleWhen="region-selected" style="padding: 8px; margin: 6px 0; border: 1px solid #d9d9d9; border-radius: 6px; background: #fafafa;">
+    <Header value="Selected Box Review — edit transcription and pick action" size="6"/>
+    <Choices name="review_action" toName="image" perRegion="true" choice="single" showInline="true">
+      <Choice value="accepted"/>
+      <Choice value="rejected"/>
+      <Choice value="corrected_value"/>
+      <Choice value="corrected_box"/>
+      <Choice value="added_missing_field"/>
+    </Choices>
+    <TextArea name="transcription" toName="image" editable="true" perRegion="true"
+              required="false" maxSubmissions="1" rows="1"
+              placeholder="Exact transcribed value (edit if OCR misread)"/>
+    <TextArea name="reviewer_notes" toName="image" editable="true" perRegion="true"
+              required="false" rows="1" placeholder="Optional reason / note"/>
+  </View>
   <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="false"/>
-  <TextArea name="transcription" toName="image" editable="true" perRegion="true"
-            required="false" maxSubmissions="1" rows="1"
-            placeholder="Exact transcribed value (edit if OCR misread)"/>
-  <Choices name="review_action" toName="image" perRegion="true" showInline="true">
-    <Choice value="accepted"/>
-    <Choice value="rejected"/>
-    <Choice value="corrected_value"/>
-    <Choice value="corrected_box"/>
-    <Choice value="added_missing_field"/>
-  </Choices>
-  <TextArea name="reviewer_notes" toName="image" editable="true" perRegion="true"
-            required="false" rows="1" placeholder="Optional reason / note"/>
 </View>
