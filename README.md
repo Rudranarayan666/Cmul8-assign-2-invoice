@@ -21,7 +21,7 @@ End-to-end, reproducible, local-CPU document-understanding pipeline for extracti
 - **Process Log**: [`PROCESS.md`](PROCESS.md) | **Data Contracts**: [`DATA_CONTRACTS.md`](DATA_CONTRACTS.md) | **Licences**: [`LICENSES_AND_DATA.md`](LICENSES_AND_DATA.md)
 - **Split Rationale**: [`data/splits/split_rationale.md`](data/splits/split_rationale.md) | **Chosen Fields**: [`artifacts/chosen_fields.json`](artifacts/chosen_fields.json)
 - **Label Studio Integration**: [`label_studio/README.md`](label_studio/README.md) | **Evidence & Status**: [`evidence/label_studio/README.md`](evidence/label_studio/README.md)
-- **15-min Demo Guide**: [`evidence/DEMO.md`](evidence/DEMO.md) | **Agent Traces Policy**: [`agent_traces/README.md`](agent_traces/README.md)
+- **15-min Demo Guide**: [`evidence/DEMO.md`](evidence/DEMO.md) | **Agent Traces**: [`agent_traces/README.md`](agent_traces/README.md) ([build](agent_traces/session_2026-12-23_build.jsonl), [audit & remediation](agent_traces/session_2026-12-25_audit_remediation.jsonl))
 
 ## Problem Statement, Dataset Source & Limitations
 - **Dataset**: `salesforce/inv-cdip@80a7c2cfb6838f4a02d04257444b528837d6fda9` (CC BY-NC 4.0) referencing UCSF Industry Documents Library Tobacco Collections PDFs (`https://ucsf-idl-dataset.s3.amazonaws.com/{a}/{b}/{c}/{d}/{id}/{id}.pdf`).
