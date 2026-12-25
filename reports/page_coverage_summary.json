@@ -1,0 +1,47 @@
+{
+  "generated_at_utc": "2026-12-25T17:36:30.429230+00:00",
+  "git_commit": "79358d8b024351c3921e8d178507befea7bcb4e1",
+  "note": "Additive per-page coverage sidecars preserving frozen prediction/proposal JSONLs byte-for-byte.",
+  "splits": {
+    "dev_baseline": {
+      "coverage_file": "artifacts/coverage/dev_baseline_page_coverage.jsonl",
+      "source_proposals_file": "artifacts/proposals/dev_baseline.jsonl",
+      "source_proposals_sha256": "4ca30d1f2dfa80dba08281498a9d28ebceb9d825b933ab9682fed138bdefd133",
+      "docs_total": 200,
+      "pages_total": 312,
+      "pages_with_proposals": 194,
+      "pages_no_proposal": 118,
+      "pages_ocr_missing": 0
+    },
+    "dev_final": {
+      "coverage_file": "artifacts/coverage/dev_final_page_coverage.jsonl",
+      "source_proposals_file": "artifacts/proposals/dev.jsonl",
+      "source_proposals_sha256": "0e9ce7afc72aa45e880a6074c152e735a930ef055be5687e3aa59d80eeb7bc0d",
+      "docs_total": 200,
+      "pages_total": 312,
+      "pages_with_proposals": 303,
+      "pages_no_proposal": 9,
+      "pages_ocr_missing": 0
+    },
+    "test_baseline": {
+      "coverage_file": "artifacts/coverage/test_baseline_page_coverage.jsonl",
+      "source_proposals_file": "artifacts/predictions/test_baseline_proposals.jsonl",
+      "source_proposals_sha256": "2d7ee437780e6dbdc5dc25b279bad3696e866805b45136d59b42c9be860b134c",
+      "docs_total": 150,
+      "pages_total": 229,
+      "pages_with_proposals": 167,
+      "pages_no_proposal": 62,
+      "pages_ocr_missing": 0
+    },
+    "test_final": {
+      "coverage_file": "artifacts/coverage/test_final_page_coverage.jsonl",
+      "source_proposals_file": "artifacts/predictions/test_final_proposals.jsonl",
+      "source_proposals_sha256": "a9c8377bda8be5f43bd64f40e5401033fa39b02cd4d714d1a328164bcd5ebc7d",
+      "docs_total": 150,
+      "pages_total": 229,
+      "pages_with_proposals": 222,
+      "pages_no_proposal": 7,
+      "pages_ocr_missing": 0
+    }
+  }
+}
