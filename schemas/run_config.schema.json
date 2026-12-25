@@ -7,7 +7,6 @@
     "git_commit",
     "split_manifest_sha256",
     "python_version",
-    "timestamp_utc",
     "fields",
     "render_dpi",
     "ocr_engine",
@@ -16,12 +15,19 @@
     "normalization_version",
     "scoring_version"
   ],
+  "anyOf": [
+    { "required": ["timestamp_utc"] },
+    { "required": ["frozen_at_utc"] }
+  ],
   "properties": {
     "git_commit": { "type": "string" },
+    "split_git_commit": { "type": "string" },
     "split_manifest_sha256": { "type": "string" },
+    "split_manifest_canonical_lf_sha256": { "type": "string" },
     "python_version": { "type": "string" },
     "uv_lock_sha256": { "type": ["string", "null"] },
     "timestamp_utc": { "type": "string" },
+    "frozen_at_utc": { "type": "string" },
     "fields": { "type": "array", "items": { "type": "string" } },
     "render_dpi": { "type": "integer", "minimum": 72 },
     "ocr_engine": { "type": "string" },

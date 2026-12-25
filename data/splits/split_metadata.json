@@ -216,5 +216,10 @@
   "unique_vendor_proxy_groups_dev": 60,
   "unique_vendor_proxy_groups_test": 57,
   "manifest_csv_sha256": "18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730",
-  "manifest_json_sha256": "e1426aee864308bc697b6c1e8e94f3a9fd60ed7e295f457fd56463001f415c8e"
+  "manifest_json_sha256": "e1426aee864308bc697b6c1e8e94f3a9fd60ed7e295f457fd56463001f415c8e",
+  "manifest_csv_canonical_lf_sha256": "08636fd3f9dc5291f17663e5dabfbf463027de2504faaf7e97ae4c2f8a6bc071",
+  "manifest_json_canonical_lf_sha256": "a815ed1591a8e405627ffa5bc6e8c1049c7433e2948af64bf597d3ca03a3de4c",
+  "split_git_commit": "a84fe63ba8ae247890d7d9dffecd33a659a1bce3",
+  "split_git_tag": "split-freeze-v1",
+  "hash_note": "Original manifest_csv_sha256/manifest_json_sha256 reflect Windows CRLF working-copy bytes recorded at creation. Canonical LF hashes match Git object store identically across all commits."
 }

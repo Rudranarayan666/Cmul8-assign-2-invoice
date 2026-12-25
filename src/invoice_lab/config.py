@@ -92,6 +92,12 @@ def sha256_file(path: pathlib.Path) -> str:
     return h.hexdigest()
 
 
+def sha256_file_canonical_lf(path: pathlib.Path) -> str:
+    """Compute SHA256 after normalizing CRLF/CR line endings to LF for cross-platform parity."""
+    raw = path.read_bytes().replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+    return hashlib.sha256(raw).hexdigest()
+
+
 def git_commit_hash(repo_root: pathlib.Path | None = None) -> str:
     root = repo_root or PROJECT_ROOT
     try:
@@ -130,4 +136,10 @@ def doc_landing_url(doc_id: str) -> str:
 def resolve_split_manifest_sha256() -> str | None:
     if SPLIT_MANIFEST_CSV.exists():
         return sha256_file(SPLIT_MANIFEST_CSV)
+    return None
+
+
+def resolve_split_manifest_canonical_lf_sha256() -> str | None:
+    if SPLIT_MANIFEST_CSV.exists():
+        return sha256_file_canonical_lf(SPLIT_MANIFEST_CSV)
     return None

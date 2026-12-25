@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "recorded_at_utc": "2026-12-25T17:35:00+00:00",
+  "post_freeze_note": "Additive provenance addendum created after final-solution-freeze-v1 (aec11cc). Original artifacts/final_solution_config.json is intentionally unmodified to preserve final_config_sha256 recorded in artifacts/test_prediction_hashes.json.",
+  "split_git_commit": "a84fe63ba8ae247890d7d9dffecd33a659a1bce3",
+  "split_git_tag": "split-freeze-v1",
+  "solution_freeze_commit": "aec11cc9c20560b6b21a53a5bd1d48759cbdafab",
+  "solution_freeze_tag": "final-solution-freeze-v1",
+  "solution_parent_code_commit": "c3890cf0f3c341b751c019d9ae118100ce003377",
+  "final_solution_config_path": "artifacts/final_solution_config.json",
+  "final_solution_config_sha256": "38770bbf4be367079b66bbcfba6ffa5698d952a9e88475dae3a4c2a1401e484e",
+  "split_manifest_csv_path": "data/splits/frozen_split_manifest.csv",
+  "split_manifest_csv_windows_crlf_sha256": "18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730",
+  "split_manifest_csv_canonical_lf_sha256": "08636fd3f9dc5291f17663e5dabfbf463027de2504faaf7e97ae4c2f8a6bc071",
+  "split_manifest_json_windows_crlf_sha256": "e1426aee864308bc697b6c1e8e94f3a9fd60ed7e295f457fd56463001f415c8e",
+  "split_manifest_json_canonical_lf_sha256": "a815ed1591a8e405627ffa5bc6e8c1049c7433e2948af64bf597d3ca03a3de4c",
+  "candidate_ranker_exact_metadata": {
+    "role": "candidate_ranker",
+    "path": "artifacts/configs/ranker_hgb.pkl",
+    "sha256": "2fd9a9f8e87637c9aab74bb399f9e7323ec6239031d3bc58ff217ce684186886",
+    "license": "BSD-3-Clause (scikit-learn)",
+    "scikit_learn_version": "1.9.1",
+    "pipeline_type": "sklearn.pipeline.Pipeline",
+    "steps": [
+      {
+        "name": "imputer",
+        "class": "SimpleImputer",
+        "strategy": "constant",
+        "fill_value": 0.0
+      },
+      {
+        "name": "clf",
+        "class": "HistGradientBoostingClassifier",
+        "n_iter_": 160,
+        "n_trees": 160,
+        "total_nodes": 3802,
+        "total_leaves": 1981,
+        "max_iter": 160,
+        "max_depth": 4,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 12,
+        "learning_rate": 0.05,
+        "l2_regularization": 1.0,
+        "max_bins": 255,
+        "loss": "log_loss",
+        "early_stopping": "auto",
+        "random_state": 20261223
+      }
+    ],
+    "notes": "Read directly from frozen artifacts/configs/ranker_hgb.pkl via read-only pickle load; model file unmodified."
+  }
+}

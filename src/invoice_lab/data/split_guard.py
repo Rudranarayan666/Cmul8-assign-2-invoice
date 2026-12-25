@@ -15,6 +15,7 @@ from invoice_lab.config import (
     SPLIT_MANIFEST_JSON,
     TEST_SET_LIST_PATH,
     sha256_file,
+    sha256_file_canonical_lf,
     utc_now_iso,
 )
 
@@ -183,8 +184,10 @@ def validate_split_manifest(
     # Check CSV and JSON parity if JSON exists.
     json_matches_csv = None
     json_sha = None
+    json_lf_sha = None
     if json_path.exists():
         json_sha = sha256_file(json_path)
+        json_lf_sha = sha256_file_canonical_lf(json_path)
         j_records = load_split_manifest(json_path)
         csv_pairs = {(r.document_id, r.split, r.duplicate_group_id) for r in records}
         json_pairs = {(r.document_id, r.split, r.duplicate_group_id) for r in j_records}
@@ -202,7 +205,9 @@ def validate_split_manifest(
         "errors": errors,
         "manifest_csv": csv_path.name,
         "manifest_csv_sha256": sha256_file(csv_path),
+        "manifest_csv_canonical_lf_sha256": sha256_file_canonical_lf(csv_path),
         "manifest_json_sha256": json_sha,
+        "manifest_json_canonical_lf_sha256": json_lf_sha,
         "json_matches_csv": json_matches_csv,
         "total_records": len(records),
         "unique_ids": len(unique_ids),

@@ -121,6 +121,10 @@ def cmd_split_validate() -> None:
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     (REPORTS_DIR / "split_validation.json").write_text(json.dumps(res, indent=2), encoding="utf-8")
     (REPORTS_DIR / "split_manifest.sha256").write_text(f"{res['manifest_csv_sha256']}  data/splits/frozen_split_manifest.csv\n", encoding="utf-8")
+    (REPORTS_DIR / "split_manifest_canonical_lf.sha256").write_text(
+        f"{res['manifest_csv_canonical_lf_sha256']}  data/splits/frozen_split_manifest.csv\n",
+        encoding="utf-8",
+    )
     typer.echo(json.dumps(res, indent=2))
 
 
@@ -220,9 +224,13 @@ def cmd_score(
             raise typer.Exit(code=1)
         recorded = json.loads(hashes_p.read_text(encoding="utf-8"))["artifacts"]
         ext_p, prop_p, _ = resolve_output_paths("test", system)
-        key = f"test_{system}_extraction"
-        if key not in recorded or recorded[key]["sha256"] != sha256_file(ext_p):
-            typer.echo(f"ERROR: Hash mismatch or missing hash entry for {key}. Scoring aborted.", err=True)
+        ext_key = f"test_{system}_extraction"
+        prop_key = f"test_{system}_proposals"
+        if ext_key not in recorded or recorded[ext_key]["sha256"] != sha256_file(ext_p):
+            typer.echo(f"ERROR: Hash mismatch or missing hash entry for {ext_key}. Scoring aborted.", err=True)
+            raise typer.Exit(code=1)
+        if prop_key not in recorded or recorded[prop_key]["sha256"] != sha256_file(prop_p):
+            typer.echo(f"ERROR: Hash mismatch or missing hash entry for {prop_key}. Scoring aborted.", err=True)
             raise typer.Exit(code=1)
 
     ext_p, prop_p, status_p = resolve_output_paths(split, system)
