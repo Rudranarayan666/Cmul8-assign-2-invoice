@@ -21,7 +21,7 @@ Final frozen pipeline (`tag: final-solution-freeze-v1`, commit `aec11cc`):
 
 ## 3. Development Results (200 Dev Docs, 312 Pages — Separate from Test!)
 
-| Experiment | Method | Val Macro F1 | Val Micro F1 | Strict Macro F1 | Joint Macro F1 (IoU≥0.50) | Decision |
+| Experiment | Method | Value Macro F1 | Value Micro F1 | Closed-World Strict Macro F1 | Joint Macro F1 (IoU≥0.50) | Decision |
 |---|---|---|---|---|---|---|
 | `E0` | Raw Tesseract alnum substring recall | `0.604–0.917` (upper bound) | — | — | — | Baseline anchor |
 | `E1` | Frozen Tesseract + flat keyword/regex | `0.1797` | `0.2070` | `0.1642` | `0.1410` | **Baseline** |
@@ -40,8 +40,10 @@ Final frozen pipeline (`tag: final-solution-freeze-v1`, commit `aec11cc`):
 
 *(Test predictions saved & SHA256-hashed at `2026-12-23T06:39:21Z` under commit `aec11cc` before opening any test ground truth. Zero post-test tuning.)*
 
-- **Baseline (`test_baseline`)**: Val Macro F1 **`0.1901`** | Strict Macro F1 `0.1714` | Joint Macro F1 **`0.1312`**
-- **Final (`test_final`)**: Val Macro F1 **`0.5876`** (**+39.75 pts**) | **Val Micro F1 `0.6416`** | Strict Macro F1 **`0.4908`** (**+31.94 pts**) | Joint Macro F1 **`0.3812`** (**+25.00 pts**) | **Joint Micro F1 `0.4162`**
+- **Baseline (`test_baseline`)**: Value Macro F1 **`0.1901`** | Value Micro F1 **`0.2353`** | Closed-World Strict Macro F1 `0.1714` | Joint Macro F1 **`0.1312`** | Joint Micro F1 `0.1538`
+- **Final (`test_final`)**: Value Macro F1 **`0.5876`** (**+39.75 pts**) | **Value Micro F1 `0.6416`** | Closed-World Strict Macro F1 **`0.4908`** (**+31.94 pts**) | Joint Macro F1 **`0.3812`** (**+25.00 pts**) | **Joint Micro F1 `0.4162`**
+
+*(Primary metrics score annotated INV-CDIP fields only; Closed-World Strict metrics are conservative diagnostics treating predictions on unannotated keys as FP without assuming unknown = proven absent. Original `reports/test_*_metrics.json` remain unmodified.)*
 
 ### Generalization Analysis (Dev OOF vs Held-Out Test)
 - **Micro Value F1**: Dev `0.6505` → Test **`0.6416`** (`-0.89 pt` gap — strong generalization!).
@@ -55,6 +57,8 @@ Final frozen pipeline (`tag: final-solution-freeze-v1`, commit `aec11cc`):
 - **By page count**: `1_page` (`n=115`) Val F1 **`0.6551`**, Joint F1 **`0.4545`** | `multi_page` (`n=35`) Val F1 **`0.5992`**, Joint F1 **`0.2954`** (page-1-only GT penalizes multi-page hits on pages ≥ 2).
 - **By layout**: `single_page__portrait__sparse_header` (`n=101`) Val F1 **`0.6728`** | `two_pages__portrait__sparse_header` (`n=21`) **`0.6525`** | `single_page__portrait__dense_header` (`n=10`) **`0.5797`** | `multi_3plus__portrait__sparse_header` (`n=14`) **`0.5208`** | `single_page__landscape__sparse_header` (`n=4`) **`0.3636`**.
 - **By scan quality**: `low_contrast_or_degraded` (`n=44`) **`0.7067`** | `standard_scan` (`n=103`) **`0.6120`** | `heavy_ink_or_noisy` (`n=2`) **`0.7692`** | `clean_sharp` (`n=1`) **`0.6667`**.
+- **By vendor proxy group** (post-freeze diagnostic addendum [`reports/post_freeze_vendor_group_breakdown.json`](post_freeze_vendor_group_breakdown.json); PDF metadata/Bates proxy, NOT verified vendor identity): `57` unique test proxy groups (`9` with `n>=3`, `48` pooled tail `n<3`).
+- **Vendor-specific templates**: **Not implemented or tested** (`60` dev / `57` test proxy groups, mostly `n=1`; generic layout + HGB ranker prioritized to avoid overfitting rare vendors).
 
 ### Candidate Retrieval vs Ranking (Test)
 `total_amount` R@10 **`0.7423`** vs R@1 `0.6495`; `amount_due` R@10 **`0.7069`** vs R@1 `0.5690`; `invoice_date` R@10 **`0.7343`** vs R@1 `0.7133`; `invoice_number` R@10 **`0.6434`** vs R@1 `0.5734`; `purchase_order_number` R@10 **`0.5135`**; `total_tax` R@10 **`0.4800`**; `due_date` R@10 **`0.4231`**.
@@ -96,4 +100,4 @@ Final frozen pipeline (`tag: final-solution-freeze-v1`, commit `aec11cc`):
   4. Replace `pytest` fixture gaps with genuine exported `reviewed_export.json` + `review_changes.jsonl` and captioned Label Studio UI screenshots before final repo submission.
 
 ## 9. Post-Test Experiments
-- None performed. Held-out test scores above reflect the exact first and only run of commit `aec11cc`.
+- None performed. Held-out test scores above reflect the exact first and only run of commit `aec11cc`. Post-freeze repository housekeeping (`.gitignore` hardening `79358d8`, schema/hash/coverage/documentation remediation) modified zero models, rules, thresholds, split IDs, or frozen test predictions.

@@ -5,7 +5,7 @@
 ## Recording Link & Metadata
 - **Recording URL**: `[ADD ACCESSIBLE ZOOM RECORDING LINK HERE BEFORE SUBMISSION]`
 - **Date recorded**: `[YYYY-MM-DD]`
-- **Frozen split commit**: `a84fe63` (`tag: split-freeze-v1`, SHA256 `18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730`)
+- **Frozen split commit**: `a84fe63` (`tag: split-freeze-v1`, Windows CRLF SHA256 `18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730`, Canonical LF SHA256 `08636fd3f9dc5291f17663e5dabfbf463027de2504faaf7e97ae4c2f8a6bc071`)
 - **Frozen solution commit**: `aec11cc` (`tag: final-solution-freeze-v1`)
 
 ## Timestamped Walkthrough Outline (15:00)

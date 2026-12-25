@@ -73,10 +73,36 @@ All timestamps are real UTC/IST execution times recorded as work occurred. Nothi
 - **First & only held-out test scoring**:
   - `test_baseline`: `0.1901` val macro F1 | `0.1714` strict macro F1 | `0.1312` joint macro F1.
   - `test_final`: **`0.5876` val macro F1** (`+39.75 pts`) | **`0.6416` val micro F1** | **`0.4908` strict macro F1** | **`0.3812` joint macro F1** (`+25.00 pts`) | **`0.4162` joint micro F1**.
-- **Post-test changes**: None. Zero rules, weights, thresholds, or models modified after scoring test.
+- **Post-test changes**: None to code, rules, thresholds, weights, or frozen model/predictions.
+- **Post-test repository housekeeping**:
+  - `2026-12-23T12:14:37+05:30` (`06:44:37Z`): Commit `79358d8` — hardened `.gitignore` for `*.pdf`, `.env`, `*.log`, credential patterns, and assignment PDF. Zero code/data/prediction changes.
+  - `2026-12-23T07:24:45Z` (`12:54:45+05:30`): Re-run of split validator produced uncommitted timestamp-only diff in `reports/split_validation.json` (`validated_at_utc`: `05:56:45Z` → `07:24:45Z`, `valid: true`, identical manifest SHA256). Left uncommitted/preserved during audit and remediation.
+- **Measured Day 1 wall-clock window** (from recorded UTC artifact/commit timestamps; active human focus minutes were NOT separately instrumented, so no active-hours figure is invented):
+  - First recorded UTC timestamp: `2026-12-23T05:43:37Z` (inventory start)
+  - Split manifest created: `2026-12-23T05:55:16Z` (`a84fe63` committed `05:56:56Z`)
+  - Final solution freeze: `2026-12-23T06:35:22Z` (`aec11cc` committed `06:35:23Z`)
+  - First test evaluation: `2026-12-23T06:39:59Z` (baseline) / `06:40:02Z` (final), after hash lock `06:39:21Z`
+  - Last Day 1 commit (`79358d8`): `2026-12-23T06:44:37Z` (**61 min wall-clock span** `05:43Z–06:44Z`; last uncommitted file update `07:24:45Z`).
+- **Vendor-specific template rules decision (B9)**: Vendor-specific extraction templates were **NOT implemented or tested**. Generic spatial row/column grouping + HGB ranking was chosen instead because the corpus spans `60` dev / `57` test vendor-proxy groups (most with `n=1`), making per-vendor templates prone to overfitting without reliable vendor ground truth. No vendor-template experiment results are claimed.
 - **Reports completed**: `reports/test_summary.md`, `reports/test_comparison.csv`, `reports/test_per_document_disagreements.csv`, `reports/FINAL_REPORT.md`, `README.md`, `evidence/DEMO.md`.
 
+## Day 2 — 2026-12-25 (Master Read-Only Audit & Targeted Post-Freeze P0/P1 Remediation)
+- **Read-only audit**: Audited all 187 rows of `CMUL8_Implementation_Audit_Tracker.xlsx` outside repo (`../cmul8_audit_output/`). Verdict: `NOT READY` (`140 Complete / 26 Partial / 20 Missing / 1 N/A`).
+- **Key findings fixed post-freeze (zero changes to frozen split, model, rules, thresholds, or test predictions)**:
+  - **B1**: Updated `schemas/run_config.schema.json` to accept `frozen_at_utc` or `timestamp_utc` (`artifacts/final_solution_config.json` preserved byte-for-byte, SHA256 `38770bbf...`).
+  - **B2**: Added `sha256_file_canonical_lf()` in `config.py`, dual CRLF/LF hash output in `split_guard.py` + `reports/split_manifest_canonical_lf.sha256` (Windows CRLF `18828882...` vs Git LF `08636fd3...`; identical content after LF normalization across all 6 commits).
+  - **B4**: Hardened `cli.py::cmd_score` to verify BOTH `test_{system}_extraction` and `test_{system}_proposals` SHA256s before test scoring.
+  - **B5**: Added `reports/post_freeze_vendor_group_breakdown.json` using non-annotation `vendor_group` proxy (caveat: not verified vendor identity; `n>=3` vs pooled tail; `test_baseline`/`test_final` micro reconciled identically to frozen reports; `dev_final` flagged as in-sample refit).
+  - **B6 / B7**: Added `split_git_commit` (`a84fe63`) and canonical LF hashes to `data/splits/split_metadata.json`; added `artifacts/post_freeze_metadata.json` recording exact `ranker_hgb.pkl` specs (`scikit-learn 1.9.1`, `n_iter_=160`, `n_trees=160`, `total_nodes=3802`, `total_leaves=1981`).
+  - **B8**: Added `tests/test_post_freeze_hardening.py` covering canonical LF hash, `run_config.schema.json`, proposal hash gate, and corrupt-PDF / missing-OCR failure-record retention.
+  - **B9**: Documented explicitly that vendor-specific templates were NOT implemented or tested.
+  - **B10**: Added explicit per-page `has_proposals` / `no_proposal` coverage sidecars under `artifacts/coverage/` + `reports/page_coverage_summary.json` (dev final: `303/9`, test final: `222/7`) without modifying frozen proposal JSONLs.
+  - **B11**: Clarified metric labels (`Value Macro F1` / `Value Micro F1`) and annotated-field vs conservative closed-world diagnostic semantics across docs.
+  - **A1**: Secret/redistribution scan passed (`0` API keys/tokens/private keys, `0` tracked PDFs/PNGs/GT/env/sqlite). Note: GitHub repo is currently private (unauth API HTTP 404) — manual visibility flip required.
+  - **A3**: Exporting redacted genuine Google Antigravity session JSONL traces (build session `f16b46ef` + audit/remediation session `6a004fcc`) into `agent_traces/`.
+- **Wall-clock time tracking**: Active human focus time not separately instrumented; exact UTC timestamps recorded in Git log and commit metadata.
+
 ### Remaining Manual User Actions
-- Complete 5-minute manual review in running local Label Studio (`http://127.0.0.1:8080`) for genuine UI screenshots, `reviewed_export.json`, and `review_changes.jsonl`.
-- Record 15-minute Zoom walkthrough (`evidence/DEMO.md`) and add link.
-- Optionally export & redact real coding-agent session JSONL into `agent_traces/`.
+- Flip GitHub repository `https://github.com/Rudranarayan666/Cmul8-assign-2-invoice` from **Private → Public** (`A1`; `gh` CLI unavailable).
+- Complete interactive 5-action review in local Label Studio (`http://127.0.0.1:8080`), save genuine captioned UI screenshots under `evidence/label_studio/`, export `artifacts/review/reviewed_export.json`, and run `invoice-lab label-studio diff` (`A2`).
+- Record 15-minute unscripted Zoom demo (camera + shared screen) and paste accessible link + date in `evidence/DEMO.md` (`A4`).

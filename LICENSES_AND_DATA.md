@@ -24,9 +24,9 @@
 |---|---|---|---|---|
 | Tesseract OCR (`UB-Mannheim.TesseractOCR` 5.4.0.20240606) | Baseline OCR engine (CPU) | Apache-2.0 | Classical LSTM/line OCR (<< 4B; no GPU required) | https://github.com/tesseract-ocr/tesseract |
 | PyMuPDF (`pymupdf`) | PDF inspection & multi-page rendering | AGPL-3.0 (commercial licence option) | Non-ML library | https://github.com/pymupdf/PyMuPDF |
-| scikit-learn (`LogisticRegression`, `HistGradientBoostingClassifier`) | Optional tabular candidate ranker (dev CV) | BSD-3-Clause | Tabular (< 100k params; CPU) | https://scikit-learn.org/ |
-| `rapidocr-onnxruntime` (optional extra `ocr-alt`, if evaluated) | Optional OCR comparison | Apache-2.0 | Documented in notebook 05 if run | https://github.com/RapidAI/RapidOCR |
-| `cross-encoder/ms-marco-MiniLM-L6-v2` (optional extra `rerank`, if evaluated) | Optional field-evidence reranker | Apache-2.0 | ~22.7M params (verify exact count in notebook 09 if run) | https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2 |
+| scikit-learn `1.9.1` (`LogisticRegression`, `HistGradientBoostingClassifier`) | Candidate ranker (dev CV / frozen HGB) | BSD-3-Clause | `160` trees, `max_depth=4`, `3,802` nodes, `1,981` leaves (CPU; see `artifacts/post_freeze_metadata.json`) | https://scikit-learn.org/ |
+| `rapidocr-onnxruntime` (optional extra `ocr-alt`, **not evaluated**) | Optional OCR comparison | Apache-2.0 | Not run in final submission | https://github.com/RapidAI/RapidOCR |
+| `cross-encoder/ms-marco-MiniLM-L6-v2` (optional extra `rerank`, **evaluated & excluded**) | Optional field-evidence reranker (`E6`) | Apache-2.0 | `22,713,601` params, rev `233902d25c440f23af6f7d6e94d2946bac0bee0a` | https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2 |
 
 ## 3. Core Python Dependencies
 

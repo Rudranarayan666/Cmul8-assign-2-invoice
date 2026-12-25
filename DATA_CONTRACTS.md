@@ -65,4 +65,4 @@ uv run --locked invoice-lab validate --split test --system baseline
 uv run --locked invoice-lab validate --split test --system final
 ```
 
-Real examples from actual dataset outputs are linked from [`README.md`](README.md) once generated.
+Real examples from actual dataset outputs are linked from [`README.md`](README.md). Post-freeze metadata addendum: [`artifacts/post_freeze_metadata.json`](artifacts/post_freeze_metadata.json). Per-page `has_proposals`/`no_proposal` coverage sidecars: [`artifacts/coverage/`](artifacts/coverage/).

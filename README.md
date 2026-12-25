@@ -4,18 +4,18 @@ End-to-end, reproducible, local-CPU document-understanding pipeline for extracti
 
 ## Key Results at a Glance
 
-| Split | System | Val Macro F1 | Val Micro F1 | Strict Macro F1 | Joint Macro F1 (IoU≥0.50) | Joint Micro F1 |
+| Split | System | Value Macro F1 | Value Micro F1 | Closed-World Strict Macro F1 | Joint Macro F1 (IoU≥0.50) | Joint Micro F1 |
 |---|---|---:|---:|---:|---:|---:|
 | **Dev (200 docs, 312 pages)** | `E1` Frozen Tesseract baseline | `0.1797` | `0.2070` | `0.1642` | `0.1410` | `0.1542` |
 | **Dev (200 docs, 312 pages)** | `E4-v3-HGB` (5-fold GroupKFold OOF) | `0.6339` | `0.6505` | `0.5297` | `0.4235` | `0.4214` |
-| **Test (150 docs, 229 pages)** | `test_baseline` (Frozen `E1`) | `0.1901` | — | `0.1714` | `0.1312` | — |
+| **Test (150 docs, 229 pages)** | `test_baseline` (Frozen `E1`) | `0.1901` | `0.2353` | `0.1714` | `0.1312` | `0.1538` |
 | **Test (150 docs, 229 pages)** | **`test_final` (Frozen `E3c + ranker_hgb`)** | **`0.5876`** | **`0.6416`** | **`0.4908`** | **`0.3812`** | **`0.4162`** |
 
-*Zero post-test tuning. Test predictions were saved, validated, and SHA256-hashed before accessing held-out test annotations.*
+*Zero post-test tuning. Test predictions were saved, validated, and SHA256-hashed before accessing held-out test annotations. Primary metrics evaluate **annotated INV-CDIP fields only**; Closed-World Strict metrics are a **conservative diagnostic** counting predictions on unannotated keys as FP (unannotated ≠ proven absent).*
 
 ## Key Links & Provenance
-- **Frozen split commit**: `a84fe63` (`tag: split-freeze-v1`) — manifest SHA256 `18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730`
-- **Frozen solution commit**: `aec11cc` (`tag: final-solution-freeze-v1`) — config [`artifacts/final_solution_config.json`](artifacts/final_solution_config.json)
+- **Frozen split commit**: `a84fe63` (`tag: split-freeze-v1`) — manifest Windows CRLF SHA256 `18828882a5fe3ba50bacb5a694816d0ecdc8fea0c188ed1060af438e7cf22730` | **Canonical LF / Git blob SHA256** `08636fd3f9dc5291f17663e5dabfbf463027de2504faaf7e97ae4c2f8a6bc071` ([`reports/split_manifest_canonical_lf.sha256`](reports/split_manifest_canonical_lf.sha256))
+- **Frozen solution commit**: `aec11cc` (`tag: final-solution-freeze-v1`) — config [`artifacts/final_solution_config.json`](artifacts/final_solution_config.json) | post-freeze exact HGB/split addendum [`artifacts/post_freeze_metadata.json`](artifacts/post_freeze_metadata.json)
 - **Test prediction hashes**: [`artifacts/test_prediction_hashes.json`](artifacts/test_prediction_hashes.json)
 - **Final Report**: [`reports/FINAL_REPORT.md`](reports/FINAL_REPORT.md) | **Test Summary**: [`reports/test_summary.md`](reports/test_summary.md)
 - **Process Log**: [`PROCESS.md`](PROCESS.md) | **Data Contracts**: [`DATA_CONTRACTS.md`](DATA_CONTRACTS.md) | **Licences**: [`LICENSES_AND_DATA.md`](LICENSES_AND_DATA.md)
@@ -51,7 +51,7 @@ PDF (all pages)
 ```
 
 - **OCR Baseline (`E1`)**: Tesseract 5.4.0 TSV + flat same-line keyword/regex (`baseline_e1_keyword_regex_v1`), preserved frozen.
-- **Final System (`E3c + ranker_hgb`)**: Visual row/column + tight y-band slicing + field synonym/negative/`PO Box` guards + tabular `HistGradientBoostingClassifier` (uncalibrated ML ranking scores). Cross-encoder (`E6`), preprocessing transforms (`E5b`), embedded PDF text (`E5`), and neural table detector (`E7`) were evaluated/considered and **excluded** on measured dev evidence.
+- **Final System (`E3c + ranker_hgb`)**: Visual row/column + tight y-band slicing + field synonym/negative/`PO Box` guards + tabular `HistGradientBoostingClassifier` (`scikit-learn 1.9.1`, `160` trees, `max_depth=4`, `3,802` nodes, `1,981` leaves, uncalibrated ML ranking scores). Vendor-specific templates were **not implemented or tested** (60 dev / 57 test vendor-proxy groups; generic layout + ranker prioritized to avoid overfitting small vendor strata). Cross-encoder (`E6`), preprocessing transforms (`E5b`), embedded PDF text (`E5`), and neural table detector (`E7`) were evaluated/considered and **excluded** on measured dev evidence.
 
 ## Frozen 200 / 150 Split Strategy & Enforcement
 - Deterministic `group_aware_stratified_greedy_v1` (seed `20261223`), built strictly from non-annotation metadata and visual fingerprints (`exact_pdf_sha256`, `exact_page1_image_sha256`, `dHash64 <= 4`, `pixel_corr_32 >= 0.92`).
@@ -107,21 +107,22 @@ uv run --locked invoice-lab score --split test --system final
 - **Extractions**: [`artifacts/extractions/dev.jsonl`](artifacts/extractions/dev.jsonl), [`test_baseline.jsonl`](artifacts/extractions/test_baseline.jsonl), [`test_final.jsonl`](artifacts/extractions/test_final.jsonl)
 - **Grounded proposals**: [`artifacts/proposals/dev.jsonl`](artifacts/proposals/dev.jsonl) (5,008 records), [`artifacts/predictions/test_baseline_proposals.jsonl`](artifacts/predictions/test_baseline_proposals.jsonl) (293), [`test_final_proposals.jsonl`](artifacts/predictions/test_final_proposals.jsonl) (3,200)
 - **Review artifacts**: [`artifacts/review/original_proposals.jsonl`](artifacts/review/original_proposals.jsonl), [`original_proposals_e3b_pre_pobox.jsonl`](artifacts/review/original_proposals_e3b_pre_pobox.jsonl)
-- **Reports**: [`reports/test_baseline_metrics.json`](reports/test_baseline_metrics.json), [`test_final_metrics.json`](reports/test_final_metrics.json), [`test_comparison.csv`](reports/test_comparison.csv), [`test_per_document_disagreements.csv`](reports/test_per_document_disagreements.csv), [`reports/error_taxonomy.json`](reports/error_taxonomy.json), [`reports/development/ablations_v3/dev_progression_v1_to_v3.csv`](reports/development/ablations_v3/dev_progression_v1_to_v3.csv)
+- **Reports**: [`reports/test_baseline_metrics.json`](reports/test_baseline_metrics.json), [`test_final_metrics.json`](reports/test_final_metrics.json), [`test_comparison.csv`](reports/test_comparison.csv), [`test_per_document_disagreements.csv`](reports/test_per_document_disagreements.csv), [`reports/error_taxonomy.json`](reports/error_taxonomy.json), [`reports/post_freeze_vendor_group_breakdown.json`](reports/post_freeze_vendor_group_breakdown.json), [`reports/page_coverage_summary.json`](reports/page_coverage_summary.json), [`reports/development/ablations_v3/dev_progression_v1_to_v3.csv`](reports/development/ablations_v3/dev_progression_v1_to_v3.csv)
+- **Per-page coverage sidecars** (explicit `has_proposals` / `no_proposal` for every page): [`artifacts/coverage/`](artifacts/coverage/)
 - **Schemas**: 11 Draft 2020-12 schemas under [`schemas/`](schemas/)
 - **Jupytext percent-format notebooks (`.py`, zero `.ipynb`)**:
   - [`01_dataset_audit.py`](notebooks/01_dataset_audit.py) | [`02_ocr_baseline.py`](notebooks/02_ocr_baseline.py) | [`03_ocr_preprocessing.py`](notebooks/03_ocr_preprocessing.py) | [`04_field_candidate_generation.py`](notebooks/04_field_candidate_generation.py) | [`05_spatial_relationships.py`](notebooks/05_spatial_relationships.py)
   - [`06_repeated_amount_analysis.py`](notebooks/06_repeated_amount_analysis.py) | [`07_table_row_grouping.py`](notebooks/07_table_row_grouping.py) | [`08_candidate_ranker_ablation.py`](notebooks/08_candidate_ranker_ablation.py) | [`09_cross_encoder_optional.py`](notebooks/09_cross_encoder_optional.py) | [`10_development_error_analysis.py`](notebooks/10_development_error_analysis.py)
 - **Visual overlays**: [`evidence/screenshots/`](evidence/screenshots/) (offline Python proposal overlays on `jnkn0094`, `fjvp0060`, `frvp0060`).
-- **Models & licences**: Tesseract 5.4.0 (Apache-2.0, CPU), scikit-learn `HistGradientBoostingClassifier` (BSD-3-Clause, 160 trees/depth 4, CPU), optional tested/excluded `cross-encoder/ms-marco-MiniLM-L6-v2` (Apache-2.0, `22,713,601` params, rev `233902d25c440f23af6f7d6e94d2946bac0bee0a`).
+- **Models & licences**: Tesseract 5.4.0 (Apache-2.0, CPU), scikit-learn `1.9.1` `HistGradientBoostingClassifier` (BSD-3-Clause, `160` trees, `max_depth=4`, `3,802` nodes, `1,981` leaves, CPU; see [`artifacts/post_freeze_metadata.json`](artifacts/post_freeze_metadata.json)), optional tested/excluded `cross-encoder/ms-marco-MiniLM-L6-v2` (Apache-2.0, `22,713,601` params, rev `233902d25c440f23af6f7d6e94d2946bac0bee0a`).
 
 ## Metrics, Normalization & Scoring Definitions
-- **Primary value metric**: Exact match after symmetric conservative normalization (`decimal.Decimal` for amounts, unambiguous ISO 8601 for dates, leading-zero-preserving strings for IDs).
-- **Closed-world strict F1**: Additionally counts non-null predictions on unannotated INV-CDIP keys as FP for transparency.
+- **Primary metric — Annotated-Field Value Exact Match** (`Value Precision / Recall / F1`): Exact match on annotated INV-CDIP fields only after symmetric conservative normalization (`decimal.Decimal` for amounts, unambiguous ISO 8601 for dates, leading-zero-preserving strings for IDs). Unknown/unannotated keys are NOT treated as proven absent.
+- **Conservative diagnostic — Closed-World Strict F1**: Additionally counts non-null predictions on unannotated INV-CDIP keys as FP for transparency.
 - **Joint metric**: Exact normalized value **AND** correct page **AND** bounding-box `IoU >= 0.50` (scaled from INV-CDIP `image_dims` to rendered pixels), matched **at most once** via Hungarian bipartite assignment (`scipy.optimize.linear_sum_assignment`).
 - **Runtime (test, CPU)**: OCR `108.01s` (`0.72 s/doc`, `89.81 MB` parent RSS); final extraction `18.67s` (`124.47 ms/doc`, `192.71 MB` peak RSS); GPU unused.
 
 ## Pending Manual Steps Before Public Submission
-1. Complete the 5-minute interactive review in the running local Label Studio (`http://127.0.0.1:8080`), save genuine screenshots to `evidence/label_studio/`, export `artifacts/review/reviewed_export.json`, and run `invoice-lab label-studio diff` (details in [`evidence/label_studio/README.md`](evidence/label_studio/README.md)).
-2. Record the 15-minute Zoom walkthrough using [`evidence/DEMO.md`](evidence/DEMO.md) and paste the accessible link there.
-3. Optionally export & redact real Antigravity session JSONL into `agent_traces/`.
+1. Flip GitHub repository visibility from **Private → Public** (`https://github.com/Rudranarayan666/Cmul8-assign-2-invoice`).
+2. Complete the 5-minute interactive review in local Label Studio (`http://127.0.0.1:8080`), save genuine captioned UI screenshots to `evidence/label_studio/`, export `artifacts/review/reviewed_export.json`, and run `invoice-lab label-studio diff` (details in [`evidence/label_studio/README.md`](evidence/label_studio/README.md)).
+3. Record the 15-minute unscripted Zoom walkthrough using [`evidence/DEMO.md`](evidence/DEMO.md) and paste the accessible link + date there.

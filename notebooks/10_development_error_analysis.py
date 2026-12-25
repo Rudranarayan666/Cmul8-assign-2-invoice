@@ -9,10 +9,10 @@
 # ---
 
 # %% [markdown]
-# # 10 — Development Error Analysis (`E4-v2-HGB OOF`)
+# # 10 — Development Error Analysis (`E4-v3-HGB OOF`)
 #
 # - **Purpose**: Break down remaining failure modes on the 200 development documents by field, error taxonomy category, IoU distribution, scan quality, layout group, and page count before freezing the final solution.
-# - **Data source**: `reports/development/ablations_v2/dev_e4_hgb_oof_metrics.json` and `dev_e4_hgb_oof_disagreements.csv`.
+# - **Data source**: `reports/development/ablations_v3/dev_e4_hgb_oof_metrics.json` and `dev_e4_hgb_oof_disagreements.csv`.
 # - **Split used**: `dev` (200 documents; zero test access).
 # - **Reproduction command**: `uv run --locked python notebooks/10_development_error_analysis.py`
 
