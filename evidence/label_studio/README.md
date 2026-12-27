@@ -8,6 +8,12 @@
   - `label_studio/import_predictions.json`
   - `artifacts/review/original_proposals.jsonl` (immutable `e3c + ranker_hgb` proposals)
   - `artifacts/review/original_proposals_e3b_pre_pobox.jsonl` (immutable pre-`PO Box`-fix snapshot)
+- **Genuine Label Studio UI screenshots captured (`http://127.0.0.1:8080`, Project 3, `label-studio==1.23.2`)**:
+  - [`01_task09_frvp0060_proposals_loaded.jpg`](01_task09_frvp0060_proposals_loaded.jpg) — Task `#9` (`frvp0060`, page 1/1): pre-loaded offline proposals overlaid on Fairway scan (illustrates OCR slash→`7` misread on `04/15/1993` and handwritten `$8,333.35`).
+  - [`02_task13_jnkn0094_accepted.jpg`](02_task13_jnkn0094_accepted.jpg) — Task `#13` (`jnkn0094`, page 1/1): **`accepted`** on `invoice_number` (`99-D06018A`, `prop_jnkn0094_p001_c_0001`).
+  - [`03_task06_fjvp0060_rejected.jpg`](03_task06_fjvp0060_rejected.jpg) — Task `#6` (`fjvp0060`, page 1/1): **`rejected`** on `purchase_order_number` (`1-694/494`, `prop_fjvp0060_p001_c_0004` — actually work order `W/O`).
+  - [`04_task09_frvp0060_corrected_value.jpg`](04_task09_frvp0060_corrected_value.jpg) — Task `#9` (`frvp0060`, page 1/1): **`corrected_value`** on `total_amount` (`→ 8333.35`).
+  - *Still pending*: `corrected_box` screenshot (Task `#5` `ffyb0108`), `added_missing_field` screenshot (Task `#9` `frvp0060` `invoice_date`), `artifacts/review/reviewed_export.json`, and `artifacts/review/review_changes.jsonl`.
 - **Offline visual overlays** (clearly labeled as rendered Python overlays, **not** Label Studio UI screenshots):
   - `evidence/screenshots/dev_jnkn0094_p1_proposal_overlay.png` (before fix caught `PO Box 10529` FP; refreshed after `PO Box` guard cleanly removes it)
   - `evidence/screenshots/dev_fjvp0060_p1_proposal_overlay.png` (repeated/credit amount `-333.40` vs handwritten `1,666.67`)
